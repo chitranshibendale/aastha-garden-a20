@@ -150,9 +150,8 @@ textarea { resize: vertical; }
 .status-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 10px; }
 .step {
   display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font: inherit; font-size: 0.78rem; color: var(--muted);
-  background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 6px 8px; cursor: pointer; text-align: left;
+  background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 6px 8px; text-align: left;
 }
-.step:hover { border-color: var(--c); }
 .step .dot { width: 20px; height: 20px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--border); font-size: 0.7rem; flex-shrink: 0; }
 .step.reached { color: var(--text); }
 .step.reached .dot { background: var(--c); border-color: var(--c); color: #fff; }

@@ -5,7 +5,7 @@
 // Any entry with src: null shows a placeholder.
 // ─────────────────────────────────────────────────────────────
 
-import elevation from '../assets/A20_Elevation.png'
+import elevation from '../assets/A20_Elevation.jpg'
 import elevation2 from '../assets/A20_Elevation_II.png'
 import doubleDoor from '../assets/Double Door Design.png'
 import entranceDoor from '../assets/Enterance door - colour - brown.png'

@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import ImageCard from '../components/ImageCard.jsx'
 import { heroImage, gallery } from '../data/houseImages.js'
-import { loadInstructions, STATUSES } from '../data/storage.js'
+import { loadInstructions } from '../data/storage.js'
 
 export default function Home() {
   const [lightbox, setLightbox] = useState(null)

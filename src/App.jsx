@@ -14,7 +14,7 @@ export default function App() {
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
-      <footer className="footer">Aastha Garden A20 · Notes are saved only in this browser</footer>
+      <footer className="footer">Aastha Garden A20</footer>
     </>
   )
 }

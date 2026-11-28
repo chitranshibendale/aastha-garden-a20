@@ -1,48 +1,20 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
-import InstructionForm from '../components/InstructionForm.jsx'
+import { useMemo, useState } from 'react'
 import InstructionItem from '../components/InstructionItem.jsx'
-import { FLOORS, STATUSES, loadInstructions, saveInstructions, newId } from '../data/storage.js'
+import { FLOORS, STATUSES, loadInstructions } from '../data/storage.js'
+
+const items = loadInstructions()
 
 export default function Info() {
-  const [items, setItems] = useState(loadInstructions)
   const [query, setQuery] = useState('')
   const [floor, setFloor] = useState('All')
   const [status, setStatus] = useState('open')
-  const [showForm, setShowForm] = useState(false)
   const [toast, setToast] = useState('')
-  const fileRef = useRef(null)
-
-  useEffect(() => saveInstructions(items), [items])
 
   const flash = (msg) => {
     setToast(msg)
     setTimeout(() => setToast(''), 2500)
   }
 
-  // ── CRUD ──────────────────────────────────────────────
-  const add = (data) => {
-    setItems([{ ...data, id: newId(), status: 'todo', createdAt: new Date().toISOString(), toldAt: null, doneAt: null, verifiedAt: null }, ...items])
-    flash('Instruction added')
-  }
-  const update = (id, data) => setItems(items.map((i) => (i.id === id ? { ...i, ...data } : i)))
-  const remove = (id) => setItems(items.filter((i) => i.id !== id))
-
-  const changeStatus = (id, newStatus) => {
-    const newIdx = STATUSES.findIndex((s) => s.id === newStatus)
-    const now = new Date().toISOString()
-    setItems(items.map((i) => {
-      if (i.id !== id) return i
-      const next = { ...i, status: newStatus }
-      STATUSES.forEach((s, idx) => {
-        if (!s.stamp) return
-        if (idx <= newIdx) next[s.stamp] = i[s.stamp] || now
-        else next[s.stamp] = null
-      })
-      return next
-    }))
-  }
-
-  // ── Filtering ─────────────────────────────────────────
   const counts = useMemo(() => {
     const c = { all: items.length, open: 0 }
     STATUSES.forEach((s) => (c[s.id] = 0))
@@ -51,7 +23,7 @@ export default function Info() {
       if (i.status !== 'verified') c.open++
     })
     return c
-  }, [items])
+  }, [])
 
   const visible = useMemo(() => {
     const q = query.trim().toLowerCase()
@@ -62,65 +34,32 @@ export default function Info() {
       if (q && ![i.text, i.room, i.notes, i.category].join(' ').toLowerCase().includes(q)) return false
       return true
     })
-  }, [items, query, floor, status])
+  }, [query, floor, status])
 
   const grouped = useMemo(() => {
-    const order = [...FLOORS, ...new Set(visible.map((i) => i.floor))]
-    const map = new Map()
-    order.forEach((f) => map.set(f, []))
+    const order = [...new Set([...FLOORS, ...visible.map((i) => i.floor)])]
+    const map = new Map(order.map((f) => [f, []]))
     visible.forEach((i) => map.get(i.floor).push(i))
     map.forEach((list) => list.sort((a, b) => (b.priority === 'high') - (a.priority === 'high')))
     return [...map.entries()].filter(([, list]) => list.length)
   }, [visible])
 
-  // ── Tools ─────────────────────────────────────────────
-  const copyForBuilder = async () => {
-    const list = visible.filter((i) => i.status !== 'verified')
-    if (!list.length) return flash('Nothing open in the current view')
+  const copyList = async () => {
+    const open = grouped.map(([f, g]) => [f, g.filter((i) => i.status !== 'verified')]).filter(([, g]) => g.length)
+    if (!open.length) return flash('Nothing open in the current view')
     let text = '🏡 Aastha Garden A20 - Work points\n'
-    grouped.forEach(([f, group]) => {
-      const open = group.filter((i) => i.status !== 'verified')
-      if (!open.length) return
+    open.forEach(([f, g]) => {
       text += `\n*${f}*\n`
-      open.forEach((i, n) => {
+      g.forEach((i, n) => {
         text += `${n + 1}. ${i.room ? `[${i.room}] ` : ''}${i.text}${i.priority === 'high' ? ' ⚠️' : ''}\n`
       })
     })
     try {
       await navigator.clipboard.writeText(text)
-      flash(`Copied ${list.length} point(s) - paste into WhatsApp`)
+      flash('List copied')
     } catch {
       prompt('Copy this text:', text)
     }
-  }
-
-  const exportBackup = () => {
-    const blob = new Blob([JSON.stringify(items, null, 2)], { type: 'application/json' })
-    const a = document.createElement('a')
-    a.href = URL.createObjectURL(blob)
-    a.download = `instructions-${new Date().toISOString().slice(0, 10)}.json`
-    a.click()
-    URL.revokeObjectURL(a.href)
-  }
-
-  const importBackup = (e) => {
-    const file = e.target.files?.[0]
-    if (!file) return
-    const reader = new FileReader()
-    reader.onload = () => {
-      try {
-        const data = JSON.parse(reader.result)
-        if (!Array.isArray(data)) throw new Error()
-        if (confirm(`Replace your ${items.length} current instruction(s) with ${data.length} from the file?`)) {
-          setItems(data)
-          flash('Backup restored')
-        }
-      } catch {
-        alert('That file is not a valid backup.')
-      }
-      e.target.value = ''
-    }
-    reader.readAsText(file)
   }
 
   const progress = items.length ? Math.round((counts.verified / items.length) * 100) : 0
@@ -130,11 +69,8 @@ export default function Info() {
       <div className="page-head">
         <div>
           <h1>Instructions for the builder</h1>
-          <p className="muted">Everything I've asked for - and whether I've checked it myself.</p>
+          <p className="muted">Every point for the house, and where each one stands.</p>
         </div>
-        <button className="btn btn-primary" onClick={() => setShowForm((s) => !s)}>
-          {showForm ? 'Close' : '+ New instruction'}
-        </button>
       </div>
 
       <div className="stats">
@@ -150,12 +86,6 @@ export default function Info() {
         <span>{progress}% verified</span>
       </div>
 
-      {showForm && (
-        <div className="card">
-          <InstructionForm onSave={add} />
-        </div>
-      )}
-
       <div className="toolbar">
         <input className="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="🔍 Search…" />
         <select value={floor} onChange={(e) => setFloor(e.target.value)}>
@@ -170,30 +100,17 @@ export default function Info() {
       </div>
 
       <div className="toolbar toolbar-actions">
-        <button className="btn btn-ghost" onClick={copyForBuilder}>📋 Copy list for WhatsApp</button>
-        <button className="btn btn-ghost" onClick={exportBackup}>⬇️ Export backup</button>
-        <button className="btn btn-ghost" onClick={() => fileRef.current.click()}>⬆️ Import backup</button>
-        <input ref={fileRef} type="file" accept="application/json" hidden onChange={importBackup} />
+        <button className="btn btn-ghost" onClick={copyList}>📋 Copy list</button>
       </div>
 
       {grouped.length === 0 ? (
-        <div className="empty">
-          {items.length === 0 ? 'No instructions yet. Add your first one above.' : 'Nothing matches these filters.'}
-        </div>
+        <div className="empty">{items.length === 0 ? 'No instructions yet.' : 'Nothing matches these filters.'}</div>
       ) : (
         grouped.map(([f, list]) => (
           <section key={f} className="floor-group">
             <h2>{f} <span className="count">{list.length}</span></h2>
             <ul className="instruction-list">
-              {list.map((item) => (
-                <InstructionItem
-                  key={item.id}
-                  item={item}
-                  onUpdate={(data) => update(item.id, data)}
-                  onDelete={() => remove(item.id)}
-                  onStatus={(s) => changeStatus(item.id, s)}
-                />
-              ))}
+              {list.map((item) => <InstructionItem key={item.id} item={item} />)}
             </ul>
           </section>
         ))

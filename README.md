@@ -3,10 +3,34 @@
 A small React website for tracking my house construction.
 
 - **Home** – pictures of the house.
-- **Instructions** – every point I've told the builder, with a 4-step status:
-  **To tell → Told builder → Builder says done → Verified by me**.
+- **Instructions** – every point for the builder, with a 4-step status:
+  **To tell → Told builder → Builder says done → Verified by owner**.
 
-No backend, no database. Everything is saved in the browser's local storage.
+The website is **read-only**: visitors can view, search and filter, but not change anything.
+
+## Add or update instructions
+
+Edit `src/data/instructions.json` and push to GitHub. Each entry looks like:
+
+```json
+{
+  "id": "kitchen-tap",
+  "text": "Kitchen sink tap height 42 inches from floor",
+  "floor": "Ground Floor",
+  "room": "Kitchen",
+  "category": "Plumbing",
+  "priority": "normal",
+  "status": "told",
+  "notes": "",
+  "toldAt": "2026-11-29",
+  "doneAt": null,
+  "verifiedAt": null
+}
+```
+
+- `floor`: General, Exterior, Ground Floor, First Floor, Second Floor or Terrace
+- `priority`: normal or high
+- `status`: todo, told, done or verified
 
 ## Run it on your computer
 
@@ -23,14 +47,6 @@ Then open the link it prints (usually http://localhost:5173).
 2. Edit `src/data/houseImages.js` – import the photo and add it to a section.
 
 Missing pictures show a placeholder.
-
-## Important: where the instructions are saved
-
-Instructions live in **this browser only**. A different browser, phone, or the builder's phone will not see them.
-
-- **📋 Copy list for WhatsApp** – copies the open points as a neat message to send to the builder.
-- **⬇️ Export backup / ⬆️ Import backup** – save a `.json` file and load it on another device.
-- **Make the list visible to everyone on the website:** export a backup, replace `src/data/instructions.json` with it, and push to GitHub. Anyone opening the site for the first time sees that list.
 
 ## Put it on GitHub Pages
 
