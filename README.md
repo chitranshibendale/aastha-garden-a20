@@ -3,34 +3,20 @@
 A small React website for tracking my house construction.
 
 - **Home** – pictures of the house.
-- **Instructions** – every point for the builder, with a 4-step status:
-  **To tell → Told builder → Builder says done → Verified by owner**.
+- **Instructions** – a numbered list of points for the builder.
 
-The website is **read-only**: visitors can view, search and filter, but not change anything.
+The website is **read-only**: visitors can only view it.
 
 ## Add or update instructions
 
-Edit `src/data/instructions.json` and push to GitHub. Each entry looks like:
+Edit `src/data/instructions.json` – a list of points – and push to GitHub:
 
 ```json
-{
-  "id": "kitchen-tap",
-  "text": "Kitchen sink tap height 42 inches from floor",
-  "floor": "Ground Floor",
-  "room": "Kitchen",
-  "category": "Plumbing",
-  "priority": "normal",
-  "status": "told",
-  "notes": "",
-  "toldAt": "2026-11-29",
-  "doneAt": null,
-  "verifiedAt": null
-}
+[
+  "Mirror in the first-floor east-facing bedroom on the north-east side",
+  "Kitchen sink tap height 42 inches from floor"
+]
 ```
-
-- `floor`: General, Exterior, Ground Floor, First Floor, Second Floor or Terrace
-- `priority`: normal or high
-- `status`: todo, told, done or verified
 
 ## Run it on your computer
 

@@ -2,13 +2,10 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import ImageCard from '../components/ImageCard.jsx'
 import { heroImage, gallery } from '../data/houseImages.js'
-import { loadInstructions } from '../data/storage.js'
 
 export default function Home() {
   const [lightbox, setLightbox] = useState(null)
   const [heroFailed, setHeroFailed] = useState(false)
-  const items = loadInstructions()
-  const open = items.filter((i) => i.status !== 'verified').length
 
   return (
     <>
@@ -25,7 +22,7 @@ export default function Home() {
           <h1>Aastha Garden A20</h1>
           <p>Our home, under construction.</p>
           <Link to="/info" className="btn btn-light">
-            {open > 0 ? `${open} instruction${open === 1 ? '' : 's'} still open →` : 'Open instructions →'}
+            View instructions →
           </Link>
         </div>
       </section>
