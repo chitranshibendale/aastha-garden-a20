@@ -40,6 +40,7 @@ export default function Home() {
 
       {lightbox && (
         <div className="lightbox" onClick={() => setLightbox(null)}>
+          <button className="lightbox-close" aria-label="Close">✕</button>
           <img src={lightbox.src} alt={lightbox.title} />
           <p>{lightbox.title}</p>
         </div>
