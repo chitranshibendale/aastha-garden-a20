@@ -1,16 +1,1 @@
-[
-  {
-    "id": "example-1",
-    "text": "Mirror in the east-facing bedroom should be on the north-east side.",
-    "floor": "First Floor",
-    "room": "East-facing Bedroom",
-    "category": "Fixtures",
-    "priority": "normal",
-    "status": "todo",
-    "notes": "Example item - edit or delete it.",
-    "createdAt": "2026-11-29T00:00:00.000Z",
-    "toldAt": null,
-    "doneAt": null,
-    "verifiedAt": null
-  }
-]
+[]
