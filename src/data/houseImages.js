@@ -1,38 +1,44 @@
 // ─────────────────────────────────────────────────────────────
 // HOUSE PICTURES
-// 1. Copy your photos into the  public/images/  folder.
-// 2. Set `src` below to 'images/<file name>'.
-// Any image that is missing shows a placeholder automatically.
+// 1. Copy your photos into the  src/assets/  folder.
+// 2. Import them below and add them to a section.
+// Any entry with src: null shows a placeholder.
 // ─────────────────────────────────────────────────────────────
 
+import elevation from '../assets/A20_Elevation.png'
+import elevation2 from '../assets/A20_Elevation_II.png'
+import doubleDoor from '../assets/Double Door Design.png'
+import entranceDoor from '../assets/Enterance door - colour - brown.png'
+import kitchen from '../assets/Kitchen.png'
+import kitchenSink from '../assets/Kitchen Sink System.png'
+import kitchenCeiling from '../assets/Kitchen false ceiling.png'
+
 export const heroImage = {
-  src: 'images/front-elevation.jpg',
+  src: elevation,
   title: 'Front Elevation',
 }
 
 export const gallery = [
   {
-    section: 'Exterior',
+    section: 'Elevation',
     images: [
-      { src: 'images/front-elevation.jpg', title: 'Front Elevation', caption: 'Main view from the road' },
-      { src: 'images/side-view.jpg', title: 'Side View', caption: '' },
-      { src: 'images/garden.jpg', title: 'Garden / Parking', caption: '' },
+      { src: elevation, title: 'Front Elevation', caption: '' },
+      { src: elevation2, title: 'Front Elevation II', caption: '' },
     ],
   },
   {
-    section: 'Ground Floor',
+    section: 'Doors',
     images: [
-      { src: 'images/gf-living-room.jpg', title: 'Living Room', caption: '' },
-      { src: 'images/gf-kitchen.jpg', title: 'Kitchen', caption: '' },
-      { src: 'images/gf-plan.jpg', title: 'Ground Floor Plan', caption: '' },
+      { src: entranceDoor, title: 'Entrance Door', caption: 'Colour: brown' },
+      { src: doubleDoor, title: 'Double Door Design', caption: '' },
     ],
   },
   {
-    section: 'First Floor',
+    section: 'Kitchen',
     images: [
-      { src: 'images/ff-east-bedroom.jpg', title: 'East-facing Bedroom', caption: '' },
-      { src: 'images/ff-master-bedroom.jpg', title: 'Master Bedroom', caption: '' },
-      { src: 'images/ff-plan.jpg', title: 'First Floor Plan', caption: '' },
+      { src: kitchen, title: 'Kitchen', caption: '' },
+      { src: kitchenSink, title: 'Kitchen Sink System', caption: '' },
+      { src: kitchenCeiling, title: 'Kitchen False Ceiling', caption: '' },
     ],
   },
 ]

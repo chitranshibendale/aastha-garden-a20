@@ -19,8 +19,8 @@ Then open the link it prints (usually http://localhost:5173).
 
 ## Add house pictures
 
-1. Put the photos in `public/images/`.
-2. Edit `src/data/houseImages.js` – set each `src` to `images/<file-name>`, change titles, add or remove sections.
+1. Put the photos in `src/assets/`.
+2. Edit `src/data/houseImages.js` – import the photo and add it to a section.
 
 Missing pictures show a placeholder.
 
