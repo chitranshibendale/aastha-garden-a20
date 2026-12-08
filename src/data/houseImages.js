@@ -12,6 +12,7 @@ import entranceDoor from '../assets/Enterance door - colour - brown.png'
 import kitchen from '../assets/Kitchen.png'
 import kitchenSink from '../assets/Kitchen Sink System.png'
 import kitchenCeiling from '../assets/Kitchen false ceiling.png'
+import firstFloorPlan from '../assets/First Floor Plan.webp'
 import ffBigDressing from '../assets/FF Big Bedroom - Dressing Room.jpg'
 import ffBigDressingLayout from '../assets/FF Big Bedroom - Dressing Room Layout.jpg'
 
@@ -28,6 +29,13 @@ export const gallery = [
     images: [
       { src: elevation, title: 'Front Elevation', caption: '' },
       { src: elevation2, title: 'Front Elevation II', caption: '' },
+    ],
+  },
+  {
+    section: 'Floor Plans',
+    images: [
+      { src: null, title: 'Ground Floor Plan', caption: '' },
+      { src: firstFloorPlan, title: 'First Floor Plan', caption: 'Working plan · 21 ft × 50 ft · tap to zoom' },
     ],
   },
   {
