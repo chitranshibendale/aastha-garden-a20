@@ -35,7 +35,7 @@ export const gallery = [
     section: 'Floor Plans',
     images: [
       { src: null, title: 'Ground Floor Plan', caption: '' },
-      { src: firstFloorPlan, title: 'First Floor Plan', caption: '⚠️ Updated: the Lobby area is now the attached Dressing Room + Washroom of the front 21\'0" × 12\'2" bedroom (with balcony). Tap to zoom.' },
+      { src: firstFloorPlan, title: 'First Floor Plan', caption: 'Tap to zoom' },
     ],
   },
   {
@@ -67,7 +67,7 @@ export const gallery = [
       },
       {
         title: 'First Floor Big Bedroom (with Balcony)',
-        note: '21\'0" × 12\'2" front bedroom. Dressing Room + Washroom are in the former Lobby area.',
+        note: '21\'0" × 12\'2" front bedroom · Dressing 8\'0" × 11\'0" · Washroom 8\'0" × 7\'4"',
         images: [
           { src: null, title: 'Bedroom', caption: '' },
           { src: null, title: 'Attached Balcony', caption: '' },
