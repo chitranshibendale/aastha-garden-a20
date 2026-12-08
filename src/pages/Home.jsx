@@ -3,9 +3,27 @@ import { Link } from 'react-router-dom'
 import ImageCard from '../components/ImageCard.jsx'
 import { heroImage, gallery } from '../data/houseImages.js'
 
+const slug = (text) => 'section-' + text.toLowerCase().replace(/[^a-z0-9]+/g, '-')
+
+// The site uses #/ for pages, so scroll with JS instead of #anchor links.
+const scrollTo = (section) => {
+  const el = document.getElementById(slug(section))
+  if (!el) return
+  const navHeight = document.querySelector('.navbar')?.offsetHeight || 0
+  window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - navHeight - 12, behavior: 'smooth' })
+}
+
 export default function Home() {
   const [lightbox, setLightbox] = useState(null)
   const [heroFailed, setHeroFailed] = useState(false)
+
+  const renderGrid = (images) => (
+    <div className="gallery-grid">
+      {images.map((img, idx) => (
+        <ImageCard key={img.title + idx} {...img} onOpen={() => setLightbox(img)} />
+      ))}
+    </div>
+  )
 
   return (
     <>
@@ -27,14 +45,22 @@ export default function Home() {
         </div>
       </section>
 
+      <nav className="section-nav" aria-label="Sections">
+        {gallery.map((group) => (
+          <button key={group.section} onClick={() => scrollTo(group.section)}>{group.section}</button>
+        ))}
+      </nav>
+
       {gallery.map((group) => (
-        <section key={group.section} className="gallery-section">
+        <section key={group.section} id={slug(group.section)} className="gallery-section">
           <h2>{group.section}</h2>
-          <div className="gallery-grid">
-            {group.images.map((img, idx) => (
-              <ImageCard key={img.src + idx} {...img} onOpen={() => setLightbox(img)} />
-            ))}
-          </div>
+          {group.images && renderGrid(group.images)}
+          {group.groups?.map((sub) => (
+            <div key={sub.title} className="sub-section">
+              <h3>{sub.title}</h3>
+              {renderGrid(sub.images)}
+            </div>
+          ))}
         </section>
       ))}
 

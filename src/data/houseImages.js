@@ -18,6 +18,8 @@ export const heroImage = {
   title: 'Front Elevation',
 }
 
+// Each section has either `images` directly, or `groups` (sub-sections) that each have `images`.
+// To add a photo to a placeholder, import it above and replace `src: null` with its name.
 export const gallery = [
   {
     section: 'Elevation',
@@ -34,11 +36,47 @@ export const gallery = [
     ],
   },
   {
+    section: 'Bedrooms',
+    groups: [
+      {
+        title: 'Ground Floor Bedroom',
+        images: [
+          { src: null, title: 'Bedroom', caption: '' },
+          { src: null, title: 'Attached Dressing Room', caption: '' },
+          { src: null, title: 'Attached Washroom', caption: '' },
+        ],
+      },
+      {
+        title: 'First Floor Bedroom',
+        images: [
+          { src: null, title: 'Bedroom', caption: '' },
+          { src: null, title: 'Attached Dressing Room', caption: '' },
+          { src: null, title: 'Attached Washroom', caption: '' },
+        ],
+      },
+      {
+        title: 'First Floor Big Bedroom (with Balcony)',
+        images: [
+          { src: null, title: 'Bedroom', caption: '' },
+          { src: null, title: 'Attached Balcony', caption: '' },
+          { src: null, title: 'Attached Dressing Room', caption: '' },
+          { src: null, title: 'Attached Washroom', caption: '' },
+        ],
+      },
+    ],
+  },
+  {
     section: 'Kitchen',
     images: [
       { src: kitchen, title: 'Kitchen', caption: '' },
       { src: kitchenSink, title: 'Kitchen Sink System', caption: '' },
       { src: kitchenCeiling, title: 'Kitchen False Ceiling', caption: '' },
+    ],
+  },
+  {
+    section: 'Common Bathroom',
+    images: [
+      { src: null, title: 'Common Toilet / Bathroom', caption: 'Ground floor' },
     ],
   },
 ]
