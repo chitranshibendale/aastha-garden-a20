@@ -58,6 +58,7 @@ export default function Home() {
           {group.groups?.map((sub) => (
             <div key={sub.title} className="sub-section">
               <h3>{sub.title}</h3>
+              {sub.note && <p className="sub-note">{sub.note}</p>}
               {renderGrid(sub.images)}
             </div>
           ))}
