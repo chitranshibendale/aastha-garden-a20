@@ -12,6 +12,8 @@ import entranceDoor from '../assets/Enterance door - colour - brown.png'
 import kitchen from '../assets/Kitchen.png'
 import kitchenSink from '../assets/Kitchen Sink System.png'
 import kitchenCeiling from '../assets/Kitchen false ceiling.png'
+import ffBigDressing from '../assets/FF Big Bedroom - Dressing Room.jpg'
+import ffBigDressingLayout from '../assets/FF Big Bedroom - Dressing Room Layout.jpg'
 
 export const heroImage = {
   src: elevation,
@@ -59,7 +61,8 @@ export const gallery = [
         images: [
           { src: null, title: 'Bedroom', caption: '' },
           { src: null, title: 'Attached Balcony', caption: '' },
-          { src: null, title: 'Attached Dressing Room', caption: '' },
+          { src: ffBigDressing, title: 'Attached Dressing Room', caption: 'Design reference' },
+          { src: ffBigDressingLayout, title: 'Dressing Room Layout', caption: 'Wardrobe 3 ft deep · 3 ft walking space · Basin 4 ft · Dressing table 7 ft · Washroom door 3 ft' },
           { src: null, title: 'Attached Washroom', caption: '' },
         ],
       },
