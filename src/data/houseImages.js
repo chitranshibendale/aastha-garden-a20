@@ -22,6 +22,7 @@ import gfBathroomWestWall from '../assets/GF Attached Bathroom - West Wall.webp'
 import gfBathroomShower from '../assets/GF Attached Bathroom - Shower Area.webp'
 import otsWashingMachine from '../assets/OTS - Washing Machine Area.webp'
 import otsSouthWallSection from '../assets/OTS - South Wall Sectional View.webp'
+import gfDressingRoom from '../assets/GF Dressing Room.webp'
 
 export const heroImage = {
   src: elevation,
@@ -90,9 +91,16 @@ export const gallery = [
     id: 'ground-floor-dressing-room',
     floor: 'ground-floor',
     section: 'Dressing Room',
-    note: 'Attached to the bedroom · 8\'0" × 4\'4" · Dressing table 4\'0" × 1\'6" with 4\'0" mirror · Wardrobe 2\'0" deep',
+    note: 'Attached to the bedroom · 8\'0" × 4\'0"',
     images: [
-      { src: null, title: 'Dressing Room', caption: '', prompts: [] },
+      {
+        src: gfDressingRoom,
+        title: 'Dressing Room',
+        caption: '',
+        prompts: [
+          "Ground Floor – Dressing Room\nRoom Size: 8 ft × 4 ft\n\n1. Wardrobe\n• Length: 4 ft\n• Depth: 3 ft\n• Height: Full height\n• Transparent glass shutters with champagne gold frames.\n• Integrated warm-white lighting.\n\n2. East Wall (8 ft)\n• 3 ft occupied by wardrobe depth.\n• 1 ft plain wall between wardrobe and mirror.\n• 2 ft backlit dressing mirror.\n• 2 ft fully transparent makeup storage cabinet.\n• Makeup cabinet depth: 1 ft.\n• Floating dressing table with drawers.\n• Plain wall without decorative moulding.\n\n3. South Wall\n• 1 ft solid wall, aligned exactly with the makeup cabinet depth.\n• 3 ft open entrance from the bedroom, without a door.\n• No wall extension beyond the makeup cabinet.\n\n4. Colour Palette\n• Warm Beige — #D5C2AB\n• Warm Ivory Cream — #F3E7D7\n• Champagne Gold — #C4A575\n• Soft Taupe (light contrasting shade) — #C8B6A6\n\n5. Lighting\n• Mirror backlighting: Warm white, 3500K.\n• Wardrobe and makeup cabinet lighting: Warm white, 3000K.\n• All lighting must be flicker-free with CRI 90+.",
+        ],
+      },
     ],
   },
   {
