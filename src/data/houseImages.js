@@ -50,8 +50,8 @@ export const gallery = [
     id: 'floor-plans',
     section: 'Floor Plans',
     images: [
-      { src: groundFloorPlan, title: 'Ground Floor Plan', caption: 'Tap to zoom', prompts: [] },
-      { src: firstFloorPlan, title: 'First Floor Plan', caption: 'Tap to zoom', prompts: [] },
+      { src: groundFloorPlan, title: 'Ground Floor Plan', caption: '', prompts: [] },
+      { src: firstFloorPlan, title: 'First Floor Plan', caption: '', prompts: [] },
     ],
   },
 
@@ -121,7 +121,7 @@ export const gallery = [
       {
         src: gfBathroomLayout,
         title: 'Bathroom Layout',
-        caption: 'Toilet on the left · L-shaped vanity ahead · Shower 3 × 5 ft on the right · Entrance 2.5 ft',
+        caption: '',
         prompts: [
           "Ground Floor Attached Washroom Layout – 8 ft × 5 ft\nOrientation:\n\n* Horizontal rectangular layout: 8 ft × 5 ft.\n* Top: West (8 ft).\n* Bottom: East (8 ft).\n* Left: South (5 ft).\n* Right: North (5 ft).\n\nFixture placement:\n\n* Entrance: East wall, within the dry area; 2.5 ft wide.\n* Toilet: Against the south wall, towards the east, facing north. Allocate 3 ft seating space along the south wall.\n* Jet spray: East wall, on the right when seated.\n* L-shaped vanity: Entirely along the west wall, total length 5 ft.\n   * First 2 ft from the south wall: 1 ft depth.\n   * Remaining 3 ft towards the shower: 2 ft depth, including washbasin.\n* Shower area: Rightmost section, 3 ft horizontally × 5 ft vertically.\n* Shower fittings: East wall.\n* Glass partition: 3 ft fixed glass + 2 ft shower entrance.\n* Shower entrance: From the south side of the shower area, towards the east wall.\n\nUpon entering, the toilet is on the left, vanity straight ahead and shower on the right.\nDrawing requirements: Show all dimensions using double-headed arrows. Maintain accurate proportions and directions. Do not rotate, mirror or relocate fixtures. No additional information panels or legends.\nInterior theme: Warm beige, ivory cream and brushed champagne gold.",
         ],
@@ -129,7 +129,7 @@ export const gallery = [
       {
         src: gfBathroomSouthEast,
         title: 'South-East Section',
-        caption: 'Toilet wall · Jet spray, flush plate & paper holder in champagne gold · Ventilation window',
+        caption: '',
         prompts: [
           "Ground Floor Attached Washroom – South-East Section\n\n1. East Wall – 2 ft\nWall colour: Warm Beige (#D5C2AB), marble-effect tiles.\nJet spray: Brushed Champagne Gold (#C4A575), mounted 2.2 ft above the floor.\nFlush button: Brushed Champagne Gold (#C4A575), mounted 2.7 ft above the floor.\nToilet paper holder: Brushed Champagne Gold (#C4A575), mounted 2.2 ft above the floor, directly below the flush button.\nMaintain a maximum 1–2 inch gap between the flush plate and toilet paper holder.\nPosition the jet spray close to the flush button, ensuring comfortable access to all three accessories while seated.\n\n2. South Wall – 5 ft\nWall colour: Warm Beige (#D5C2AB), marble-effect tiles.\nWall-mounted toilet: Ceramic White (#FAF8F3), positioned towards the southeast corner, facing north.\nVentilation window: Located at the top of the south wall, towards the southwest corner.\nWindow frame: Soft Sand Beige (#C5B39E).\nNo recessed storage, decorative niches or toilet brush holders on the wall.\n\n3. Floor\nColour: Light Beige (#E2D3BF).\nFinish: Matte anti-slip tiles.",
         ],
@@ -137,7 +137,7 @@ export const gallery = [
       {
         src: gfBathroomWestWall,
         title: 'West Wall – 8 ft',
-        caption: 'Glass storage 2 ft · Fluted vanity, wall-mounted tap & backlit mirror 3 ft · Glass shower partition 3 ft',
+        caption: '',
         prompts: [
           "Ground Floor Attached Washroom – West Wall (8 ft)\n\n1. Storage Section – 2 ft × 1 ft\n• Transparent glass cabinet with built-in warm LED lighting.\n• Bathroom essentials storage (soap, shower gel, shampoo, etc.).\n• Lower cabinet for concealed toilet brush storage.\n• Vertical champagne gold handles.\n• No exposed countertop.\n\n2. Washbasin & Vanity Section – 3 ft × 2 ft\n• Ceramic white under-mount washbasin.\n• 3 ft wide rounded rectangular mirror with backlit LED lighting.\n• Fluted vanity cabinets with vertical champagne gold handles.\n• Washroom essentials storage (Harpic, Colin, bathroom cleaner, detergent, etc.).\n\n3. Vanity Structure\n• L-shaped stepped vanity with a total length of 5 ft.\n• First 2 ft from the south wall: 1 ft depth.\n• Remaining 3 ft towards the shower: 2 ft depth.\n• Both sections attached to the west wall.\n• Floor-standing vanity with no gap underneath.\n\n4. Shower Partition – 3 ft\n• Transparent toughened glass partition.\n• Champagne gold partition frame.\n• No shower fittings on the west wall.\n\n5. Colour Specifications\nWest wall tiles – Warm Beige – #D5C2AB\nVanity cabinets – Soft Sand Beige – #C5B39E\nCountertop – Warm Ivory Cream – #F3E7D7\nUnder-mount basin – Ceramic White – #FAF8F3\nTap, handles and frames – Brushed Champagne Gold – #C4A575\nFloor tiles – Light Beige – #E2D3BF\nStorage and partition glass – Transparent – Clear toughened glass",
         ],
@@ -145,7 +145,7 @@ export const gallery = [
       {
         src: gfBathroomShower,
         title: 'Shower Area – 5 ft × 3 ft',
-        caption: 'Rain & handheld shower on east wall · LED niche · 3 ft glass + 2 ft open entry · Drain north-east',
+        caption: '',
         prompts: [
           "Ground Floor Attached Washroom – Shower Area (5 ft × 3 ft)\n\n1. Layout & Fixtures\nNorth wall: 5 ft wide.\nEast wall: 3 ft wide, with rain shower, handheld shower, tap and mixer controls.\nGlass partition: 3 ft wide, towards the west side.\nOpen entrance: 2 ft wide, towards the east side, without a glass door.\n\n2. Built-in Niche Storage\nSingle rectangular recessed shelf inside the north wall, towards the west side.\nIntegrated warm LED strip lighting.\nPositioned at a comfortable accessible height, away from the ceiling.\nStorage for shampoo, shower gel, conditioner and other shower essentials.\n\n3. Drainage\nDrain location: North-east corner of the shower floor, as per Vastu preference.\nFloor slope: 1–2% towards the north-east drainage outlet.\n\n4. Colour Specifications\nWall tiles – Warm Beige – #D5C2AB\nAnti-slip floor tiles – Light Beige – #E2D3BF\nNiche interior – Warm Ivory Cream – #F3E7D7\nShower fittings – Brushed Champagne Gold – #C4A575\nGlass partition frame – Champagne Gold – #C4A575\nDrain cover – Champagne Gold – #C4A575\nGlass partition – Transparent – Clear toughened glass",
         ],
@@ -179,7 +179,7 @@ export const gallery = [
       {
         src: otsWashingMachine,
         title: 'Washing Machine Area',
-        caption: 'Machine on 2 ft RCC platform, south wall towards west · Socket in the 1 ft gap · Door on east wall',
+        caption: '',
         prompts: [
           "OTS – Washing Machine Area\n\n• OTS dimensions: 7 ft 8 in × 3 ft.\n• Washing machine placement: South wall, towards the west wall, facing north.\n• Washing machine width: Approximately 2 ft.\n• Gap between machine and east wall: Approximately 1 ft.\n• Socket point: South wall, towards the east side, within the 1 ft gap.\n• Platform height: 2 ft above floor level.\n• Platform material: Structurally reinforced RCC.\n• Entrance door: East wall, towards the northeast corner.\n• Colour theme: Warm beige.\n• Interior: Plain walls, no overhead storage, ceiling, rods or decorative mountings.",
         ],
@@ -209,8 +209,8 @@ export const gallery = [
         images: [
           { src: null, title: 'Bedroom', caption: '', prompts: [] },
           { src: null, title: 'Attached Balcony', caption: '', prompts: [] },
-          { src: ffBigDressing, title: 'Attached Dressing Room', caption: 'Design reference', prompts: [] },
-          { src: ffBigDressingLayout, title: 'Dressing Room Layout', caption: 'Wardrobe 3 ft deep · 3 ft walking space · Basin 4 ft · Dressing table 7 ft · Washroom door 3 ft', prompts: [] },
+          { src: ffBigDressing, title: 'Attached Dressing Room', caption: '', prompts: [] },
+          { src: ffBigDressingLayout, title: 'Dressing Room Layout', caption: '', prompts: ['Wardrobe 3 ft deep · 3 ft walking space · Basin 4 ft · Dressing table 7 ft · Washroom door 3 ft'] },
           { src: null, title: 'Attached Washroom', caption: '', prompts: [] },
         ],
       },
@@ -222,7 +222,7 @@ export const gallery = [
     id: 'doors',
     section: 'Doors',
     images: [
-      { src: entranceDoor, title: 'Entrance Door', caption: 'Colour: brown', prompts: [] },
+      { src: entranceDoor, title: 'Entrance Door', caption: '', prompts: ['Colour: brown'] },
       { src: doubleDoor, title: 'Double Door Design', caption: '', prompts: [] },
     ],
   },
