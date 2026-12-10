@@ -25,7 +25,7 @@ export default function App() {
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
-      {!isHome && <footer className="footer">Aastha Garden A20</footer>}
+      {!isHome && <footer className="footer"><span className="monogram">A20</span> Aastha Garden · A home in the making</footer>}
     </div>
   )
 }

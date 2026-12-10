@@ -1,21 +1,32 @@
 import { useState } from 'react'
 
-// Shows the image if it exists, otherwise a placeholder box with the title.
-export default function ImageCard({ src, title, caption, onOpen }) {
+// Shows the image if it exists, otherwise an elegant "awaited" placeholder.
+export default function ImageCard({ src, title, caption, onOpen, index = 0 }) {
   const [failed, setFailed] = useState(false)
   const hasImage = src && !failed
 
   return (
-    <figure className="image-card" onClick={hasImage ? onOpen : undefined}>
-      {hasImage ? (
-        <img src={src} alt={title} loading="lazy" onError={() => setFailed(true)} />
-      ) : (
-        <div className="placeholder">
-          <span className="placeholder-icon">🖼️</span>
-          <span>Image coming soon</span>
-          {src && <code>{src}</code>}
-        </div>
-      )}
+    <figure
+      className={`image-card reveal ${hasImage ? 'has-image' : ''}`}
+      style={{ '--d': index }}
+      onClick={hasImage ? onOpen : undefined}
+    >
+      <div className="image-frame">
+        {hasImage ? (
+          <>
+            <img src={src} alt={title} loading="lazy" onError={() => setFailed(true)} />
+            <span className="zoom-hint" aria-hidden="true">⤢</span>
+          </>
+        ) : (
+          <div className="placeholder">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M6 40V18L24 6l18 12v22" />
+              <path d="M18 40V28h12v12" />
+            </svg>
+            <span>Photograph awaited</span>
+          </div>
+        )}
+      </div>
       <figcaption>
         <strong>{title}</strong>
         {caption && <span>{caption}</span>}
