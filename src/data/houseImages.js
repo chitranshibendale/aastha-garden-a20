@@ -174,6 +174,8 @@ export const gallery = [
       "Safety Brackets: Use manufacturer-approved retaining brackets to prevent the machine from moving off the platform.",
       "Levelling: All four machine legs must be properly levelled and locked.",
       "Wall Clearance: Maintain manufacturer-recommended minimum clearance between the washing machine and walls.",
+      "Water Inlet: Concealed water supply pipe with an accessible shut-off valve.",
+      "Drain Outlet: Concealed, trapped and vented wastewater pipe behind the south wall. Maintain manufacturer-recommended drain height, measured from the elevated platform level.",
     ],
     images: [
       {
@@ -181,7 +183,7 @@ export const gallery = [
         title: 'Washing Machine Area',
         caption: '',
         prompts: [
-          "OTS – Washing Machine Area\n\n• OTS dimensions: 7 ft 8 in × 3 ft.\n• Washing machine placement: South wall, towards the west wall, facing north.\n• Washing machine width: Approximately 2 ft.\n• Gap between machine and east wall: Approximately 1 ft.\n• Socket point: South wall, towards the east side, within the 1 ft gap.\n• Platform height: 2 ft above floor level.\n• Platform material: Structurally reinforced RCC.\n• Entrance door: East wall, towards the northeast corner.\n• Colour theme: Warm beige.\n• Interior: Plain walls, no overhead storage, ceiling, rods or decorative mountings.",
+          "OTS – Washing Machine Area\n\n• OTS Dimensions: 7 ft 8 in × 3 ft.\n• Washing Machine Placement: South wall, towards the west wall, facing north.\n• Machine Width: Approximately 2 ft.\n• Gap Between Machine and East Wall: Approximately 1 ft.\n• Platform Height: 2 ft above floor level.\n• Platform Material: Structurally reinforced RCC.\n• Socket Point: South wall, towards the east side, with earthing and weatherproof protection.\n• Water Inlet: Concealed connection with an accessible shut-off valve on the south wall, towards the east side.\n• Drain Outlet: South wall, towards the east side, with concealed wastewater plumbing.\n• Entrance Door: East wall, towards the northeast corner.\n• Colour Theme: Warm beige.\n• Interior: Plain walls, no overhead storage, ceiling, rods or decorative mountings.",
         ],
       },
     ],
