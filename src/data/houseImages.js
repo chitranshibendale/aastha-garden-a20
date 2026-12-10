@@ -22,13 +22,13 @@ export const heroImage = {
   title: 'Front Elevation',
 }
 
-// Each section gets its own page at  /<id>  (e.g. /kitchen).
-// A section has either `images` directly, or `groups` (sub-sections) that each have `images`.
+// Every entry below gets its own page at  /<id>  (e.g. /kitchen).
+// A page has either `images` directly, or `groups` (sub-sections) that each have `images`.
+// Rooms have a `floor` (the floor page they belong to).
 // To add a photo to a placeholder, import it above and replace `src: null` with its name.
 export const gallery = [
   {
     id: 'elevation',
-    icon: '🏠',
     section: 'Elevation',
     cover: elevation2, // picture on the Home tile (otherwise the first photo is used)
     images: [
@@ -38,37 +38,46 @@ export const gallery = [
   },
   {
     id: 'floor-plans',
-    icon: '📐',
     section: 'Floor Plans',
     images: [
       { src: groundFloorPlan, title: 'Ground Floor Plan', caption: 'Tap to zoom' },
       { src: firstFloorPlan, title: 'First Floor Plan', caption: 'Tap to zoom' },
     ],
   },
+
+  // ── Ground floor rooms ──
   {
-    id: 'doors',
-    icon: '🚪',
-    section: 'Doors',
+    id: 'kitchen',
+    floor: 'ground-floor',
+    section: 'Kitchen',
+    note: '10\'0" × 12\'6"',
     images: [
-      { src: entranceDoor, title: 'Entrance Door', caption: 'Colour: brown' },
-      { src: doubleDoor, title: 'Double Door Design', caption: '' },
+      { src: kitchen, title: 'Kitchen', caption: '' },
+      { src: kitchenSink, title: 'Kitchen Sink System', caption: '' },
+      { src: kitchenCeiling, title: 'Kitchen False Ceiling', caption: '' },
     ],
   },
   {
-    id: 'bedrooms',
-    icon: '🛏️',
+    id: 'ground-floor-bedroom',
+    floor: 'ground-floor',
+    section: 'Bedroom',
+    note: '12\'0" × 14\'8" · Dressing 8\'0" × 4\'4" · Washroom 8\'0" × 5\'0"',
+    images: [
+      { src: null, title: 'Bedroom', caption: '' },
+      { src: null, title: 'Attached Dressing Room', caption: '' },
+      { src: null, title: 'Attached Washroom', caption: '' },
+    ],
+  },
+
+  // ── First floor rooms ──
+  {
+    id: 'first-floor-bedrooms',
+    floor: 'first-floor',
     section: 'Bedrooms',
+    note: 'Two bedrooms, each with attached dressing room and washroom',
     groups: [
       {
-        title: 'Ground Floor Bedroom',
-        images: [
-          { src: null, title: 'Bedroom', caption: '' },
-          { src: null, title: 'Attached Dressing Room', caption: '' },
-          { src: null, title: 'Attached Washroom', caption: '' },
-        ],
-      },
-      {
-        title: 'First Floor Bedroom',
+        title: 'Bedroom',
         note: '12\'0" × 14\'8" back bedroom · Dressing 8\'0" × 8\'4" · Washroom 8\'0" × 5\'0"',
         images: [
           { src: null, title: 'Bedroom', caption: '' },
@@ -77,7 +86,7 @@ export const gallery = [
         ],
       },
       {
-        title: 'First Floor Big Bedroom (with Balcony)',
+        title: 'Big Bedroom (with Balcony)',
         note: '21\'0" × 12\'2" front bedroom · Dressing 8\'0" × 11\'0" · Washroom 8\'0" × 7\'4"',
         images: [
           { src: null, title: 'Bedroom', caption: '' },
@@ -89,19 +98,18 @@ export const gallery = [
       },
     ],
   },
+
+  // ── Pages without a button (still open at their link) ──
   {
-    id: 'kitchen',
-    icon: '🍳',
-    section: 'Kitchen',
+    id: 'doors',
+    section: 'Doors',
     images: [
-      { src: kitchen, title: 'Kitchen', caption: '' },
-      { src: kitchenSink, title: 'Kitchen Sink System', caption: '' },
-      { src: kitchenCeiling, title: 'Kitchen False Ceiling', caption: '' },
+      { src: entranceDoor, title: 'Entrance Door', caption: 'Colour: brown' },
+      { src: doubleDoor, title: 'Double Door Design', caption: '' },
     ],
   },
   {
     id: 'common-bathroom',
-    icon: '🚿',
     section: 'Common Bathroom',
     images: [
       { src: null, title: 'Common Toilet / Bathroom', caption: 'Ground floor' },
@@ -109,11 +117,28 @@ export const gallery = [
   },
 ]
 
-// Buttons shown on the Home page, in this order (section ids from above).
-export const homeButtons = ['elevation', 'floor-plans', 'bedrooms', 'kitchen']
-
-// All pictures of a section in page order (sub-sections flattened).
-export const sectionImages = (section) => [
-  ...(section.images || []),
-  ...(section.groups || []).flatMap((g) => g.images),
+// Floor pages: show a button for each room on that floor, in this order.
+export const floors = [
+  {
+    id: 'ground-floor',
+    section: 'Ground Floor',
+    rooms: ['kitchen', 'ground-floor-bedroom'],
+  },
+  {
+    id: 'first-floor',
+    section: 'First Floor',
+    rooms: ['first-floor-bedrooms'],
+  },
 ]
+
+// Buttons shown on the Home page, in this order.
+export const homeButtons = ['elevation', 'floor-plans', 'ground-floor', 'first-floor']
+
+// Find any page (space, room or floor) by its id.
+export const getSpace = (id) => gallery.find((g) => g.id === id) || floors.find((f) => f.id === id)
+
+// All pictures of a page in order (sub-sections and a floor's rooms flattened).
+export const sectionImages = (section) =>
+  section.rooms
+    ? section.rooms.flatMap((id) => sectionImages(getSpace(id)))
+    : [...(section.images || []), ...(section.groups || []).flatMap((g) => g.images)]

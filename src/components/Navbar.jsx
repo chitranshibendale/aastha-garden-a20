@@ -1,13 +1,16 @@
 import { useEffect, useRef } from 'react'
-import { Link, NavLink, useLocation } from 'react-router-dom'
+import { Link, useLocation } from 'react-router-dom'
 import BrandMark from './BrandMark.jsx'
-import { gallery, homeButtons } from '../data/houseImages.js'
+import { getSpace, homeButtons } from '../data/houseImages.js'
 
-const spaces = homeButtons.map((id) => gallery.find((g) => g.id === id)).filter(Boolean)
+const spaces = homeButtons.map(getSpace).filter(Boolean)
 
 export default function Navbar() {
   const { pathname } = useLocation()
   const isHome = pathname === '/'
+  // A room highlights the floor it belongs to.
+  const current = getSpace(pathname.replace(/^\/|\/$/g, ''))
+  const activeId = current?.floor || current?.id
   const tabsRef = useRef(null)
 
   // Keep the current space's tab in view on small screens.
@@ -26,7 +29,9 @@ export default function Navbar() {
         <nav className="space-tabs" aria-label="Spaces" ref={tabsRef}>
           <div className="container space-tabs-inner">
             {spaces.map((s) => (
-              <NavLink key={s.id} to={`/${s.id}`}>{s.section}</NavLink>
+              <Link key={s.id} to={`/${s.id}`} className={s.id === activeId ? 'active' : undefined}>
+                {s.section}
+              </Link>
             ))}
           </div>
         </nav>

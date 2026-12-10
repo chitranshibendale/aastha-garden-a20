@@ -364,3 +364,29 @@ main.container { padding-top: 8px; padding-bottom: 56px; min-height: calc(100vh 
   .reveal, .home-bg img, .lightbox, .lb-stage img { animation: none; }
   * { transition: none !important; }
 }
+
+/* ── Floor pages: room buttons ────────────────────────────── */
+.room-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+.room-tiles .tile { min-height: 200px; padding: 16px 18px; }
+.room-tiles .tile-label { font-size: 1.8rem; }
+.room-tiles .tile-meta { font-size: 0.82rem; }
+.crumb {
+  display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px;
+  background: var(--frame); color: var(--text); text-decoration: none; font-size: 0.82rem; font-weight: 700;
+  transition: background 0.25s, color 0.25s;
+}
+.crumb:hover { background: var(--ink); color: var(--gold); }
+.page-note { margin: -4px 0 14px; color: var(--muted); font-size: 0.95rem; }
+@media (max-width: 640px) {
+  .room-tiles { grid-template-columns: 1fr; }
+  .room-tiles .tile { min-height: 170px; }
+}
+.tile-empty {
+  background:
+    radial-gradient(circle at 70% 30%, rgba(217, 180, 110, 0.16), transparent 60%),
+    repeating-linear-gradient(135deg, #1f1b17 0 14px, #231f1a 14px 28px);
+}
+.tile-mark {
+  position: absolute; right: 18px; top: 50%; z-index: -1; width: 38%; max-width: 120px; transform: translateY(-50%);
+  fill: none; stroke: rgba(217, 180, 110, 0.35); stroke-width: 1.4; stroke-linejoin: round;
+}

@@ -1,17 +1,11 @@
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
-import { heroImage, gallery, homeButtons, sectionImages } from '../data/houseImages.js'
+import SpaceTile from '../components/SpaceTile.jsx'
+import { heroImage, homeButtons, getSpace } from '../data/houseImages.js'
 
 // One-screen page: house picture, title and a photo tile for each space.
 export default function Home() {
   const [heroFailed, setHeroFailed] = useState(false)
-  const tiles = homeButtons
-    .map((id) => gallery.find((g) => g.id === id))
-    .filter(Boolean)
-    .map((s) => {
-      const photos = sectionImages(s).filter((i) => i.src)
-      return { ...s, cover: s.cover || photos[0]?.src, count: photos.length }
-    })
+  const tiles = homeButtons.map(getSpace).filter(Boolean)
 
   return (
     <div className="home">
@@ -35,17 +29,7 @@ export default function Home() {
 
         <nav className="home-tiles" aria-label="Spaces">
           {tiles.map((s, i) => (
-            <Link key={s.id} to={`/${s.id}`} className="tile reveal" style={{ '--d': i + 3 }}>
-              {s.cover && <img className="tile-img" src={s.cover} alt="" />}
-              <span className="tile-shade" aria-hidden="true" />
-              <span className="tile-top">
-                <span className="tile-arrow" aria-hidden="true">↗</span>
-              </span>
-              <span className="tile-bottom">
-                <span className="tile-label">{s.section}</span>
-                <span className="tile-meta">{s.count} {s.count === 1 ? 'photo' : 'photos'}</span>
-              </span>
-            </Link>
+            <SpaceTile key={s.id} space={s} index={i + 3} />
           ))}
         </nav>
       </div>
