@@ -472,7 +472,7 @@ main.container { padding-top: 8px; padding-bottom: 56px; min-height: calc(100vh 
   .sheet-grip { display: none; }
 }
 
-/* ── Room specifications (colours, finishes) ──────────────── */
+/* ── Room specifications (colour theme, palette) ──────────────── */
 .specs { margin-top: 56px; padding-top: 36px; border-top: 1px solid var(--border); }
 .specs-title { font-size: clamp(1.7rem, 6vw, 2.4rem); line-height: 1.05; margin: 6px 0 22px; }
 .specs-h { font-size: 1.05rem; margin: 30px 0 12px; }
@@ -494,39 +494,11 @@ main.container { padding-top: 8px; padding-bottom: 56px; min-height: calc(100vh 
 }
 .swatch:hover { transform: translateY(-2px); box-shadow: 0 10px 24px -14px rgba(0,0,0,0.35); }
 .swatch-color { position: relative; width: 78px; flex-shrink: 0; box-shadow: inset -1px 0 0 rgba(0,0,0,0.06); }
-.swatch-color em {
-  position: absolute; left: 8px; bottom: 8px; font-style: normal; font-size: 0.7rem; font-weight: 800;
-  padding: 2px 7px; border-radius: 999px; background: rgba(255,255,255,0.75); color: #3a3128;
-}
 .swatch-body { display: flex; flex-direction: column; gap: 3px; padding: 12px 14px; min-width: 0; }
 .swatch-body strong { font-size: 0.95rem; }
 .swatch-body code { font: 700 0.78rem/1.2 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--accent-text); }
 .swatch-body > span { font-size: 0.82rem; color: var(--muted); line-height: 1.4; }
 
-.mix-bar { display: flex; height: 22px; border-radius: 999px; overflow: hidden; border: 1px solid var(--border); }
-.mix-bar span { flex-basis: 0; }
-.mix-legend { list-style: none; padding: 0; margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 0.85rem; color: var(--muted); }
-.mix-legend i { display: inline-block; width: 11px; height: 11px; border-radius: 50%; vertical-align: -1px; border: 1px solid rgba(0,0,0,0.08); }
-.mix-legend b { color: var(--text); }
-
-.finishes { margin: 0; border-radius: 16px; border: 1px solid var(--border); background: var(--surface); overflow: hidden; }
-.finishes div { display: grid; grid-template-columns: 140px 1fr; gap: 12px; padding: 12px 16px; border-top: 1px solid var(--border); }
-.finishes div:first-child { border-top: none; }
-.finishes dt { font-weight: 700; font-size: 0.88rem; }
-.finishes dd { margin: 0; font-size: 0.88rem; color: var(--muted); }
-
-.specs-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 24px; }
-.specs-card { padding: 18px; border-radius: 18px; }
-.specs-card p { margin: 4px 0 0; line-height: 1.55; }
-.specs-card.look { background: var(--ink); color: #f4efe7; border: 1px solid rgba(217, 180, 110, 0.35); }
-.specs-card.look .specs-label { color: var(--gold); }
-.specs-card.avoid { background: rgba(176, 70, 50, 0.07); border: 1px solid rgba(176, 70, 50, 0.22); }
-.specs-card.avoid .specs-label { color: #a4442f; }
-.specs-card.avoid ul { margin: 6px 0 0; padding-left: 18px; line-height: 1.7; font-size: 0.9rem; }
-@media (prefers-color-scheme: dark) { .specs-card.avoid .specs-label { color: #e08a74; } }
-
 @media (max-width: 640px) {
   .swatches { grid-template-columns: 1fr; }
-  .finishes div { grid-template-columns: 1fr; gap: 2px; }
-  .specs-pair { grid-template-columns: 1fr; }
 }
