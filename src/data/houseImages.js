@@ -47,6 +47,15 @@ export const gallery = [
 
   // ── Ground floor rooms ──
   {
+    id: 'hall',
+    floor: 'ground-floor',
+    section: 'Hall',
+    note: 'Drawing room · 20\'0" × 22\'8"',
+    images: [
+      { src: null, title: 'Hall', caption: '' },
+    ],
+  },
+  {
     id: 'kitchen',
     floor: 'ground-floor',
     section: 'Kitchen',
@@ -61,14 +70,29 @@ export const gallery = [
     id: 'ground-floor-bedroom',
     floor: 'ground-floor',
     section: 'Bedroom',
-    note: '12\'0" × 14\'8" · Dressing 8\'0" × 4\'4" · Washroom 8\'0" × 5\'0"',
+    note: '12\'0" × 14\'8"',
     images: [
       { src: null, title: 'Bedroom', caption: '' },
-      { src: null, title: 'Attached Dressing Room', caption: '' },
-      { src: null, title: 'Attached Washroom', caption: '' },
     ],
   },
-
+  {
+    id: 'ground-floor-dressing-room',
+    floor: 'ground-floor',
+    section: 'Dressing Room',
+    note: 'Attached to the bedroom · 8\'0" × 4\'4" · Dressing table 4\'0" × 1\'6" with 4\'0" mirror · Wardrobe 2\'0" deep',
+    images: [
+      { src: null, title: 'Dressing Room', caption: '' },
+    ],
+  },
+  {
+    id: 'ground-floor-bathroom',
+    floor: 'ground-floor',
+    section: 'Attached Bathroom',
+    note: 'Attached to the bedroom · 8\'0" × 5\'0" · Shower 3\'0" × 5\'0"',
+    images: [
+      { src: null, title: 'Attached Bathroom', caption: '' },
+    ],
+  },
   {
     id: 'common-bathroom',
     floor: 'ground-floor',
@@ -126,7 +150,7 @@ export const floors = [
   {
     id: 'ground-floor',
     section: 'Ground Floor',
-    rooms: ['kitchen', 'ground-floor-bedroom', 'common-bathroom'],
+    rooms: ['hall', 'kitchen', 'ground-floor-bedroom', 'ground-floor-dressing-room', 'ground-floor-bathroom', 'common-bathroom'],
   },
   {
     id: 'first-floor',

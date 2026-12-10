@@ -365,11 +365,29 @@ main.container { padding-top: 8px; padding-bottom: 56px; min-height: calc(100vh 
   * { transition: none !important; }
 }
 
-/* ── Floor pages: room buttons ────────────────────────────── */
-.room-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
-.room-tiles .tile { min-height: 200px; padding: 16px 18px; }
-.room-tiles .tile-label { font-size: 1.8rem; }
-.room-tiles .tile-meta { font-size: 0.82rem; }
+/* ── Floor pages: one screen with room buttons ───────────── */
+.app-fit { height: 100vh; height: 100dvh; display: flex; flex-direction: column; overflow: hidden; }
+.app-fit main.container { flex: 1; min-height: 0; width: 100%; padding-top: 0; padding-bottom: calc(16px + env(safe-area-inset-bottom)); }
+.floor-page { height: 100%; display: flex; flex-direction: column; }
+.floor-head { flex-shrink: 0; padding: 18px 0 16px; }
+.floor-head .page-title { font-size: clamp(2.4rem, 10vw, 4rem); margin: 6px 0 10px; }
+.room-tiles {
+  flex: 1; min-height: 0; max-height: 720px;
+  display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 1fr; gap: 10px;
+}
+.room-tiles .tile { min-height: 0; padding: 12px 14px; }
+.room-tiles .tile-label { font-size: 1.3rem; }
+.room-tiles.rooms-1 { grid-template-columns: 1fr; max-height: 420px; }
+.room-tiles.rooms-1 .tile-label { font-size: 2rem; }
+@media (min-width: 900px) {
+  .room-tiles { grid-template-columns: repeat(3, 1fr); }
+  .room-tiles .tile-label { font-size: 1.6rem; }
+}
+@media (max-height: 700px) {
+  .floor-head { padding: 12px 0 10px; }
+  .floor-head .page-title { font-size: clamp(2rem, 9vw, 2.8rem); margin: 4px 0 8px; }
+  .room-tiles .tile-label { font-size: 1.15rem; }
+}
 .crumb {
   display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px;
   background: var(--frame); color: var(--text); text-decoration: none; font-size: 0.82rem; font-weight: 700;
@@ -377,10 +395,6 @@ main.container { padding-top: 8px; padding-bottom: 56px; min-height: calc(100vh 
 }
 .crumb:hover { background: var(--ink); color: var(--gold); }
 .page-note { margin: -4px 0 14px; color: var(--muted); font-size: 0.95rem; }
-@media (max-width: 640px) {
-  .room-tiles { grid-template-columns: 1fr; }
-  .room-tiles .tile { min-height: 170px; }
-}
 .tile-empty {
   background:
     radial-gradient(circle at 70% 30%, rgba(217, 180, 110, 0.16), transparent 60%),

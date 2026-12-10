@@ -33,6 +33,32 @@ export default function Section() {
   const pos = homeButtons.indexOf(space.id)
   const next = nextOf(space)
 
+  // Floor page: one screen with a button per room (no scrolling, no "Next" card).
+  if (space.rooms) {
+    return (
+      <div key={space.id} className="floor-page">
+        <header className="floor-head">
+          <p className="eyebrow reveal">Space {pad(pos + 1)} of {pad(homeButtons.length)}</p>
+          <h1 className="page-title reveal" style={{ '--d': 1 }}>{space.section}</h1>
+          <p className="page-meta reveal" style={{ '--d': 2 }}>
+            <span>{plural(space.rooms.length, 'room')}</span>
+            <span>{plural(photos.length, 'photo')}</span>
+          </p>
+        </header>
+        <div className={`room-tiles rooms-${space.rooms.length}`}>
+          {space.rooms.map(getSpace).map((room, i) => (
+            <SpaceTile
+              key={room.id}
+              space={room}
+              index={i + 3}
+              sub={room.groups ? `${plural(room.groups.length, 'room')} · ${plural(sectionImages(room).filter((x) => x.src).length, 'photo')}` : undefined}
+            />
+          ))}
+        </div>
+      </div>
+    )
+  }
+
   let n = 0
   const renderGrid = (images) => (
     <div className="gallery-grid">
@@ -53,26 +79,11 @@ export default function Section() {
         <h1 className="page-title reveal" style={{ '--d': 1 }}>{space.section}</h1>
         {space.note && <p className="page-note reveal" style={{ '--d': 2 }}>{space.note}</p>}
         <p className="page-meta reveal" style={{ '--d': 2 }}>
-          {space.rooms && <span>{plural(space.rooms.length, 'room')}</span>}
           <span>{plural(photos.length, 'photo')}</span>
           {awaited > 0 && <span>{awaited} coming soon</span>}
-          {!space.rooms && photos.length > 0 && <span className="meta-tip">Tap a photo to view</span>}
-          {space.rooms && <span className="meta-tip">Choose a room</span>}
+          {photos.length > 0 && <span className="meta-tip">Tap a photo to view</span>}
         </p>
       </header>
-
-      {space.rooms && (
-        <div className="room-tiles">
-          {space.rooms.map(getSpace).map((room, i) => (
-            <SpaceTile
-              key={room.id}
-              space={room}
-              index={i + 3}
-              sub={room.groups ? `${plural(room.groups.length, 'room')} · ${plural(sectionImages(room).filter((x) => x.src).length, 'photo')}` : undefined}
-            />
-          ))}
-        </div>
-      )}
 
       {space.images && renderGrid(space.images)}
 
