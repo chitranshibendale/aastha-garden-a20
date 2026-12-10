@@ -2,7 +2,7 @@
 
 A small React website for tracking my house construction.
 
-- **Home** – one screen: the house picture and buttons to each section page (#/elevation, #/floor-plans, #/bedrooms, #/kitchen).
+- **Home** – one screen: the house picture and buttons to each section page (/elevation, /floor-plans, /bedrooms, /kitchen).
 - **Instructions** – a numbered list of points for the builder.
 
 The website is **read-only**: visitors can only view it.

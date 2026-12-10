@@ -12,6 +12,7 @@ import entranceDoor from '../assets/Enterance door - colour - brown.png'
 import kitchen from '../assets/Kitchen.png'
 import kitchenSink from '../assets/Kitchen Sink System.png'
 import kitchenCeiling from '../assets/Kitchen false ceiling.png'
+import groundFloorPlan from '../assets/Ground Floor Plan.png'
 import firstFloorPlan from '../assets/First Floor Plan.webp'
 import ffBigDressing from '../assets/FF Big Bedroom - Dressing Room.jpg'
 import ffBigDressingLayout from '../assets/FF Big Bedroom - Dressing Room Layout.jpg'
@@ -21,7 +22,7 @@ export const heroImage = {
   title: 'Front Elevation',
 }
 
-// Each section gets its own page at  #/<id>  (e.g. #/kitchen).
+// Each section gets its own page at  /<id>  (e.g. /kitchen).
 // A section has either `images` directly, or `groups` (sub-sections) that each have `images`.
 // To add a photo to a placeholder, import it above and replace `src: null` with its name.
 export const gallery = [
@@ -39,7 +40,7 @@ export const gallery = [
     icon: '📐',
     section: 'Floor Plans',
     images: [
-      { src: null, title: 'Ground Floor Plan', caption: '' },
+      { src: groundFloorPlan, title: 'Ground Floor Plan', caption: 'Tap to zoom' },
       { src: firstFloorPlan, title: 'First Floor Plan', caption: 'Tap to zoom' },
     ],
   },
