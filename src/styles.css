@@ -58,21 +58,28 @@ main.container { padding-top: 24px; padding-bottom: 48px; min-height: calc(100vh
 .placeholder code { font-size: 0.75rem; opacity: 0.8; }
 .placeholder-icon { font-size: 2rem; }
 
-/* Hero */
-.hero { position: relative; border-radius: var(--radius); overflow: hidden; margin-bottom: 32px; box-shadow: var(--shadow); }
-.hero img, .hero-placeholder { width: 100%; height: clamp(300px, 60vw, 560px); object-fit: contain; display: flex; aspect-ratio: auto; background: var(--surface); }
-.hero-overlay {
-  position: absolute; inset: auto 0 0 0; padding: 32px 24px 24px; color: #fff;
-  background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+/* Home: fits one phone screen, no scrolling */
+.app-home { height: 100vh; height: 100dvh; display: flex; flex-direction: column; overflow: hidden; }
+.app-home main.container { flex: 1; min-height: 0; width: 100%; padding-top: 16px; padding-bottom: calc(16px + env(safe-area-inset-bottom)); }
+.home { height: 100%; display: flex; flex-direction: column; justify-content: center; gap: 14px; max-width: 640px; margin: 0 auto; }
+.home-hero { flex: 0 1 auto; min-height: 120px; aspect-ratio: 4 / 3; border-radius: var(--radius); overflow: hidden; background: var(--surface); box-shadow: var(--shadow); border: 1px solid var(--border); }
+.home-hero img, .home-hero .hero-placeholder { width: 100%; height: 100%; object-fit: cover; display: flex; aspect-ratio: auto; }
+.home-title h1 { margin: 0; font-size: clamp(1.5rem, 6vw, 2rem); }
+.home-title p { margin: 2px 0 0; color: var(--muted); }
+.home-buttons { flex: 1 1 auto; max-height: 240px; display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: minmax(64px, 1fr); gap: 10px; }
+.home-button {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 12px; text-align: center;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  color: var(--text); text-decoration: none; font-weight: 600; font-size: 1.02rem; box-shadow: var(--shadow);
 }
-.hero-overlay h1 { margin: 0; font-size: clamp(1.8rem, 5vw, 2.8rem); }
-.hero-overlay p { margin: 4px 0 14px; opacity: 0.9; }
+.home-button:hover, .home-button:active { border-color: var(--accent); color: var(--accent); }
+.home-button-icon { font-size: 1.7rem; line-height: 1; }
+
+/* Section pages */
+.back-link { display: inline-block; color: var(--accent); text-decoration: none; font-weight: 600; margin-bottom: 12px; padding: 6px 0; }
+.section-title { font-size: 1.6rem; margin: 0 0 18px; }
 
 /* Gallery */
-.section-nav { display: flex; gap: 8px; overflow-x: auto; margin: -12px 0 28px; padding-bottom: 4px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
-.section-nav::-webkit-scrollbar { display: none; }
-.section-nav button { flex-shrink: 0; font: inherit; font-size: 0.9rem; font-weight: 500; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 7px 14px; cursor: pointer; }
-.section-nav button:hover { border-color: var(--accent); color: var(--accent); }
 .sub-section { margin-bottom: 24px; }
 .sub-note { margin: -4px 0 12px; padding-left: 13px; font-size: 0.88rem; color: var(--muted); }
 .sub-section h3 { font-size: 1rem; font-weight: 600; color: var(--accent); margin: 0 0 10px; padding-left: 10px; border-left: 3px solid var(--accent); }
@@ -104,14 +111,9 @@ main.container { padding-top: 24px; padding-bottom: 48px; min-height: calc(100vh
   .brand { font-size: 1rem; }
   .nav-links a { padding: 8px 10px; font-size: 0.95rem; }
   /* Put the title below the picture so it doesn't cover the house */
-  .hero { display: flex; flex-direction: column; background: var(--surface); }
-  .hero img, .hero-placeholder { height: auto; aspect-ratio: auto; }
-  .hero-overlay { position: static; background: none; color: var(--text); padding: 16px; }
-  .hero-overlay p { color: var(--muted); }
-  .hero-overlay .btn-light { background: var(--accent); color: #fff; display: block; text-align: center; }
   .gallery-grid { grid-template-columns: 1fr; }
-  .section-nav { margin: -4px 0 20px; }
-  .image-card .placeholder { aspect-ratio: 2 / 1; }
+    .image-card .placeholder { aspect-ratio: 2 / 1; }
+  .section-title { font-size: 1.4rem; }
   .info-page h1 { font-size: 1.4rem; }
 }
 @media (max-width: 380px) {

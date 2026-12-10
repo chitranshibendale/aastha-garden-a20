@@ -2,7 +2,7 @@
 
 A small React website for tracking my house construction.
 
-- **Home** – pictures of the house.
+- **Home** – one screen: the house picture and buttons to each section page (#/elevation, #/floor-plans, #/bedrooms, #/kitchen).
 - **Instructions** – a numbered list of points for the builder.
 
 The website is **read-only**: visitors can only view it.
@@ -30,7 +30,7 @@ Then open the link it prints (usually http://localhost:5173).
 ## Add house pictures
 
 1. Put the photos in `src/assets/`.
-2. Edit `src/data/houseImages.js` – import the photo and add it to a section.
+2. Edit `src/data/houseImages.js` – import the photo and add it to a section. `homeButtons` at the bottom sets which sections get a button on Home.
 
 Missing pictures show a placeholder.
 

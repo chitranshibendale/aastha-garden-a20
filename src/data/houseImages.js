@@ -21,10 +21,13 @@ export const heroImage = {
   title: 'Front Elevation',
 }
 
-// Each section has either `images` directly, or `groups` (sub-sections) that each have `images`.
+// Each section gets its own page at  #/<id>  (e.g. #/kitchen).
+// A section has either `images` directly, or `groups` (sub-sections) that each have `images`.
 // To add a photo to a placeholder, import it above and replace `src: null` with its name.
 export const gallery = [
   {
+    id: 'elevation',
+    icon: '🏠',
     section: 'Elevation',
     images: [
       { src: elevation, title: 'Front Elevation', caption: '' },
@@ -32,6 +35,8 @@ export const gallery = [
     ],
   },
   {
+    id: 'floor-plans',
+    icon: '📐',
     section: 'Floor Plans',
     images: [
       { src: null, title: 'Ground Floor Plan', caption: '' },
@@ -39,6 +44,8 @@ export const gallery = [
     ],
   },
   {
+    id: 'doors',
+    icon: '🚪',
     section: 'Doors',
     images: [
       { src: entranceDoor, title: 'Entrance Door', caption: 'Colour: brown' },
@@ -46,6 +53,8 @@ export const gallery = [
     ],
   },
   {
+    id: 'bedrooms',
+    icon: '🛏️',
     section: 'Bedrooms',
     groups: [
       {
@@ -79,6 +88,8 @@ export const gallery = [
     ],
   },
   {
+    id: 'kitchen',
+    icon: '🍳',
     section: 'Kitchen',
     images: [
       { src: kitchen, title: 'Kitchen', caption: '' },
@@ -87,9 +98,14 @@ export const gallery = [
     ],
   },
   {
+    id: 'common-bathroom',
+    icon: '🚿',
     section: 'Common Bathroom',
     images: [
       { src: null, title: 'Common Toilet / Bathroom', caption: 'Ground floor' },
     ],
   },
 ]
+
+// Buttons shown on the Home page, in this order (section ids from above).
+export const homeButtons = ['elevation', 'floor-plans', 'bedrooms', 'kitchen']
