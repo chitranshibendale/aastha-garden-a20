@@ -16,6 +16,7 @@ import groundFloorPlan from '../assets/Ground Floor Plan.png'
 import firstFloorPlan from '../assets/First Floor Plan.webp'
 import ffBigDressing from '../assets/FF Big Bedroom - Dressing Room.jpg'
 import ffBigDressingLayout from '../assets/FF Big Bedroom - Dressing Room Layout.jpg'
+import gfBathroomLayout from '../assets/GF Attached Bathroom - Layout.jpg'
 
 export const heroImage = {
   src: elevation,
@@ -93,6 +94,14 @@ export const gallery = [
     section: 'Attached Bathroom',
     note: 'Attached to the bedroom · 8\'0" × 5\'0" · Shower 3\'0" × 5\'0"',
     images: [
+      {
+        src: gfBathroomLayout,
+        title: 'Bathroom Layout',
+        caption: 'Toilet on the left · L-shaped vanity ahead · Shower 3 × 5 ft on the right · Entrance 2.5 ft',
+        prompts: [
+          "Ground Floor Attached Washroom Layout – 8 ft × 5 ft\nOrientation:\n\n* Horizontal rectangular layout: 8 ft × 5 ft.\n* Top: West (8 ft).\n* Bottom: East (8 ft).\n* Left: South (5 ft).\n* Right: North (5 ft).\n\nFixture placement:\n\n* Entrance: East wall, within the dry area; 2.5 ft wide.\n* Toilet: Against the south wall, towards the east, facing north. Allocate 3 ft seating space along the south wall.\n* Jet spray: East wall, on the right when seated.\n* L-shaped vanity: Entirely along the west wall, total length 5 ft.\n   * First 2 ft from the south wall: 1 ft depth.\n   * Remaining 3 ft towards the shower: 2 ft depth, including washbasin.\n* Shower area: Rightmost section, 3 ft horizontally × 5 ft vertically.\n* Shower fittings: East wall.\n* Glass partition: 3 ft fixed glass + 2 ft shower entrance.\n* Shower entrance: From the south side of the shower area, towards the east wall.\n\nUpon entering, the toilet is on the left, vanity straight ahead and shower on the right.\nDrawing requirements: Show all dimensions using double-headed arrows. Maintain accurate proportions and directions. Do not rotate, mirror or relocate fixtures. No additional information panels or legends.\nInterior theme: Warm beige, ivory cream and brushed champagne gold.",
+        ],
+      },
       { src: null, title: 'Attached Bathroom', caption: '', prompts: [] },
     ],
   },
