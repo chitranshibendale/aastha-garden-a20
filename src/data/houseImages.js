@@ -33,8 +33,8 @@ export const heroImage = {
 // `prompts`: the AI prompts used to generate that picture, e.g.
 //   prompts: ['First prompt…', 'Refined prompt…']
 // Tap the eye icon on a photo to see them.
-// `important`: must-follow notes for the builder; shown by the ⚠ icon, e.g.
-//   important: ['Wall-mounted tap: …']
+// A room's `important` list (on the room, not a photo) shows as an
+// "Important" button under the room title.
 export const gallery = [
   {
     id: 'elevation',
@@ -98,6 +98,10 @@ export const gallery = [
     floor: 'ground-floor',
     section: 'Attached Bathroom',
     note: 'Attached to the bedroom · 8\'0" × 5\'0" · Shower 3\'0" × 5\'0"',
+    important: [
+      "Wall-Mounted Tap: The tap must be attached directly to the west wall, below the mirror and above the under-mount washbasin, not on the countertop.",
+      "Shower Glass Protection: Apply Marbion Shield SPF to the shower glass partition. It provides an ultra-clear protective layer designed to help reduce water spots, soap residue and everyday buildup, making cleaning easier while preserving the original clarity and transparency of the glass.",
+    ],
     specs: {
       title: 'Colour & Interior Specifications',
       theme: 'Warm Beige + Ivory Cream + Champagne Gold',
@@ -133,9 +137,6 @@ export const gallery = [
         caption: 'Glass storage 2 ft · Fluted vanity, wall-mounted tap & backlit mirror 3 ft · Glass shower partition 3 ft',
         prompts: [
           "Ground Floor Attached Washroom – West Wall (8 ft)\n\n1. Storage Section – 2 ft × 1 ft\n• Transparent glass cabinet with built-in warm LED lighting.\n• Bathroom essentials storage (soap, shower gel, shampoo, etc.).\n• Lower cabinet for concealed toilet brush storage.\n• Vertical champagne gold handles.\n• No exposed countertop.\n\n2. Washbasin & Vanity Section – 3 ft × 2 ft\n• Ceramic white under-mount washbasin.\n• 3 ft wide rounded rectangular mirror with backlit LED lighting.\n• Fluted vanity cabinets with vertical champagne gold handles.\n• Washroom essentials storage (Harpic, Colin, bathroom cleaner, detergent, etc.).\n\n3. Vanity Structure\n• L-shaped stepped vanity with a total length of 5 ft.\n• First 2 ft from the south wall: 1 ft depth.\n• Remaining 3 ft towards the shower: 2 ft depth.\n• Both sections attached to the west wall.\n• Floor-standing vanity with no gap underneath.\n\n4. Shower Partition – 3 ft\n• Transparent toughened glass partition.\n• Champagne gold partition frame.\n• No shower fittings on the west wall.\n\n5. Colour Specifications\nWest wall tiles – Warm Beige – #D5C2AB\nVanity cabinets – Soft Sand Beige – #C5B39E\nCountertop – Warm Ivory Cream – #F3E7D7\nUnder-mount basin – Ceramic White – #FAF8F3\nTap, handles and frames – Brushed Champagne Gold – #C4A575\nFloor tiles – Light Beige – #E2D3BF\nStorage and partition glass – Transparent – Clear toughened glass",
-        ],
-        important: [
-          "Wall-mounted tap: The tap must be attached directly to the west wall, below the mirror and above the under-mount washbasin. It must not be mounted on the countertop.",
         ],
       },
       {

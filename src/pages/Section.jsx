@@ -69,6 +69,21 @@ export default function Section() {
         )}
         <h1 className="page-title reveal" style={{ '--d': 1 }}>{space.section}</h1>
         {space.note && <p className="page-note reveal" style={{ '--d': 2 }}>{space.note}</p>}
+        {space.important?.length > 0 && (
+          <button
+            type="button"
+            className="imp-btn reveal"
+            style={{ '--d': 2 }}
+            onClick={() => setPromptFor({ img: { title: space.section, important: space.important }, kind: 'important' })}
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3.2 21.5 19.5H2.5z" />
+              <path d="M12 9.5v4.5" />
+              <path d="M12 16.8h.01" />
+            </svg>
+            Important details <b>{space.important.length}</b>
+          </button>
+        )}
       </header>
 
       {space.images && renderGrid(space.images)}

@@ -49,7 +49,6 @@ export default function Lightbox({ images, index, onIndex, onClose, onPrompts })
           {onPrompts && (
             <>
               <PromptButton className="lb-prompt" count={(img.prompts || []).length} onClick={() => onPrompts(img, 'prompts')} />
-              <PromptButton className="lb-prompt" kind="important" count={(img.important || []).length} onClick={() => onPrompts(img, 'important')} />
             </>
           )}
           <button className="lb-btn" onClick={onClose} aria-label="Close">✕</button>

@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react'
 // Panel listing the AI prompts saved for one picture, each with a Copy button.
 const KINDS = {
   prompts: { eyebrow: 'AI prompts', item: 'Prompt', empty: 'No prompt saved for this picture yet.' },
-  important: { eyebrow: 'Important details', item: 'Important', empty: 'No important details for this picture yet.' },
+  important: { eyebrow: 'Important details', item: 'Important', empty: 'No important details yet.' },
 }
 
 export default function PromptSheet({ image, kind = 'prompts', onClose }) {

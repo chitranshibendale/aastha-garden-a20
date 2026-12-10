@@ -2,7 +2,7 @@ import { useState } from 'react'
 import PromptButton from './PromptButton.jsx'
 
 // Shows the image if it exists, otherwise an elegant "awaited" placeholder.
-export default function ImageCard({ src, title, caption, prompts = [], important = [], onOpen, onPrompts, index = 0 }) {
+export default function ImageCard({ src, title, caption, prompts = [], onOpen, onPrompts, index = 0 }) {
   const [failed, setFailed] = useState(false)
   const hasImage = src && !failed
 
@@ -20,7 +20,6 @@ export default function ImageCard({ src, title, caption, prompts = [], important
             {onPrompts && (
               <div className="photo-actions">
                 <PromptButton count={prompts.length} onClick={() => onPrompts('prompts')} />
-                <PromptButton kind="important" count={important.length} onClick={() => onPrompts('important')} />
               </div>
             )}
           </>
