@@ -147,6 +147,7 @@ export const gallery = [
           "Ground Floor Attached Washroom – Shower Area (5 ft × 3 ft)\n\n1. Layout & Fixtures\nNorth wall: 5 ft wide.\nEast wall: 3 ft wide, with rain shower, handheld shower, tap and mixer controls.\nGlass partition: 3 ft wide, towards the west side.\nOpen entrance: 2 ft wide, towards the east side, without a glass door.\n\n2. Built-in Niche Storage\nSingle rectangular recessed shelf inside the north wall, towards the west side.\nIntegrated warm LED strip lighting.\nPositioned at a comfortable accessible height, away from the ceiling.\nStorage for shampoo, shower gel, conditioner and other shower essentials.\n\n3. Drainage\nDrain location: North-east corner of the shower floor, as per Vastu preference.\nFloor slope: 1–2% towards the north-east drainage outlet.\n\n4. Colour Specifications\nWall tiles – Warm Beige – #D5C2AB\nAnti-slip floor tiles – Light Beige – #E2D3BF\nNiche interior – Warm Ivory Cream – #F3E7D7\nShower fittings – Brushed Champagne Gold – #C4A575\nGlass partition frame – Champagne Gold – #C4A575\nDrain cover – Champagne Gold – #C4A575\nGlass partition – Transparent – Clear toughened glass",
         ],
       },
+      { src: null, title: 'Ceiling', caption: '', prompts: [] },
     ],
   },
   {

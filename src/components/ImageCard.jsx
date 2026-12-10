@@ -29,7 +29,7 @@ export default function ImageCard({ src, title, caption, prompts = [], onOpen, o
               <path d="M6 40V18L24 6l18 12v22" />
               <path d="M18 40V28h12v12" />
             </svg>
-            <span>Photograph awaited</span>
+            <span>Pending</span>
           </div>
         )}
       </div>
