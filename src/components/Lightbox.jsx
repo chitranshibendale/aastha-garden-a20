@@ -46,7 +46,12 @@ export default function Lightbox({ images, index, onIndex, onClose, onPrompts })
       <div className="lb-top">
         <span className="lb-count">{many ? `${index + 1} / ${images.length}` : ''}</span>
         <div className="lb-actions">
-          {onPrompts && <PromptButton className="lb-prompt" count={(img.prompts || []).length} onClick={() => onPrompts(img)} />}
+          {onPrompts && (
+            <>
+              <PromptButton className="lb-prompt" count={(img.prompts || []).length} onClick={() => onPrompts(img, 'prompts')} />
+              <PromptButton className="lb-prompt" kind="important" count={(img.important || []).length} onClick={() => onPrompts(img, 'important')} />
+            </>
+          )}
           <button className="lb-btn" onClick={onClose} aria-label="Close">✕</button>
         </div>
       </div>

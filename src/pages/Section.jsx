@@ -53,7 +53,7 @@ export default function Section() {
           {...img}
           index={n++}
           onOpen={() => setOpen(photos.indexOf(img))}
-          onPrompts={() => setPromptFor(img)}
+          onPrompts={(kind) => setPromptFor({ img, kind })}
         />
       ))}
     </div>
@@ -90,10 +90,10 @@ export default function Section() {
       {space.specs && <SpecSheet specs={space.specs} />}
 
       {open !== null && (
-        <Lightbox images={photos} index={open} onIndex={setOpen} onClose={() => setOpen(null)} onPrompts={setPromptFor} />
+        <Lightbox images={photos} index={open} onIndex={setOpen} onClose={() => setOpen(null)} onPrompts={(img, kind) => setPromptFor({ img, kind })} />
       )}
 
-      {promptFor && <PromptSheet image={promptFor} onClose={() => setPromptFor(null)} />}
+      {promptFor && <PromptSheet image={promptFor.img} kind={promptFor.kind} onClose={() => setPromptFor(null)} />}
     </div>
   )
 }

@@ -406,8 +406,9 @@ main.container { padding-top: 8px; padding-bottom: 56px; min-height: calc(100vh 
 }
 
 /* ── AI prompt button & sheet ─────────────────────────────── */
+.photo-actions { position: absolute; left: 10px; top: 10px; z-index: 2; display: flex; gap: 6px; }
 .prompt-btn {
-  position: absolute; left: 10px; top: 10px; z-index: 2;
+  position: relative;
   width: 30px; height: 30px; padding: 0; border-radius: 50%;
   display: inline-flex; align-items: center; justify-content: center;
   border: 1px solid rgba(255, 255, 255, 0.22); background: rgba(20, 18, 15, 0.55); cursor: pointer;
@@ -423,7 +424,7 @@ main.container { padding-top: 8px; padding-bottom: 56px; min-height: calc(100vh 
   background: var(--gold); box-shadow: 0 0 0 2px rgba(20, 18, 15, 0.8);
 }
 .lb-actions { display: flex; align-items: center; gap: 10px; }
-.lb-prompt { position: relative; left: auto; top: auto; width: 46px; height: 46px; }
+.lb-prompt { width: 46px; height: 46px; }
 .lb-prompt svg { width: 20px; height: 20px; }
 .lb-prompt .prompt-dot { top: 6px; right: 6px; }
 
@@ -501,4 +502,16 @@ main.container { padding-top: 8px; padding-bottom: 56px; min-height: calc(100vh 
 
 @media (max-width: 640px) {
   .swatches { grid-template-columns: 1fr; }
+}
+
+/* Important-details icon: amber when the picture has notes */
+.prompt-btn--important svg { stroke-linecap: round; }
+.prompt-btn--important.has-items { background: rgba(196, 120, 40, 0.92); border-color: rgba(255, 214, 160, 0.6); }
+.prompt-btn--important.has-items .prompt-dot { display: none; }
+.prompt-btn--important.has-items:hover { background: var(--gold); }
+.sheet--important .eyebrow { color: #b4661f; }
+.sheet--important .prompt-meta span { color: #b4661f; }
+.sheet--important .prompt-list p { background: rgba(196, 120, 40, 0.09); border-left: 3px solid #c47828; }
+@media (prefers-color-scheme: dark) {
+  .sheet--important .eyebrow, .sheet--important .prompt-meta span { color: #f0a85e; }
 }

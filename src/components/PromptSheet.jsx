@@ -1,9 +1,15 @@
 import { useEffect, useState } from 'react'
 
 // Panel listing the AI prompts saved for one picture, each with a Copy button.
-export default function PromptSheet({ image, onClose }) {
+const KINDS = {
+  prompts: { eyebrow: 'AI prompts', item: 'Prompt', empty: 'No prompt saved for this picture yet.' },
+  important: { eyebrow: 'Important details', item: 'Important', empty: 'No important details for this picture yet.' },
+}
+
+export default function PromptSheet({ image, kind = 'prompts', onClose }) {
+  const k = KINDS[kind]
   const [copied, setCopied] = useState(null)
-  const prompts = image.prompts || []
+  const prompts = image[kind] || []
 
   useEffect(() => {
     const onKey = (e) => {
@@ -38,12 +44,12 @@ export default function PromptSheet({ image, onClose }) {
 
   return (
     <div className="sheet-backdrop" onClick={onClose}>
-      <div className="sheet" role="dialog" aria-modal="true" aria-label={`AI prompts for ${image.title}`} onClick={(e) => e.stopPropagation()}>
+      <div className={`sheet sheet--${kind}`} role="dialog" aria-modal="true" aria-label={`${k.eyebrow} for ${image.title}`} onClick={(e) => e.stopPropagation()}>
         <div className="sheet-grip" aria-hidden="true" />
         <div className="sheet-head">
           {image.src && <img src={image.src} alt="" />}
           <div>
-            <p className="eyebrow">AI prompts</p>
+            <p className="eyebrow">{k.eyebrow}</p>
             <h2>{image.title}</h2>
           </div>
           <button className="sheet-close" onClick={onClose} aria-label="Close">✕</button>
@@ -52,14 +58,14 @@ export default function PromptSheet({ image, onClose }) {
         <div className="sheet-body">
           {prompts.length === 0 ? (
             <div className="sheet-empty">
-              <p>No prompt saved for this picture yet.</p>
+              <p>{k.empty}</p>
             </div>
           ) : (
             <ol className="prompt-list">
               {prompts.map((text, i) => (
                 <li key={i}>
                   <div className="prompt-meta">
-                    <span>{prompts.length > 1 ? `Prompt ${i + 1}` : 'Prompt'}</span>
+                    <span>{prompts.length > 1 ? `${k.item} ${i + 1}` : k.item}</span>
                     <button onClick={() => copy(text, i)} className={copied === i ? 'is-copied' : ''}>
                       {copied === i ? '✓ Copied' : 'Copy'}
                     </button>
