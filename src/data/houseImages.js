@@ -21,6 +21,7 @@ import gfBathroomSouthEast from '../assets/GF Attached Bathroom - South-East Sec
 import gfBathroomWestWall from '../assets/GF Attached Bathroom - West Wall.webp'
 import gfBathroomShower from '../assets/GF Attached Bathroom - Shower Area.webp'
 import otsWashingMachine from '../assets/OTS - Washing Machine Area.webp'
+import otsSouthWallSection from '../assets/OTS - South Wall Sectional View.webp'
 
 export const heroImage = {
   src: elevation,
@@ -184,6 +185,14 @@ export const gallery = [
         caption: '',
         prompts: [
           "OTS – Washing Machine Area\n\n• OTS Dimensions: 7 ft 8 in × 3 ft.\n• Washing Machine Placement: South wall, towards the west wall, facing north.\n• Machine Width: Approximately 2 ft.\n• Gap Between Machine and East Wall: Approximately 1 ft.\n• Platform Height: 2 ft above floor level.\n• Platform Material: Structurally reinforced RCC.\n• Socket Point: South wall, towards the east side, with earthing and weatherproof protection.\n• Water Inlet: Concealed connection with an accessible shut-off valve on the south wall, towards the east side.\n• Drain Outlet: South wall, towards the east side, with concealed wastewater plumbing.\n• Entrance Door: East wall, towards the northeast corner.\n• Colour Theme: Warm beige.\n• Interior: Plain walls, no overhead storage, ceiling, rods or decorative mountings.",
+        ],
+      },
+      {
+        src: otsSouthWallSection,
+        title: 'South Wall – Sectional View',
+        caption: '',
+        prompts: [
+          "Sectional View – South Wall (Behind the Tiles)\n\n• Electrical Conduit: Concealed wiring from the distribution board (DB), proposed 2.5 sq. mm wiring and 16A earthed socket.\n• Cold Water Supply Pipe: Concealed ½-inch (15 mm) CPVC/PPR pipe.\n• Shut-off Valve: Accessible through a recessed wall box for controlling the water supply.\n• Wastewater Drain Pipe: Concealed 50 mm (2-inch) PVC pipe with P-trap and vent provision, connected to the main wastewater drainage line.\n• Brick/Block Wall: Approximately 115 mm thick, subject to structural suitability.\n• Plaster Thickness: 12–15 mm.\n• Tile Adhesive Thickness: 4–6 mm.\n• Tile Finish: Warm beige.\n• RCC Platform: 2 ft high, structurally reinforced to withstand washing machine weight and spin-cycle vibrations.",
         ],
       },
     ],
