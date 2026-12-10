@@ -69,6 +69,17 @@ export const gallery = [
     ],
   },
 
+  {
+    id: 'common-bathroom',
+    floor: 'ground-floor',
+    section: 'Common Bathroom',
+    note: 'Toilet + bath 8\'0" × 4\'8" · Basin area 5\'0" × 3\'0"',
+    images: [
+      { src: null, title: 'Common Toilet / Bathroom', caption: '' },
+      { src: null, title: 'Basin Area', caption: '' },
+    ],
+  },
+
   // ── First floor rooms ──
   {
     id: 'first-floor-bedrooms',
@@ -108,13 +119,6 @@ export const gallery = [
       { src: doubleDoor, title: 'Double Door Design', caption: '' },
     ],
   },
-  {
-    id: 'common-bathroom',
-    section: 'Common Bathroom',
-    images: [
-      { src: null, title: 'Common Toilet / Bathroom', caption: 'Ground floor' },
-    ],
-  },
 ]
 
 // Floor pages: show a button for each room on that floor, in this order.
@@ -122,7 +126,7 @@ export const floors = [
   {
     id: 'ground-floor',
     section: 'Ground Floor',
-    rooms: ['kitchen', 'ground-floor-bedroom'],
+    rooms: ['kitchen', 'ground-floor-bedroom', 'common-bathroom'],
   },
   {
     id: 'first-floor',
