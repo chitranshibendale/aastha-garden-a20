@@ -19,7 +19,6 @@ export default function Section() {
 
   const all = sectionImages(space)
   const photos = all.filter((i) => i.src)
-  const awaited = all.length - photos.length
   const floor = space.floor && getSpace(space.floor)
   const pos = homeButtons.indexOf(space.id)
 
@@ -30,10 +29,6 @@ export default function Section() {
         <header className="floor-head">
           <p className="eyebrow reveal">Space {pad(pos + 1)} of {pad(homeButtons.length)}</p>
           <h1 className="page-title reveal" style={{ '--d': 1 }}>{space.section}</h1>
-          <p className="page-meta reveal" style={{ '--d': 2 }}>
-            <span>{plural(space.rooms.length, 'room')}</span>
-            <span>{plural(photos.length, 'photo')}</span>
-          </p>
         </header>
         <div className={`room-tiles rooms-${space.rooms.length}`}>
           {space.rooms.map(getSpace).map((room, i) => (
@@ -74,11 +69,6 @@ export default function Section() {
         )}
         <h1 className="page-title reveal" style={{ '--d': 1 }}>{space.section}</h1>
         {space.note && <p className="page-note reveal" style={{ '--d': 2 }}>{space.note}</p>}
-        <p className="page-meta reveal" style={{ '--d': 2 }}>
-          <span>{plural(photos.length, 'photo')}</span>
-          {awaited > 0 && <span>{awaited} coming soon</span>}
-          {photos.length > 0 && <span className="meta-tip">Tap a photo to view</span>}
-        </p>
       </header>
 
       {space.images && renderGrid(space.images)}
