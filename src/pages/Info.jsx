@@ -1,16 +1,15 @@
 // Points come from src/data/instructions.json (a list of strings).
-import { Link } from 'react-router-dom'
+// Not linked from the header for now; still reachable at /info.
 import instructions from '../data/instructions.json'
 
 export default function Info() {
   return (
     <>
       <header className="page-hero">
-        <Link to="/" className="back-link">← All spaces</Link>
         <p className="eyebrow reveal">For the site team</p>
         <h1 className="page-title reveal" style={{ '--d': 1 }}>Instructions</h1>
         <p className="page-meta reveal" style={{ '--d': 2 }}>
-          {instructions.length === 0 ? 'Nothing pending right now' : `${instructions.length} point${instructions.length === 1 ? '' : 's'}`}
+          <span>{instructions.length === 0 ? 'Nothing pending right now' : `${instructions.length} point${instructions.length === 1 ? '' : 's'}`}</span>
         </p>
       </header>
 

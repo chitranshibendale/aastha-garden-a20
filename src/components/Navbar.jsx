@@ -1,18 +1,36 @@
-import { NavLink } from 'react-router-dom'
+import { useEffect, useRef } from 'react'
+import { Link, NavLink, useLocation } from 'react-router-dom'
+import BrandMark from './BrandMark.jsx'
+import { gallery, homeButtons } from '../data/houseImages.js'
+
+const spaces = homeButtons.map((id) => gallery.find((g) => g.id === id)).filter(Boolean)
 
 export default function Navbar() {
+  const { pathname } = useLocation()
+  const isHome = pathname === '/'
+  const tabsRef = useRef(null)
+
+  // Keep the current space's tab in view on small screens.
+  useEffect(() => {
+    tabsRef.current?.querySelector('.active')?.scrollIntoView({ block: 'nearest', inline: 'nearest' })
+  }, [pathname])
+
   return (
     <header className="navbar">
       <div className="container nav-inner">
-        <NavLink to="/" className="brand" aria-label="Aastha Garden A20 – home">
-          <span className="monogram">A20</span>
-          <span className="brand-name">Aastha Garden</span>
-        </NavLink>
-        <nav className="nav-links">
-          <NavLink to="/" end>Home</NavLink>
-          <NavLink to="/info">Instructions</NavLink>
-        </nav>
+        <Link to="/" className="brand" aria-label="Aastha Garden A20 – home">
+          <BrandMark />
+        </Link>
       </div>
+      {!isHome && (
+        <nav className="space-tabs" aria-label="Spaces" ref={tabsRef}>
+          <div className="container space-tabs-inner">
+            {spaces.map((s) => (
+              <NavLink key={s.id} to={`/${s.id}`}>{s.section}</NavLink>
+            ))}
+          </div>
+        </nav>
+      )}
     </header>
   )
 }

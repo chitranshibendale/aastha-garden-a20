@@ -30,6 +30,7 @@ export const gallery = [
     id: 'elevation',
     icon: '🏠',
     section: 'Elevation',
+    cover: elevation2, // picture on the Home tile (otherwise the first photo is used)
     images: [
       { src: elevation, title: 'Front Elevation', caption: '' },
       { src: elevation2, title: 'Front Elevation II', caption: '' },
@@ -110,3 +111,9 @@ export const gallery = [
 
 // Buttons shown on the Home page, in this order (section ids from above).
 export const homeButtons = ['elevation', 'floor-plans', 'bedrooms', 'kitchen']
+
+// All pictures of a section in page order (sub-sections flattened).
+export const sectionImages = (section) => [
+  ...(section.images || []),
+  ...(section.groups || []).flatMap((g) => g.images),
+]
