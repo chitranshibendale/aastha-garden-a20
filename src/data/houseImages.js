@@ -18,6 +18,7 @@ import ffBigDressing from '../assets/FF Big Bedroom - Dressing Room.jpg'
 import ffBigDressingLayout from '../assets/FF Big Bedroom - Dressing Room Layout.jpg'
 import gfBathroomLayout from '../assets/GF Attached Bathroom - Layout.jpg'
 import gfBathroomSouthEast from '../assets/GF Attached Bathroom - South-East Section.jpg'
+import gfBathroomWestWall from '../assets/GF Attached Bathroom - West Wall.webp'
 
 export const heroImage = {
   src: elevation,
@@ -121,6 +122,14 @@ export const gallery = [
         caption: 'Toilet wall · Jet spray, flush plate & paper holder in champagne gold · Ventilation window',
         prompts: [
           "Ground Floor Attached Washroom – South-East Section\n\n1. East Wall – 2 ft\nWall colour: Warm Beige (#D5C2AB), marble-effect tiles.\nJet spray: Brushed Champagne Gold (#C4A575), mounted 2.2 ft above the floor.\nFlush button: Brushed Champagne Gold (#C4A575), mounted 2.7 ft above the floor.\nToilet paper holder: Brushed Champagne Gold (#C4A575), mounted 2.2 ft above the floor, directly below the flush button.\nMaintain a maximum 1–2 inch gap between the flush plate and toilet paper holder.\nPosition the jet spray close to the flush button, ensuring comfortable access to all three accessories while seated.\n\n2. South Wall – 5 ft\nWall colour: Warm Beige (#D5C2AB), marble-effect tiles.\nWall-mounted toilet: Ceramic White (#FAF8F3), positioned towards the southeast corner, facing north.\nVentilation window: Located at the top of the south wall, towards the southwest corner.\nWindow frame: Soft Sand Beige (#C5B39E).\nNo recessed storage, decorative niches or toilet brush holders on the wall.\n\n3. Floor\nColour: Light Beige (#E2D3BF).\nFinish: Matte anti-slip tiles.",
+        ],
+      },
+      {
+        src: gfBathroomWestWall,
+        title: 'West Wall – 8 ft',
+        caption: 'Glass storage 2 ft · Fluted vanity with backlit mirror 3 ft · Glass shower partition 3 ft',
+        prompts: [
+          "Ground Floor Attached Washroom – West Wall (8 ft)\n\n1. Storage Section – 2 ft × 1 ft\nUpper cabinet: Transparent glass storage for soap, shampoo, shower gel and personal care essentials.\nUpper cabinet occupies the entire 1 ft depth, leaving no exposed countertop.\nLower cabinet: Concealed toilet brush storage.\nFloor-standing cabinet with no gap underneath.\nVertical champagne gold handles.\n\n2. Washbasin & Vanity Section – 3 ft × 2 ft\nCeramic white under-mount washbasin.\n3 ft wide rounded rectangular backlit mirror.\nFloor-standing fluted vanity cabinet.\nLower cabinet storage for Harpic, Colin, bathroom cleaners and liquid detergents.\nVertical champagne gold handles and faucet.\n\n3. Shower Section – 3 ft\nTransparent toughened glass partition.\nChampagne gold partition frame.\nNo shower fittings on the west wall.\n\n4. Colour Specifications\nWest wall tiles – Warm Beige – #D5C2AB\nVanity cabinets – Soft Sand Beige – #C5B39E\nCountertop – Warm Ivory Cream – #F3E7D7\nUnder-mount basin – Ceramic White – #FAF8F3\nHandles, faucet and frames – Brushed Champagne Gold – #C4A575\nFloor tiles – Light Beige – #E2D3BF\nUpper storage glass – Transparent – Clear glass\nShower partition – Transparent – Clear toughened glass",
         ],
       },
     ],
