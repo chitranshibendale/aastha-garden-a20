@@ -525,3 +525,6 @@ main.container { padding-top: 8px; padding-bottom: 56px; min-height: calc(100vh 
   .imp-btn { color: #f0a85e; }
   .sheet--important .eyebrow, .sheet--important .prompt-meta span { color: #f0a85e; }
 }
+/* An odd last room button spans the full row */
+.room-tiles .tile:last-child:nth-child(odd) { grid-column: 1 / -1; }
+@media (min-width: 900px) { .room-tiles .tile:last-child:nth-child(odd) { grid-column: auto; } }

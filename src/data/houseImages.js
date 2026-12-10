@@ -163,6 +163,14 @@ export const gallery = [
     ],
   },
 
+  {
+    id: 'ots',
+    floor: 'ground-floor',
+    section: 'OTS',
+    note: 'Open to Sky',
+    images: [],
+  },
+
   // ── First floor rooms ──
   {
     id: 'first-floor-bedrooms',
@@ -209,7 +217,7 @@ export const floors = [
   {
     id: 'ground-floor',
     section: 'Ground Floor',
-    rooms: ['hall', 'kitchen', 'ground-floor-bedroom', 'ground-floor-dressing-room', 'ground-floor-bathroom', 'common-bathroom'],
+    rooms: ['hall', 'kitchen', 'ground-floor-bedroom', 'ground-floor-dressing-room', 'ground-floor-bathroom', 'common-bathroom', 'ots'],
   },
   {
     id: 'first-floor',
