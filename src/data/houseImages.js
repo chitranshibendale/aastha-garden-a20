@@ -19,6 +19,7 @@ import ffBigDressingLayout from '../assets/FF Big Bedroom - Dressing Room Layout
 import gfBathroomLayout from '../assets/GF Attached Bathroom - Layout.jpg'
 import gfBathroomSouthEast from '../assets/GF Attached Bathroom - South-East Section.jpg'
 import gfBathroomWestWall from '../assets/GF Attached Bathroom - West Wall.webp'
+import gfBathroomShower from '../assets/GF Attached Bathroom - Shower Area.webp'
 
 export const heroImage = {
   src: elevation,
@@ -130,6 +131,14 @@ export const gallery = [
         caption: 'Glass storage 2 ft · Fluted vanity with backlit mirror 3 ft · Glass shower partition 3 ft',
         prompts: [
           "Ground Floor Attached Washroom – West Wall (8 ft)\n\n1. Storage Section – 2 ft × 1 ft\nUpper cabinet: Transparent glass storage for soap, shampoo, shower gel and personal care essentials.\nUpper cabinet occupies the entire 1 ft depth, leaving no exposed countertop.\nLower cabinet: Concealed toilet brush storage.\nFloor-standing cabinet with no gap underneath.\nVertical champagne gold handles.\n\n2. Washbasin & Vanity Section – 3 ft × 2 ft\nCeramic white under-mount washbasin.\n3 ft wide rounded rectangular backlit mirror.\nFloor-standing fluted vanity cabinet.\nLower cabinet storage for Harpic, Colin, bathroom cleaners and liquid detergents.\nVertical champagne gold handles and faucet.\n\n3. Shower Section – 3 ft\nTransparent toughened glass partition.\nChampagne gold partition frame.\nNo shower fittings on the west wall.\n\n4. Colour Specifications\nWest wall tiles – Warm Beige – #D5C2AB\nVanity cabinets – Soft Sand Beige – #C5B39E\nCountertop – Warm Ivory Cream – #F3E7D7\nUnder-mount basin – Ceramic White – #FAF8F3\nHandles, faucet and frames – Brushed Champagne Gold – #C4A575\nFloor tiles – Light Beige – #E2D3BF\nUpper storage glass – Transparent – Clear glass\nShower partition – Transparent – Clear toughened glass",
+        ],
+      },
+      {
+        src: gfBathroomShower,
+        title: 'Shower Area – 5 ft × 3 ft',
+        caption: 'Rain & handheld shower on east wall · LED niche · 3 ft glass + 2 ft open entry · Drain north-east',
+        prompts: [
+          "Ground Floor Attached Washroom – Shower Area (5 ft × 3 ft)\n\n1. Layout & Fixtures\nNorth wall: 5 ft wide.\nEast wall: 3 ft wide, with rain shower, handheld shower, tap and mixer controls.\nGlass partition: 3 ft wide, towards the west side.\nOpen entrance: 2 ft wide, towards the east side, without a glass door.\n\n2. Built-in Niche Storage\nSingle rectangular recessed shelf inside the north wall, towards the west side.\nIntegrated warm LED strip lighting.\nPositioned at a comfortable accessible height, away from the ceiling.\nStorage for shampoo, shower gel, conditioner and other shower essentials.\n\n3. Drainage\nDrain location: North-east corner of the shower floor, as per Vastu preference.\nFloor slope: 1–2% towards the north-east drainage outlet.\n\n4. Colour Specifications\nWall tiles – Warm Beige – #D5C2AB\nAnti-slip floor tiles – Light Beige – #E2D3BF\nNiche interior – Warm Ivory Cream – #F3E7D7\nShower fittings – Brushed Champagne Gold – #C4A575\nGlass partition frame – Champagne Gold – #C4A575\nDrain cover – Champagne Gold – #C4A575\nGlass partition – Transparent – Clear toughened glass",
         ],
       },
     ],
