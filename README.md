@@ -39,3 +39,13 @@ Missing pictures show a placeholder.
 1. Create a GitHub repository and push this folder to the `main` branch.
 2. On GitHub: **Settings → Pages → Source: GitHub Actions**.
 3. Every push to `main` deploys automatically (`.github/workflows/deploy.yml`).
+
+## AI prompts for a picture
+
+Every picture in `src/data/houseImages.js` has a `prompts` list. Put the AI prompts used to make that picture there:
+
+```js
+{ src: kitchen, title: 'Kitchen', caption: '', prompts: ['First prompt…', 'Refined prompt…'] }
+```
+
+On the site, the ✦ Prompt button on the photo (and in the full-screen viewer) shows them with a Copy button.

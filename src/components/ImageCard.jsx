@@ -1,7 +1,8 @@
 import { useState } from 'react'
+import PromptButton from './PromptButton.jsx'
 
 // Shows the image if it exists, otherwise an elegant "awaited" placeholder.
-export default function ImageCard({ src, title, caption, onOpen, index = 0 }) {
+export default function ImageCard({ src, title, caption, prompts = [], onOpen, onPrompts, index = 0 }) {
   const [failed, setFailed] = useState(false)
   const hasImage = src && !failed
 
@@ -16,6 +17,7 @@ export default function ImageCard({ src, title, caption, onOpen, index = 0 }) {
           <>
             <img src={src} alt={title} loading="lazy" onError={() => setFailed(true)} />
             <span className="zoom-hint" aria-hidden="true">⤢</span>
+            {onPrompts && <PromptButton count={prompts.length} onClick={onPrompts} />}
           </>
         ) : (
           <div className="placeholder">

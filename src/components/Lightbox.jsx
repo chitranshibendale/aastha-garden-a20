@@ -1,7 +1,8 @@
 import { useEffect, useRef } from 'react'
+import PromptButton from './PromptButton.jsx'
 
 // Full-screen photo viewer: swipe or use arrows to move between photos.
-export default function Lightbox({ images, index, onIndex, onClose }) {
+export default function Lightbox({ images, index, onIndex, onClose, onPrompts }) {
   const touch = useRef(null)
   const scroller = useRef(null)
   const img = images[index]
@@ -44,7 +45,10 @@ export default function Lightbox({ images, index, onIndex, onClose }) {
     <div className="lightbox" role="dialog" aria-modal="true" aria-label={img.title}>
       <div className="lb-top">
         <span className="lb-count">{many ? `${index + 1} / ${images.length}` : ''}</span>
-        <button className="lb-btn" onClick={onClose} aria-label="Close">✕</button>
+        <div className="lb-actions">
+          {onPrompts && <PromptButton className="lb-prompt" count={(img.prompts || []).length} onClick={() => onPrompts(img)} />}
+          <button className="lb-btn" onClick={onClose} aria-label="Close">✕</button>
+        </div>
       </div>
 
       <div

@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link, Navigate, useParams } from 'react-router-dom'
 import ImageCard from '../components/ImageCard.jsx'
 import Lightbox from '../components/Lightbox.jsx'
+import PromptSheet from '../components/PromptSheet.jsx'
 import SpaceTile from '../components/SpaceTile.jsx'
 import { getSpace, homeButtons, sectionImages } from '../data/houseImages.js'
 
@@ -23,6 +24,7 @@ function nextOf(space) {
 export default function Section() {
   const { sectionId } = useParams()
   const [open, setOpen] = useState(null)
+  const [promptFor, setPromptFor] = useState(null)
   const space = getSpace(sectionId)
   if (!space) return <Navigate to="/" replace />
 
@@ -63,7 +65,13 @@ export default function Section() {
   const renderGrid = (images) => (
     <div className="gallery-grid">
       {images.map((img, idx) => (
-        <ImageCard key={img.title + idx} {...img} index={n++} onOpen={() => setOpen(photos.indexOf(img))} />
+        <ImageCard
+          key={img.title + idx}
+          {...img}
+          index={n++}
+          onOpen={() => setOpen(photos.indexOf(img))}
+          onPrompts={() => setPromptFor(img)}
+        />
       ))}
     </div>
   )
@@ -108,8 +116,10 @@ export default function Section() {
       )}
 
       {open !== null && (
-        <Lightbox images={photos} index={open} onIndex={setOpen} onClose={() => setOpen(null)} />
+        <Lightbox images={photos} index={open} onIndex={setOpen} onClose={() => setOpen(null)} onPrompts={setPromptFor} />
       )}
+
+      {promptFor && <PromptSheet image={promptFor} onClose={() => setPromptFor(null)} />}
     </div>
   )
 }

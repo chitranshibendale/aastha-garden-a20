@@ -26,22 +26,25 @@ export const heroImage = {
 // A page has either `images` directly, or `groups` (sub-sections) that each have `images`.
 // Rooms have a `floor` (the floor page they belong to).
 // To add a photo to a placeholder, import it above and replace `src: null` with its name.
+// `prompts`: the AI prompts used to generate that picture, e.g.
+//   prompts: ['First prompt…', 'Refined prompt…']
+// Tap the ✦ icon on a photo to see them.
 export const gallery = [
   {
     id: 'elevation',
     section: 'Elevation',
     cover: elevation2, // picture on the Home tile (otherwise the first photo is used)
     images: [
-      { src: elevation, title: 'Front Elevation', caption: '' },
-      { src: elevation2, title: 'Front Elevation II', caption: '' },
+      { src: elevation, title: 'Front Elevation', caption: '', prompts: [] },
+      { src: elevation2, title: 'Front Elevation II', caption: '', prompts: [] },
     ],
   },
   {
     id: 'floor-plans',
     section: 'Floor Plans',
     images: [
-      { src: groundFloorPlan, title: 'Ground Floor Plan', caption: 'Tap to zoom' },
-      { src: firstFloorPlan, title: 'First Floor Plan', caption: 'Tap to zoom' },
+      { src: groundFloorPlan, title: 'Ground Floor Plan', caption: 'Tap to zoom', prompts: [] },
+      { src: firstFloorPlan, title: 'First Floor Plan', caption: 'Tap to zoom', prompts: [] },
     ],
   },
 
@@ -52,7 +55,7 @@ export const gallery = [
     section: 'Hall',
     note: 'Drawing room · 20\'0" × 22\'8"',
     images: [
-      { src: null, title: 'Hall', caption: '' },
+      { src: null, title: 'Hall', caption: '', prompts: [] },
     ],
   },
   {
@@ -61,9 +64,9 @@ export const gallery = [
     section: 'Kitchen',
     note: '10\'0" × 12\'6"',
     images: [
-      { src: kitchen, title: 'Kitchen', caption: '' },
-      { src: kitchenSink, title: 'Kitchen Sink System', caption: '' },
-      { src: kitchenCeiling, title: 'Kitchen False Ceiling', caption: '' },
+      { src: kitchen, title: 'Kitchen', caption: '', prompts: [] },
+      { src: kitchenSink, title: 'Kitchen Sink System', caption: '', prompts: [] },
+      { src: kitchenCeiling, title: 'Kitchen False Ceiling', caption: '', prompts: [] },
     ],
   },
   {
@@ -72,7 +75,7 @@ export const gallery = [
     section: 'Bedroom',
     note: '12\'0" × 14\'8"',
     images: [
-      { src: null, title: 'Bedroom', caption: '' },
+      { src: null, title: 'Bedroom', caption: '', prompts: [] },
     ],
   },
   {
@@ -81,7 +84,7 @@ export const gallery = [
     section: 'Dressing Room',
     note: 'Attached to the bedroom · 8\'0" × 4\'4" · Dressing table 4\'0" × 1\'6" with 4\'0" mirror · Wardrobe 2\'0" deep',
     images: [
-      { src: null, title: 'Dressing Room', caption: '' },
+      { src: null, title: 'Dressing Room', caption: '', prompts: [] },
     ],
   },
   {
@@ -90,7 +93,7 @@ export const gallery = [
     section: 'Attached Bathroom',
     note: 'Attached to the bedroom · 8\'0" × 5\'0" · Shower 3\'0" × 5\'0"',
     images: [
-      { src: null, title: 'Attached Bathroom', caption: '' },
+      { src: null, title: 'Attached Bathroom', caption: '', prompts: [] },
     ],
   },
   {
@@ -99,8 +102,8 @@ export const gallery = [
     section: 'Common Bathroom',
     note: 'Toilet + bath 8\'0" × 4\'8" · Basin area 5\'0" × 3\'0"',
     images: [
-      { src: null, title: 'Common Toilet / Bathroom', caption: '' },
-      { src: null, title: 'Basin Area', caption: '' },
+      { src: null, title: 'Common Toilet / Bathroom', caption: '', prompts: [] },
+      { src: null, title: 'Basin Area', caption: '', prompts: [] },
     ],
   },
 
@@ -115,20 +118,20 @@ export const gallery = [
         title: 'Bedroom',
         note: '12\'0" × 14\'8" back bedroom · Dressing 8\'0" × 8\'4" · Washroom 8\'0" × 5\'0"',
         images: [
-          { src: null, title: 'Bedroom', caption: '' },
-          { src: null, title: 'Attached Dressing Room', caption: '' },
-          { src: null, title: 'Attached Washroom', caption: '' },
+          { src: null, title: 'Bedroom', caption: '', prompts: [] },
+          { src: null, title: 'Attached Dressing Room', caption: '', prompts: [] },
+          { src: null, title: 'Attached Washroom', caption: '', prompts: [] },
         ],
       },
       {
         title: 'Big Bedroom (with Balcony)',
         note: '21\'0" × 12\'2" front bedroom · Dressing 8\'0" × 11\'0" · Washroom 8\'0" × 7\'4"',
         images: [
-          { src: null, title: 'Bedroom', caption: '' },
-          { src: null, title: 'Attached Balcony', caption: '' },
-          { src: ffBigDressing, title: 'Attached Dressing Room', caption: 'Design reference' },
-          { src: ffBigDressingLayout, title: 'Dressing Room Layout', caption: 'Wardrobe 3 ft deep · 3 ft walking space · Basin 4 ft · Dressing table 7 ft · Washroom door 3 ft' },
-          { src: null, title: 'Attached Washroom', caption: '' },
+          { src: null, title: 'Bedroom', caption: '', prompts: [] },
+          { src: null, title: 'Attached Balcony', caption: '', prompts: [] },
+          { src: ffBigDressing, title: 'Attached Dressing Room', caption: 'Design reference', prompts: [] },
+          { src: ffBigDressingLayout, title: 'Dressing Room Layout', caption: 'Wardrobe 3 ft deep · 3 ft walking space · Basin 4 ft · Dressing table 7 ft · Washroom door 3 ft', prompts: [] },
+          { src: null, title: 'Attached Washroom', caption: '', prompts: [] },
         ],
       },
     ],
@@ -139,8 +142,8 @@ export const gallery = [
     id: 'doors',
     section: 'Doors',
     images: [
-      { src: entranceDoor, title: 'Entrance Door', caption: 'Colour: brown' },
-      { src: doubleDoor, title: 'Double Door Design', caption: '' },
+      { src: entranceDoor, title: 'Entrance Door', caption: 'Colour: brown', prompts: [] },
+      { src: doubleDoor, title: 'Double Door Design', caption: '', prompts: [] },
     ],
   },
 ]
