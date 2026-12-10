@@ -102,6 +102,7 @@ export const gallery = [
       "Wall-Mounted Tap: The tap must be attached directly to the west wall, below the mirror and above the under-mount washbasin, not on the countertop.",
       "Shower Glass Protection:\n• Apply a transparent, nano-level hydrophobic coating to the shower glass partition, which helps water droplets roll off the glass.\n• Apply Marbion Shield SPF to the shower glass partition. It provides an ultra-clear protective layer designed to help reduce water spots, soap residue and everyday buildup, making cleaning easier while preserving the original clarity and transparency of the glass.",
       "Shower Glass Partition: The glass partition must be frameless. Top-hung sliding glass partition with no continuous bottom track on the floor.",
+      "Lighting: Integrated soft warm-white backlighting (3500K, HEX #FFF0D8) around the washbasin mirror and built-in golden warm-white lighting (3000K, HEX #FFE3B8) inside the transparent glass storage cabinet. All lighting must be flicker-free with CRI 90+.",
     ],
     specs: {
       title: 'Colour & Interior Specifications',
