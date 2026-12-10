@@ -3,23 +3,12 @@ import { Link, Navigate, useParams } from 'react-router-dom'
 import ImageCard from '../components/ImageCard.jsx'
 import Lightbox from '../components/Lightbox.jsx'
 import PromptSheet from '../components/PromptSheet.jsx'
+import SpecSheet from '../components/SpecSheet.jsx'
 import SpaceTile from '../components/SpaceTile.jsx'
 import { getSpace, homeButtons, sectionImages } from '../data/houseImages.js'
 
 const pad = (n) => String(n).padStart(2, '0')
 const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`
-
-// Where "Next" goes: the next room on the same floor, otherwise the next Home space.
-function nextOf(space) {
-  if (space.floor) {
-    const floor = getSpace(space.floor)
-    const i = floor.rooms.indexOf(space.id)
-    if (i < floor.rooms.length - 1) return getSpace(floor.rooms[i + 1])
-    space = floor
-  }
-  const pos = homeButtons.indexOf(space.id)
-  return pos >= 0 ? getSpace(homeButtons[(pos + 1) % homeButtons.length]) : null
-}
 
 export default function Section() {
   const { sectionId } = useParams()
@@ -33,7 +22,6 @@ export default function Section() {
   const awaited = all.length - photos.length
   const floor = space.floor && getSpace(space.floor)
   const pos = homeButtons.indexOf(space.id)
-  const next = nextOf(space)
 
   // Floor page: one screen with a button per room (no scrolling, no "Next" card).
   if (space.rooms) {
@@ -108,12 +96,8 @@ export default function Section() {
         </section>
       ))}
 
-      {next && (
-        <Link to={`/${next.id}`} className="next-link">
-          <span className="eyebrow">Next</span>
-          <span className="next-title">{next.section} <span aria-hidden="true">→</span></span>
-        </Link>
-      )}
+
+      {space.specs && <SpecSheet specs={space.specs} />}
 
       {open !== null && (
         <Lightbox images={photos} index={open} onIndex={setOpen} onClose={() => setOpen(null)} onPrompts={setPromptFor} />

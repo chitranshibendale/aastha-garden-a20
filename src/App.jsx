@@ -1,7 +1,6 @@
 import { useEffect } from 'react'
 import { Routes, Route, Navigate, useLocation } from 'react-router-dom'
 import Navbar from './components/Navbar.jsx'
-import BrandMark from './components/BrandMark.jsx'
 import Home from './pages/Home.jsx'
 import Info from './pages/Info.jsx'
 import Section from './pages/Section.jsx'
@@ -29,7 +28,6 @@ export default function App() {
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
-      {!isHome && !isFloor && <footer className="footer"><BrandMark /><span>A home in the making</span></footer>}
     </div>
   )
 }
