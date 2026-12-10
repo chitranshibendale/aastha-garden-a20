@@ -20,6 +20,7 @@ import gfBathroomLayout from '../assets/GF Attached Bathroom - Layout.jpg'
 import gfBathroomSouthEast from '../assets/GF Attached Bathroom - South-East Section.jpg'
 import gfBathroomWestWall from '../assets/GF Attached Bathroom - West Wall.webp'
 import gfBathroomShower from '../assets/GF Attached Bathroom - Shower Area.webp'
+import otsWashingMachine from '../assets/OTS - Washing Machine Area.webp'
 
 export const heroImage = {
   src: elevation,
@@ -167,8 +168,23 @@ export const gallery = [
     id: 'ots',
     floor: 'ground-floor',
     section: 'OTS',
-    note: 'Open to Sky',
-    images: [],
+    note: 'Open to Sky · 7\'8" × 3\'0"',
+    important: [
+      "RCC Platform: Structurally reinforced to withstand washing machine weight and spin-cycle vibrations.",
+      "Safety Brackets: Use manufacturer-approved retaining brackets to prevent the machine from moving off the platform.",
+      "Levelling: All four machine legs must be properly levelled and locked.",
+      "Wall Clearance: Maintain manufacturer-recommended minimum clearance between the washing machine and walls.",
+    ],
+    images: [
+      {
+        src: otsWashingMachine,
+        title: 'Washing Machine Area',
+        caption: 'Machine on 2 ft RCC platform, south wall towards west · Socket in the 1 ft gap · Door on east wall',
+        prompts: [
+          "OTS – Washing Machine Area\n\n• OTS dimensions: 7 ft 8 in × 3 ft.\n• Washing machine placement: South wall, towards the west wall, facing north.\n• Washing machine width: Approximately 2 ft.\n• Gap between machine and east wall: Approximately 1 ft.\n• Socket point: South wall, towards the east side, within the 1 ft gap.\n• Platform height: 2 ft above floor level.\n• Platform material: Structurally reinforced RCC.\n• Entrance door: East wall, towards the northeast corner.\n• Colour theme: Warm beige.\n• Interior: Plain walls, no overhead storage, ceiling, rods or decorative mountings.",
+        ],
+      },
+    ],
   },
 
   // ── First floor rooms ──
