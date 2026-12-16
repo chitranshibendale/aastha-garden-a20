@@ -23,13 +23,32 @@ export default function Section() {
   const floor = space.floor && getSpace(space.floor)
   const pos = homeButtons.indexOf(space.id)
 
+  const impBtn = space.important?.length > 0 && (
+      <button
+        type="button"
+        className="imp-btn reveal"
+        style={{ '--d': 2 }}
+        onClick={() => setPromptFor({ img: { title: space.section, important: space.important }, kind: 'important' })}
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3.2 21.5 19.5H2.5z" />
+          <path d="M12 9.5v4.5" />
+          <path d="M12 16.8h.01" />
+        </svg>
+        Important details <b>{space.important.length}</b>
+      </button>
+  )
+
   // Floor page: one screen with a button per room (no scrolling, no "Next" card).
   if (space.rooms) {
     return (
       <div key={space.id} className="floor-page">
         <header className="floor-head">
-          <p className="eyebrow reveal">Space {pad(pos + 1)} of {pad(homeButtons.length)}</p>
-          <h1 className="page-title reveal" style={{ '--d': 1 }}>{space.section}</h1>
+          <div>
+            <p className="eyebrow reveal">Space {pad(pos + 1)} of {pad(homeButtons.length)}</p>
+            <h1 className="page-title reveal" style={{ '--d': 1 }}>{space.section}</h1>
+          </div>
+          {impBtn}
         </header>
         <div className={`room-tiles rooms-${space.rooms.length}`}>
           {space.rooms.map(getSpace).map((room, i) => (
@@ -41,6 +60,7 @@ export default function Section() {
             />
           ))}
         </div>
+        {promptFor && <PromptSheet image={promptFor.img} kind={promptFor.kind} onClose={() => setPromptFor(null)} />}
       </div>
     )
   }
@@ -70,21 +90,7 @@ export default function Section() {
         )}
         <h1 className="page-title reveal" style={{ '--d': 1 }}>{space.section}</h1>
         {space.note && <p className="page-note reveal" style={{ '--d': 2 }}>{space.note}</p>}
-        {space.important?.length > 0 && (
-          <button
-            type="button"
-            className="imp-btn reveal"
-            style={{ '--d': 2 }}
-            onClick={() => setPromptFor({ img: { title: space.section, important: space.important }, kind: 'important' })}
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M12 3.2 21.5 19.5H2.5z" />
-              <path d="M12 9.5v4.5" />
-              <path d="M12 16.8h.01" />
-            </svg>
-            Important details <b>{space.important.length}</b>
-          </button>
-        )}
+        {impBtn}
       </header>
 
       {space.floors && <Measurements data={space} />}

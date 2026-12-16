@@ -570,3 +570,7 @@ main.container { padding-top: 8px; padding-bottom: 56px; min-height: calc(100vh 
   .home-tiles .tile { min-height: 92px; }
   .home-tiles .tile:last-child:nth-child(odd) { min-height: 54px; }
 }
+
+/* Floor page header: title on the left, Important details on the right */
+.floor-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
+.floor-head .imp-btn { margin: 0 0 6px; flex-shrink: 0; }
