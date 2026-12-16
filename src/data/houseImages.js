@@ -71,7 +71,6 @@ export const gallery = [
     section: 'Hall',
     note: 'Drawing room · 20\'0" × 22\'8"',
     images: [
-      { src: null, title: 'Hall', caption: '', prompts: [] },
       {
         src: hallFalseCeiling,
         title: 'False Ceiling',
