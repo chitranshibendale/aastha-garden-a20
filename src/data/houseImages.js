@@ -14,6 +14,9 @@ import kitchenSink from '../assets/Kitchen Sink System.png'
 import kitchenCeiling from '../assets/Kitchen false ceiling.png'
 import groundFloorPlan from '../assets/Ground Floor Plan.png'
 import firstFloorPlan from '../assets/First Floor Plan.webp'
+import gfElectricalPlan from '../assets/Ground Floor Electrical Plan.png'
+import ffElectricalPlan from '../assets/First Floor Electrical Plan.png'
+import electricalLegend from '../assets/Electrical Legend.png'
 import ffBigDressing from '../assets/FF Big Bedroom - Dressing Room.jpg'
 import ffBigDressingLayout from '../assets/FF Big Bedroom - Dressing Room Layout.jpg'
 import gfBathroomLayout from '../assets/GF Attached Bathroom - Layout.jpg'
@@ -54,6 +57,9 @@ export const gallery = [
     images: [
       { src: groundFloorPlan, title: 'Ground Floor Plan', caption: '', prompts: [] },
       { src: firstFloorPlan, title: 'First Floor Plan', caption: '', prompts: [] },
+      { src: gfElectricalPlan, title: 'Ground Floor Electrical Plan (by Architect)', caption: '', prompts: [] },
+      { src: ffElectricalPlan, title: 'First Floor Electrical Plan (by Architect)', caption: '', prompts: [] },
+      { src: electricalLegend, title: 'Electrical Legend (by Architect)', caption: '', prompts: [] },
     ],
   },
 
