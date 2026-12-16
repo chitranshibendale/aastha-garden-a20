@@ -77,7 +77,7 @@ export const gallery = [
         title: 'False Ceiling',
         caption: '',
         prompts: [
-          'Hall False Ceiling (Plan View)\n\n• 3 Fandelier fans in a row from the West wall to the East wall, inside a rounded rectangular ceiling cove with warm LED cove lighting.\n• Spacing (from centre to centre):\n   • West wall to Fan 1: 5.9 ft\n   • Fan 1 to Fan 2: 5.9 ft\n   • Fan 2 to Fan 3: 5.9 ft\n   • Fan 3 to East wall: 5.9 ft\n• Recessed spot lights around the cove: 2 near the West wall, 2 at the middle (one on each side), 2 near the East wall.',
+          "Hall False Ceiling – 3-Layer Gypsum Design\n\n1. Main Ceiling (Outermost Rectangle)\n• 6 recessed ceiling downlights\n• 2 at the westmost end\n• 2 in the middle\n• 2 at the eastmost end\n• 3 on each side, symmetrically aligned\n\n2. Cove Lighting (Middle Rectangle)\n• Concealed warm-white LED strip lighting (3000K)\n• Indirect illumination\n• No recessed downlights\n\n3. Floating Ceiling Panel (Innermost Rectangle)\n• Rounded rectangular design\n• 3 white-and-golden Fandelier fans\n• 1300 mm fan blade sweep\n• 5.9 ft centre-to-centre spacing\n\nColour Theme: Warm ivory, beige and champagne gold.\nLighting Requirement: Flicker-free LED drivers and sufficient clearance between fan blades and downlights to prevent moving shadows.",
         ],
       },
       {
@@ -85,7 +85,7 @@ export const gallery = [
         title: 'False Ceiling – Sectional View',
         caption: '',
         prompts: [
-          'Hall False Ceiling – Sectional View (Side)\n\n• Main ceiling: outer level, with 6 downlights.\n• Cove lighting: middle level, LED strip.\n• Floating panel: inner level, with 3 fandelier fans.\n• Fandelier height: 14–16 in (1.2–1.3 ft).',
+          "Hall False Ceiling – Sectional View\n\n1. Main Ceiling (Outermost Layer)\n• Recessed ceiling downlights\n• 3 lights on each side (6 in total)\n\n2. Cove Lighting (Middle Layer)\n• Concealed warm-white LED strip (3000K)\n• Indirect lighting\n• No recessed downlights\n\n3. Floating Ceiling Panel (Innermost Layer)\n• Rounded rectangular gypsum panel\n• Champagne gold border\n• White-and-golden Fandelier fans\n\nFan & Light Clearance\n• Fan blade sweep: 1300 mm (4.27 ft)\n• Recommended minimum blade-tip-to-downlight clearance: 2 ft\n• Preferred clearance: 3 ft, wherever feasible\n• Flicker-free LED drivers\n\nNote: Verify the fan mounting height and downlight beam angle to prevent moving shadows.",
         ],
       },
     ],
