@@ -18,6 +18,7 @@ import gfElectricalPlan from '../assets/Ground Floor Electrical Plan.png'
 import ffElectricalPlan from '../assets/First Floor Electrical Plan.png'
 import electricalLegend from '../assets/Electrical Legend.png'
 import hallFalseCeiling from '../assets/Hall False Ceiling.jpg'
+import hallFalseCeilingSection from '../assets/Hall False Ceiling Section.webp'
 import ffBigDressing from '../assets/FF Big Bedroom - Dressing Room.jpg'
 import ffBigDressingLayout from '../assets/FF Big Bedroom - Dressing Room Layout.jpg'
 import gfBathroomLayout from '../assets/GF Attached Bathroom - Layout.jpg'
@@ -77,6 +78,14 @@ export const gallery = [
         caption: '',
         prompts: [
           'Hall False Ceiling (Plan View)\n\n• 3 Fandelier fans in a row from the West wall to the East wall, inside a rounded rectangular ceiling cove with warm LED cove lighting.\n• Spacing (from centre to centre):\n   • West wall to Fan 1: 5.9 ft\n   • Fan 1 to Fan 2: 5.9 ft\n   • Fan 2 to Fan 3: 5.9 ft\n   • Fan 3 to East wall: 5.9 ft\n• Recessed spot lights around the cove: 2 near the West wall, 2 at the middle (one on each side), 2 near the East wall.',
+        ],
+      },
+      {
+        src: hallFalseCeilingSection,
+        title: 'False Ceiling – Sectional View',
+        caption: '',
+        prompts: [
+          'Hall False Ceiling – Sectional View (Side)\n\n• Main ceiling: outer level, with 6 downlights.\n• Cove lighting: middle level, LED strip.\n• Floating panel: inner level, with 3 fandelier fans.\n• Fandelier height: 14–16 in (1.2–1.3 ft).',
         ],
       },
     ],
