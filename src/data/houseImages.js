@@ -70,7 +70,7 @@ export const gallery = [
     id: 'hall',
     floor: 'ground-floor',
     section: 'Hall',
-    note: 'Drawing room · 20\'0" × 22\'8"',
+    note: 'Drawing room · 10\'0" × 24\'0"',
     images: [
       {
         src: hallFalseCeiling,
