@@ -248,6 +248,78 @@ export const gallery = [
 ]
 
 // Floor pages: show a button for each room on that floor, in this order.
+// ── Actual site measurements (own page, no photos) ──
+export const measurements = {
+  id: 'measurements',
+  section: 'Measurements',
+  note: 'Actual site measurements',
+  tileSub: 'Actual site measurements',
+  mark: 'ruler',
+  floors: [
+    {
+      name: 'First Floor',
+      areas: [
+        {
+          title: 'Attached Washroom',
+          rows: [
+            ['Washroom door width', '2.80 ft', '33.6 in'],
+            ['Door to right wall (North)', '3.00 ft', '36 in'],
+            ['Door to left wall (South)', '2.58 ft', '31 in'],
+          ],
+        },
+        {
+          title: 'Big Balcony Bedroom',
+          rows: [
+            ['Bedroom door width', '2.50 ft', '30 in'],
+            ['Door to right wall (North)', '2.08 ft', '25 in'],
+            ['Door to left wall (South)', '3.25 ft', '39 in'],
+          ],
+        },
+      ],
+    },
+    {
+      name: 'Ground Floor',
+      areas: [
+        {
+          title: 'Common Washroom Area',
+          rows: [
+            ['Entrance to common washroom area', '2.50 ft', '30 in'],
+            ['Basin area, facing north wall', '3.08 ft', '37 in'],
+            ['Basin entrance', '2.58 ft', '31 in'],
+            ['Common washroom door width', '2.50 ft', '30 in'],
+          ],
+          note: 'There is a slight misadjustment in the common washroom area only, which needs to be addressed.',
+        },
+        {
+          title: 'Attached Dressing Room & Washroom',
+          rows: [
+            ['Bedroom to dressing room entrance', '2.58 ft', '31 in'],
+            ['Toilet door width', '3.33 ft', '40 in'],
+            ['Toilet door to right wall (North)', '3.00 ft', '36 in'],
+            ['Toilet door to left wall (South)', '1.92 ft', '23 in'],
+          ],
+        },
+        {
+          title: 'OTS Area (Open to Sky)',
+          rows: [
+            ['OTS entrance gate width', '2.17 ft', '26 in'],
+            ['Window location', 'East wall', ''],
+            ['Distance from southern end of window to south wall, along east wall', '0.67 ft', '8 in'],
+            ['Total south wall width', '2.92 ft', '35 in'],
+          ],
+        },
+      ],
+    },
+  ],
+  notes: [
+    'All measurements are expressed in decimal feet, with inches mentioned in brackets.',
+    'Decimal feet are rounded to two decimal places.',
+    'First-floor attached washroom door: 2.80 ft (33.6 in), assuming decimal feet rather than 2 ft 8 in. Confirmation required.',
+    'Ground-floor common basin area: exact reference points of the 37-inch measurement need confirmation.',
+    'These are actual site measurements for future architectural, interior design, furniture and construction planning.',
+  ],
+}
+
 export const floors = [
   {
     id: 'ground-floor',
@@ -262,10 +334,11 @@ export const floors = [
 ]
 
 // Buttons shown on the Home page, in this order.
-export const homeButtons = ['elevation', 'floor-plans', 'ground-floor', 'first-floor']
+export const homeButtons = ['elevation', 'floor-plans', 'ground-floor', 'first-floor', 'measurements']
 
 // Find any page (space, room or floor) by its id.
-export const getSpace = (id) => gallery.find((g) => g.id === id) || floors.find((f) => f.id === id)
+export const getSpace = (id) =>
+  gallery.find((g) => g.id === id) || floors.find((f) => f.id === id) || (id === measurements.id ? measurements : undefined)
 
 // All pictures of a page in order (sub-sections and a floor's rooms flattened).
 export const sectionImages = (section) =>

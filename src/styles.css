@@ -513,3 +513,60 @@ main.container { padding-top: 8px; padding-bottom: 56px; min-height: calc(100vh 
 /* An odd last room button spans the full row */
 .room-tiles .tile:last-child:nth-child(odd) { grid-column: 1 / -1; }
 @media (min-width: 900px) { .room-tiles .tile:last-child:nth-child(odd) { grid-column: auto; } }
+
+/* ── Measurements page ────────────────────────────────────── */
+.measure-floor { margin-bottom: 34px; }
+.measure-floor-title {
+  display: flex; align-items: center; gap: 12px; margin: 0 0 14px;
+  font-size: 1.5rem; letter-spacing: -0.02em;
+}
+.measure-floor-title::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+.measure-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; }
+.measure-card {
+  padding: 16px 18px 14px; border-radius: 18px;
+  background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow);
+}
+.measure-card-head { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+.measure-card-head .sub-num { margin-top: 0; width: 32px; height: 32px; font-size: 0.74rem; }
+.measure-card-head h3 { margin: 0; font-size: 1.12rem; }
+.measure-rows { margin: 0; }
+.measure-rows div {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 14px;
+  padding: 10px 0; border-top: 1px dashed var(--border);
+}
+.measure-rows div:first-child { border-top: none; }
+.measure-rows dt { font-size: 0.9rem; color: var(--muted); line-height: 1.4; }
+.measure-rows dd { margin: 0; flex-shrink: 0; text-align: right; display: flex; flex-direction: column; line-height: 1.2; }
+.measure-rows dd strong { font-family: var(--display); font-size: 1.08rem; color: var(--text); }
+.measure-rows dd span { font-size: 0.76rem; color: var(--accent-text); font-weight: 600; }
+.measure-alert {
+  margin: 10px 0 2px; padding: 10px 12px; border-radius: 12px; font-size: 0.86rem; line-height: 1.5;
+  background: rgba(196, 120, 40, 0.09); border-left: 3px solid #c47828; color: var(--text);
+}
+.measure-alert b { color: #a4581a; margin-right: 4px; }
+.measure-notes {
+  padding: 18px 20px; border-radius: 18px; background: rgba(255, 250, 243, 0.7); border: 1px dashed var(--border);
+}
+.measure-notes h2 { margin: 0 0 8px; font-size: 1.15rem; }
+.measure-notes ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 0.9rem; line-height: 1.6; }
+@media (max-width: 640px) { .measure-grid { grid-template-columns: 1fr; } }
+
+/* Home: a fifth button sits as a slim full-width bar */
+.home-tiles .tile:last-child:nth-child(odd) { grid-column: 1 / -1; min-height: 64px; }
+.home-tiles .tile:last-child:nth-child(odd) .tile-top { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); }
+.home-tiles .tile:last-child:nth-child(odd) .tile-bottom { flex-direction: row; align-items: baseline; gap: 10px; }
+.home-tiles .tile:last-child:nth-child(odd) .tile-mark { display: none; }
+
+/* Home text always sits on cream, whatever the screen height */
+.home-content { isolation: isolate; }
+.home-content::before {
+  content: ''; position: absolute; left: 0; right: 0; top: -70px; bottom: 0; z-index: -1;
+  background: linear-gradient(180deg, rgba(248, 241, 231, 0) 0, rgba(248, 241, 231, 0.94) 70px, var(--bg) 100%);
+  pointer-events: none;
+}
+@media (max-height: 820px) {
+  .home-title { font-size: clamp(2.2rem, 10vw, 3.4rem); margin: 6px 0 10px; }
+  .home-specs { margin-bottom: 12px; }
+  .home-tiles .tile { min-height: 92px; }
+  .home-tiles .tile:last-child:nth-child(odd) { min-height: 54px; }
+}

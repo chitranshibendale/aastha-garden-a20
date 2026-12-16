@@ -4,6 +4,7 @@ import ImageCard from '../components/ImageCard.jsx'
 import Lightbox from '../components/Lightbox.jsx'
 import PromptSheet from '../components/PromptSheet.jsx'
 import SpecSheet from '../components/SpecSheet.jsx'
+import Measurements from '../components/Measurements.jsx'
 import SpaceTile from '../components/SpaceTile.jsx'
 import { getSpace, homeButtons, sectionImages } from '../data/houseImages.js'
 
@@ -85,6 +86,8 @@ export default function Section() {
           </button>
         )}
       </header>
+
+      {space.floors && <Measurements data={space} />}
 
       {space.images && renderGrid(space.images)}
 
