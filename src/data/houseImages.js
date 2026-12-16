@@ -71,6 +71,14 @@ export const gallery = [
     note: 'Drawing room · 20\'0" × 22\'8"',
     images: [
       { src: null, title: 'Hall', caption: '', prompts: [] },
+      {
+        src: null,
+        title: 'False Ceiling',
+        caption: '',
+        prompts: [
+          'Hall False Ceiling (Plan View)\n\n• 3 Fandelier fans in a row from the West wall to the East wall, inside a rounded rectangular ceiling cove with warm LED cove lighting.\n• Spacing (from centre to centre):\n   • West wall to Fan 1: 5.9 ft\n   • Fan 1 to Fan 2: 5.9 ft\n   • Fan 2 to Fan 3: 5.9 ft\n   • Fan 3 to East wall: 5.9 ft\n• Recessed spot lights around the cove: 2 near the West wall, 2 at the middle (one on each side), 2 near the East wall.',
+        ],
+      },
     ],
   },
   {
