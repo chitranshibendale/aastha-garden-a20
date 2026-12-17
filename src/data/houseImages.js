@@ -74,7 +74,7 @@ export const gallery = [
     images: [
       {
         src: hallFalseCeiling,
-        title: 'False Ceiling',
+        title: 'False Ceiling Space (10 ft × 17.7 ft)',
         caption: '',
         prompts: [
           "Hall False Ceiling – 3-Layer Gypsum Design\n\n1. Main Ceiling (Outermost Rectangle)\n• 6 recessed ceiling downlights\n• 2 at the westmost end\n• 2 in the middle\n• 2 at the eastmost end\n• 3 on each side, symmetrically aligned\n\n2. Cove Lighting (Middle Rectangle)\n• Concealed warm-white LED strip lighting (3000K)\n• Indirect illumination\n• No recessed downlights\n\n3. Floating Ceiling Panel (Innermost Rectangle)\n• Rounded rectangular design\n• 3 white-and-golden Fandelier fans\n• 1300 mm fan blade sweep\n• 5.9 ft centre-to-centre spacing\n\nColour Theme: Warm ivory, beige and champagne gold.\nLighting Requirement: Flicker-free LED drivers and sufficient clearance between fan blades and downlights to prevent moving shadows.",
