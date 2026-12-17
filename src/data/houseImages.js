@@ -20,6 +20,7 @@ import electricalLegend from '../assets/Electrical Legend.png'
 import hallFalseCeiling from '../assets/Hall False Ceiling.jpg'
 import hallFalseCeilingSection from '../assets/Hall False Ceiling Section.webp'
 import hallEastWall from '../assets/Hall East Wall.webp'
+import hallEastWallSwitchboard from '../assets/Hall East Wall Switchboard.webp'
 import ffBigDressing from '../assets/FF Big Bedroom - Dressing Room.jpg'
 import ffBigDressingLayout from '../assets/FF Big Bedroom - Dressing Room Layout.jpg'
 import gfBathroomLayout from '../assets/GF Attached Bathroom - Layout.jpg'
@@ -95,6 +96,14 @@ export const gallery = [
         caption: '',
         prompts: [
           "Hall Interior – East Wall & Northeast Mandir Design\n\n• Camera: Centre of the hall facing east, north wall on left and south wall on right.\n• East wall (10 ft), left to right: 10″ wall + 42″ window + 12″ wall gap + 2.5″ chokhat + 42″ double door + 2.5″ chokhat + 5″ wall.\n• White mandir: 3 ft wide × 2 ft deep × 9 ft high, flush against both northeast walls, with 3.5 ft lower cabinet and drawers, and 5.5 ft upper mandir with outward-opening double jaali doors.\n• Window: 42″ wide × 5.5 ft high, sill 3.5 ft above floor; mandir overlaps 26″, leaving 16″ visible. Cabinet top aligns with window sill.\n• Entrance: 7 ft double door + 2 ft undivided transparent ventilation. Align mandir, window and ventilation tops at 9 ft. Maintain cream-beige interiors, warm lighting and dimension labels.",
+        ],
+      },
+      {
+        src: hallEastWallSwitchboard,
+        title: 'East Wall Switchboard',
+        caption: '',
+        prompts: [
+          "Hall – East Wall Switchboard Design\n\n• Location: 12-inch wall gap between the window (left) and main entrance door (right).\n• Switchboard height: 4.5 ft (54 inches) from the finished floor.\n• Colour: Cream-beige, matching the wall colour.\n• Design: Modern, minimal, sleek modular switchboard with controls for all hall lights, fans and electrical sockets.\n• Show only the switchboard area with clear dimension labels, not the entire east wall.",
         ],
       },
     ],
