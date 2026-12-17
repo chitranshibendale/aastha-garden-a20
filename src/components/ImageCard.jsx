@@ -34,8 +34,11 @@ export default function ImageCard({ src, title, caption, prompts = [], onOpen, o
         )}
       </div>
       <figcaption>
-        <strong>{title}</strong>
-        {caption && <span>{caption}</span>}
+        <span className="card-no">{String(index + 1).padStart(2, '0')}</span>
+        <div>
+          <strong>{title}</strong>
+          {caption && <span>{caption}</span>}
+        </div>
       </figcaption>
     </figure>
   )

@@ -80,6 +80,20 @@ export const gallery = [
     links: [{ to: 'hall-electrical', label: 'Hall – Electrical Work' }],
     images: [
       {
+        src: hallCompleteInterior,
+        title: 'Complete Interior – East View',
+        caption: '',
+        prompts: ["Ground Floor Hall – Sofa, Dining Area & Complete Interior (East View)\n\n• Hall & perspective: East-facing hall, 24 ft east–west × 20 ft north–south, with 14 ft usable width after staircase coverage and an assumed 15 ft ceiling height. Camera positioned on the east side, facing west.\n• North wall (24 ft): 16 ft TV unit with cream beige floating cabinets, dusty caramel fluted panels, illuminated display shelves on both sides and warm-white LED backlighting around the TV; remaining 8 ft dedicated to decorative wall moulding and champagne gold artwork frame.\n• West wall: Plain cream beige wall with two wooden entrance doors — bedroom towards the south and washroom towards the centre, behind the sofa.\n• South wall: Double-height U-shaped staircase, 3 ft 6 in wide; first flight ascends north to south, turns west and then north, with glass railings, dusty caramel wooden handrails and warm-white step lighting.\n• Sofa area: Continuous C-shaped cream beige sofa, 10 ft south section × 8 ft east and west sections, 3 ft depth and 2.8 ft backrest height, open towards the north TV wall. Cream beige, dusty caramel and champagne gold cushions; 4 ft × 2.5 ft rounded rectangular centre table.\n• Dining area: Six-seater dining table, 5 ft × 3 ft × 2.5 ft, centrally positioned between the staircase flights, with cream beige marble tabletop, upholstered chairs and dusty caramel wooden legs. Existing double-height chandelier directly above, without any additional low-hanging chandelier.\n• Ceiling & colour palette: Layered rectangular false ceiling with warm-white LED cove lighting, recessed downlights and golden floral fandelier. Glossy cream beige flooring. Finalized colour palette: dusty caramel, cream beige, warm white and champagne gold. Maintain a minimal, elegant and photorealistic interior."],
+      },
+      {
+        src: hallNorthWall,
+        title: 'North Wall – TV Unit (24 ft)',
+        caption: '',
+        prompts: [
+          "Hall Interior – North Wall, TV Unit & Photo Frame / Artwork\n\n• Hall dimensions: 10 ft × 24 ft, with the camera facing north from the centre of the hall.\n• North wall: 24 ft total, divided into a 16 ft TV unit from the west corner and an 8 ft decorative section towards the east, including 2 ft occupied by the mandir depth.\n• TV unit: Floor-touching cream-beige storage cabinets, dusty caramel fluted panels, illuminated display shelves and concealed warm LED lighting.\n• Decorative wall: European-style rectangular wall moulding with one large photo frame or artwork (to be decided), champagne-gold frame and overhead warm-white picture light.\n• Mandir: Located on the east wall, flush against the northeast corner, measuring 3 ft wide × 2 ft deep × 9 ft high.\n• West wall: Completely plain, without windows or curtains.\n• Finalized colour palette: Cream Beige (70%), Dusty Caramel (20%), Warm White and Champagne Gold (10% combined).\n• No sofa, centre table, mirror or chandelier. Include dimension labels and colour swatches.",
+        ],
+      },
+      {
         src: hallFalseCeiling,
         title: 'False Ceiling Space (10 ft × 24 ft)',
         caption: '',
@@ -110,14 +124,6 @@ export const gallery = [
         ],
       },
       {
-        src: hallNorthWall,
-        title: 'North Wall – TV Unit (24 ft)',
-        caption: '',
-        prompts: [
-          "Hall Interior – North Wall, TV Unit & Photo Frame / Artwork\n\n• Hall dimensions: 10 ft × 24 ft, with the camera facing north from the centre of the hall.\n• North wall: 24 ft total, divided into a 16 ft TV unit from the west corner and an 8 ft decorative section towards the east, including 2 ft occupied by the mandir depth.\n• TV unit: Floor-touching cream-beige storage cabinets, dusty caramel fluted panels, illuminated display shelves and concealed warm LED lighting.\n• Decorative wall: European-style rectangular wall moulding with one large photo frame or artwork (to be decided), champagne-gold frame and overhead warm-white picture light.\n• Mandir: Located on the east wall, flush against the northeast corner, measuring 3 ft wide × 2 ft deep × 9 ft high.\n• West wall: Completely plain, without windows or curtains.\n• Finalized colour palette: Cream Beige (70%), Dusty Caramel (20%), Warm White and Champagne Gold (10% combined).\n• No sofa, centre table, mirror or chandelier. Include dimension labels and colour swatches.",
-        ],
-      },
-      {
         src: hallSouthWall,
         title: 'South Wall – Staircase',
         caption: '',
@@ -130,12 +136,6 @@ export const gallery = [
         prompts: [
           "Hall – Northwest Corner CCTV Camera Installation\n\n• Location: Uppermost northwest corner of the hall.\n• Mounting: Ceiling-mounted white dome CCTV camera.\n• Direction: Facing southeast to monitor the hall and main entrance.\n• Wiring: Concealed power and network wiring.\n• Interior: Cream-beige walls and warm-white false ceiling.\n• Lighting: Avoid direct downlight glare on the camera lens.",
         ],
-      },
-      {
-        src: hallCompleteInterior,
-        title: 'Complete Interior – East View',
-        caption: '',
-        prompts: ["Ground Floor Hall – Sofa, Dining Area & Complete Interior (East View)\n\n• Hall & perspective: East-facing hall, 24 ft east–west × 20 ft north–south, with 14 ft usable width after staircase coverage and an assumed 15 ft ceiling height. Camera positioned on the east side, facing west.\n• North wall (24 ft): 16 ft TV unit with cream beige floating cabinets, dusty caramel fluted panels, illuminated display shelves on both sides and warm-white LED backlighting around the TV; remaining 8 ft dedicated to decorative wall moulding and champagne gold artwork frame.\n• West wall: Plain cream beige wall with two wooden entrance doors — bedroom towards the south and washroom towards the centre, behind the sofa.\n• South wall: Double-height U-shaped staircase, 3 ft 6 in wide; first flight ascends north to south, turns west and then north, with glass railings, dusty caramel wooden handrails and warm-white step lighting.\n• Sofa area: Continuous C-shaped cream beige sofa, 10 ft south section × 8 ft east and west sections, 3 ft depth and 2.8 ft backrest height, open towards the north TV wall. Cream beige, dusty caramel and champagne gold cushions; 4 ft × 2.5 ft rounded rectangular centre table.\n• Dining area: Six-seater dining table, 5 ft × 3 ft × 2.5 ft, centrally positioned between the staircase flights, with cream beige marble tabletop, upholstered chairs and dusty caramel wooden legs. Existing double-height chandelier directly above, without any additional low-hanging chandelier.\n• Ceiling & colour palette: Layered rectangular false ceiling with warm-white LED cove lighting, recessed downlights and golden floral fandelier. Glossy cream beige flooring. Finalized colour palette: dusty caramel, cream beige, warm white and champagne gold. Maintain a minimal, elegant and photorealistic interior."],
       },
     ],
   },
