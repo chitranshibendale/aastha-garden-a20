@@ -21,6 +21,7 @@ import hallFalseCeiling from '../assets/Hall False Ceiling.jpg'
 import hallFalseCeilingSection from '../assets/Hall False Ceiling Section.webp'
 import hallEastWall from '../assets/Hall East Wall.webp'
 import hallEastWallSwitchboard from '../assets/Hall East Wall Switchboard.webp'
+import hallNorthWall from '../assets/Hall North Wall.webp'
 import ffBigDressing from '../assets/FF Big Bedroom - Dressing Room.jpg'
 import ffBigDressingLayout from '../assets/FF Big Bedroom - Dressing Room Layout.jpg'
 import gfBathroomLayout from '../assets/GF Attached Bathroom - Layout.jpg'
@@ -104,6 +105,14 @@ export const gallery = [
         caption: '',
         prompts: [
           "Hall – East Wall Switchboard Design\n\n• Location: 12-inch wall gap between the window (left) and main entrance door (right).\n• Switchboard height: 4.5 ft (54 inches) from the finished floor.\n• Colour: Cream-beige, matching the wall colour.\n• Design: Modern, minimal, sleek modular switchboard with controls for all hall lights, fans and electrical sockets.\n• Show only the switchboard area with clear dimension labels, not the entire east wall.",
+        ],
+      },
+      {
+        src: hallNorthWall,
+        title: 'North Wall – TV Unit (24 ft)',
+        caption: '',
+        prompts: [
+          "Hall Interior – North Wall & TV Unit Design\n\n• Hall dimensions: 10 ft × 24 ft; camera positioned in the centre facing north, capturing the east and west walls.\n• North wall: 24 ft total, with a 16 ft TV unit starting from the west corner and an 8 ft decorative wall section towards the east.\n• TV unit: Floor-touching cream-beige storage cabinets, dusty caramel fluted panels, illuminated display shelves and concealed warm LED lighting.\n• Decorative wall: European-style wall moulding with one large textured abstract painting, champagne-gold frame and overhead picture light.\n• Mandir: On the east wall, flush against the northeast corner, measuring 3 ft wide × 2 ft deep × 9 ft high.\n• West wall: Completely plain, without windows or curtains.\n• Finalized colour palette: Dusty Caramel (20%), Cream Beige (70%), Warm White and Champagne Gold (10% combined).\n• No sofa, centre table, mirror or chandelier. Include dimension labels and colour swatches.",
         ],
       },
     ],
