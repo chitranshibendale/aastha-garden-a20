@@ -417,9 +417,18 @@ export const hallElectrical = {
       items: [
         { title: 'Amazon Alexa based home automation' },
         {
-          title: 'Controlled by Alexa (voice + app)',
-          points: ['Downlights', 'Cove light', '3 fans', 'Porch / gate light', 'Cabinet LED lights', 'Picture light', 'Mandir light'],
+          title: 'Alexa controls EVERYTHING in the hall (voice + app)',
+          points: [
+            'All lights – downlights, cove, porch / gate, cabinet LEDs, picture light, mandir',
+            'All 3 fans – on / off and speed',
+            'All switches and sockets',
+            'TV and set-top box',
+            'AC',
+            'CCTV – live view on Alexa',
+            'Video door phone – see and talk to visitors on Alexa',
+          ],
         },
+        { title: 'Every switch must be a smart (Alexa) switch – no normal switches' },
         { title: 'Neutral wire at every switchboard (smart switches need it)' },
         { title: 'Deep back boxes behind switchboards (space for smart modules)' },
         { title: 'Fans – Alexa-compatible remote fandeliers' },
