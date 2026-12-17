@@ -409,8 +409,23 @@ export const hallElectrical = {
   floor: 'ground-floor',
   parent: 'hall',
   section: 'Hall – Electrical Work',
-  note: 'Ground Floor',
+  note: 'Ground Floor · Amazon Alexa based home automation',
   plan: [
+    {
+      title: 'Smart Home – Amazon Alexa',
+      items: [
+        { title: 'Amazon Alexa based home automation' },
+        {
+          title: 'Controlled by Alexa (voice + app)',
+          points: ['Downlights', 'Cove light', '3 fans', 'Porch / gate light', 'Cabinet LED lights', 'Picture light', 'Mandir light'],
+        },
+        { title: 'Neutral wire at every switchboard (smart switches need it)' },
+        { title: 'Deep back boxes behind switchboards (space for smart modules)' },
+        { title: 'Fans – Alexa-compatible remote fandeliers' },
+        { title: 'Socket for Alexa (Echo) device – console board' },
+        { title: 'Strong Wi-Fi in the hall – router in the TV cabinet' },
+      ],
+    },
     {
       title: 'Circuits',
       items: [
