@@ -19,6 +19,7 @@ import ffElectricalPlan from '../assets/First Floor Electrical Plan.png'
 import electricalLegend from '../assets/Electrical Legend.png'
 import hallFalseCeiling from '../assets/Hall False Ceiling.jpg'
 import hallFalseCeilingSection from '../assets/Hall False Ceiling Section.webp'
+import hallEastWall from '../assets/Hall East Wall.webp'
 import ffBigDressing from '../assets/FF Big Bedroom - Dressing Room.jpg'
 import ffBigDressingLayout from '../assets/FF Big Bedroom - Dressing Room Layout.jpg'
 import gfBathroomLayout from '../assets/GF Attached Bathroom - Layout.jpg'
@@ -86,6 +87,14 @@ export const gallery = [
         caption: '',
         prompts: [
           "Hall False Ceiling – Sectional View\n\n1. Main Ceiling (Outermost Layer)\n• Recessed ceiling downlights\n• 3 lights on each side (6 in total)\n\n2. Cove Lighting (Middle Layer)\n• Concealed warm-white LED strip (3000K)\n• Indirect lighting\n• No recessed downlights\n\n3. Floating Ceiling Panel (Innermost Layer)\n• Rounded rectangular gypsum panel\n• Champagne gold border\n• White-and-golden Fandelier fans\n\nFan & Light Clearance\n• Fan blade sweep: 1300 mm (4.27 ft)\n• Recommended minimum blade-tip-to-downlight clearance: 2 ft\n• Preferred clearance: 3 ft, wherever feasible\n• Flicker-free LED drivers\n\nNote: Verify the fan mounting height and downlight beam angle to prevent moving shadows.",
+        ],
+      },
+      {
+        src: hallEastWall,
+        title: 'East Wall – 10 ft',
+        caption: '',
+        prompts: [
+          "Generate a realistic interior view from the centre of the hall facing east, with the north wall on the left and south wall on the right.\nEast wall width: 10 ft; ceiling height: 24 ft.\nFrom left to right: 10″ wall + 42″ window + 12″ wall gap + 2.5″ chokhat + 42″ double door + 2.5″ chokhat + 5″ wall.\nWindow dimensions: 3.5 ft wide × 5.5 ft high, without curtains.\nUse minimal cream-beige interiors, warm cove lighting, and clearly labelled dimensions.",
         ],
       },
     ],
