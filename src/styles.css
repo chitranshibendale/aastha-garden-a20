@@ -604,3 +604,8 @@ main.container { padding-top: 8px; padding-bottom: 56px; min-height: calc(100vh 
 .work-items ul li::marker { color: var(--accent-text); }
 @media (max-width: 640px) { .work-plan { columns: 1; } }
 .title-sub { display: block; margin-top: 8px; font-size: clamp(1.05rem, 3.6vw, 1.5rem); font-weight: 800; line-height: 1.25; letter-spacing: -0.01em; color: var(--accent-text); }
+/* Title with a link button on its right (e.g. Hall + Electrical Work) */
+.title-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.title-row .page-title { margin-bottom: 0; }
+.title-row .doc-link { margin: 0; flex-shrink: 0; }
+@media (max-width: 480px) { .title-row .doc-link { padding: 8px 12px 8px 10px; font-size: 0.82rem; gap: 7px; } }

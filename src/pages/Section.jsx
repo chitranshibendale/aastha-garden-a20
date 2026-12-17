@@ -89,19 +89,21 @@ export default function Section() {
         ) : (
           pos >= 0 && <p className="eyebrow reveal">Space {pad(pos + 1)} of {pad(homeButtons.length)}</p>
         )}
-        <h1 className="page-title reveal" style={{ '--d': 1 }}>
-          {space.section}
-          {space.titleSub && <strong className="title-sub">{space.titleSub}</strong>}
-        </h1>
+        <div className="title-row">
+          <h1 className="page-title reveal" style={{ '--d': 1 }}>
+            {space.section}
+            {space.titleSub && <strong className="title-sub">{space.titleSub}</strong>}
+          </h1>
+          {space.links?.map((l) => (
+            <Link key={l.to} to={`/${l.to}`} className="doc-link reveal" style={{ '--d': 2 }}>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H12z" /></svg>
+              <span>{l.label}</span>
+              <i aria-hidden="true">→</i>
+            </Link>
+          ))}
+        </div>
         {space.note && <p className="page-note reveal" style={{ '--d': 2 }}>{space.note}</p>}
         {impBtn}
-        {space.links?.map((l) => (
-          <Link key={l.to} to={`/${l.to}`} className="doc-link reveal" style={{ '--d': 3 }}>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H12z" /></svg>
-            <span>{l.label}</span>
-            <i aria-hidden="true">→</i>
-          </Link>
-        ))}
       </header>
 
       {space.plan && <WorkPlan plan={space.plan} />}
