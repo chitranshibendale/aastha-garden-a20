@@ -6,6 +6,7 @@ import PromptSheet from '../components/PromptSheet.jsx'
 import SpecSheet from '../components/SpecSheet.jsx'
 import Measurements from '../components/Measurements.jsx'
 import SpaceTile from '../components/SpaceTile.jsx'
+import WorkPlan from '../components/WorkPlan.jsx'
 import { getSpace, homeButtons, sectionImages } from '../data/houseImages.js'
 
 const pad = (n) => String(n).padStart(2, '0')
@@ -20,7 +21,7 @@ export default function Section() {
 
   const all = sectionImages(space)
   const photos = all.filter((i) => i.src)
-  const floor = space.floor && getSpace(space.floor)
+  const floor = getSpace(space.parent || space.floor)
   const pos = homeButtons.indexOf(space.id)
 
   const impBtn = space.important?.length > 0 && (
@@ -91,7 +92,16 @@ export default function Section() {
         <h1 className="page-title reveal" style={{ '--d': 1 }}>{space.section}</h1>
         {space.note && <p className="page-note reveal" style={{ '--d': 2 }}>{space.note}</p>}
         {impBtn}
+        {space.links?.map((l) => (
+          <Link key={l.to} to={`/${l.to}`} className="doc-link reveal" style={{ '--d': 3 }}>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H12z" /></svg>
+            <span>{l.label}</span>
+            <i aria-hidden="true">→</i>
+          </Link>
+        ))}
       </header>
+
+      {space.plan && <WorkPlan plan={space.plan} />}
 
       {space.floors && <Measurements data={space} />}
 

@@ -76,6 +76,7 @@ export const gallery = [
     floor: 'ground-floor',
     section: 'Hall',
     note: 'Drawing room · 10\'0" × 24\'0"',
+    links: [{ to: 'hall-electrical', label: 'Hall – Electrical Work' }],
     images: [
       {
         src: hallFalseCeiling,
@@ -402,12 +403,86 @@ export const floors = [
   },
 ]
 
+// ── Hall electrical work (own page, text only) ──
+export const hallElectrical = {
+  id: 'hall-electrical',
+  floor: 'ground-floor',
+  parent: 'hall',
+  section: 'Hall – Electrical Work',
+  note: 'Ground Floor',
+  plan: [
+    {
+      title: 'Circuits',
+      items: [
+        { title: 'Hall lights + fans' },
+        { title: 'Hall sockets', points: ['TV', 'Set-top box', 'Router', 'Mandir', 'CCTV'] },
+        { title: 'Power socket', points: ['Heater', 'Vacuum', 'Iron'] },
+        { title: 'AC – separate line' },
+        { title: 'Inverter line – separate wires for', points: ['3 fans', '2 downlights', 'Wi-Fi router', 'CCTV', 'Video door phone'] },
+      ],
+    },
+    {
+      title: 'Fans',
+      items: [
+        { title: '3 remote-control fandeliers – NO regulators' },
+        { title: 'Fan hooks in the RCC slab, 5.9 ft apart' },
+        { title: 'In line with the false ceiling centre' },
+      ],
+    },
+    {
+      title: 'East Wall',
+      items: [
+        {
+          title: 'Entrance switchboard – 12-inch gap between window and door',
+          points: ['Downlights – front 3', 'Downlights – back 3', 'Cove light', 'Fan 1', 'Fan 2', 'Fan 3', 'Porch / gate light', '1 spare'],
+        },
+        { title: 'Video door phone – above the switchboard', points: ['Power point', 'Cable to the gate'] },
+        { title: 'Mandir – northeast corner', points: ['LED light point at the top, inside the mandir', 'Socket inside the mandir'] },
+      ],
+    },
+    {
+      title: 'North Wall',
+      items: [
+        { title: 'Behind the TV (hidden)', points: ['Sockets for TV', '25 mm pipe from here down to the console board (for HDMI)'] },
+        {
+          title: 'Console board – just above the TV cabinet top',
+          points: ['Socket – set-top box', 'Socket – router', 'Socket – soundbar', '1 switch – cabinet LED lights', '1 switch – picture light above the artwork'],
+        },
+      ],
+    },
+    {
+      title: 'West Wall',
+      items: [
+        { title: 'Socket – vacuum / heater' },
+        { title: 'AC – north side', points: ['AC socket at the top of the west wall'] },
+      ],
+    },
+    {
+      title: 'South Wall (Staircase)',
+      items: [
+        { title: 'Staircase light – two-way switch', points: ['One switch at the bottom of the stairs', 'One switch at the top of the stairs'] },
+      ],
+    },
+    {
+      title: 'Ceiling (before false ceiling)',
+      items: [
+        { title: 'Northwest corner – CCTV camera', points: ['Power + network cable to the TV cabinet (recorder will sit in the cabinet)'] },
+        { title: '6 downlight points with extra wire length' },
+        { title: 'Cove LED driver where a service panel can open' },
+        { title: 'All LED drivers FLICKER-FREE (no flicker when fans run)' },
+      ],
+    },
+  ],
+}
+
 // Buttons shown on the Home page, in this order.
 export const homeButtons = ['elevation', 'floor-plans', 'ground-floor', 'first-floor', 'measurements']
 
 // Find any page (space, room or floor) by its id.
 export const getSpace = (id) =>
-  gallery.find((g) => g.id === id) || floors.find((f) => f.id === id) || (id === measurements.id ? measurements : undefined)
+  gallery.find((g) => g.id === id) ||
+  floors.find((f) => f.id === id) ||
+  [measurements, hallElectrical].find((d) => d.id === id)
 
 // All pictures of a page in order (sub-sections and a floor's rooms flattened).
 export const sectionImages = (section) =>

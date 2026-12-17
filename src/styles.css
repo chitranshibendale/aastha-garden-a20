@@ -574,3 +574,32 @@ main.container { padding-top: 8px; padding-bottom: 56px; min-height: calc(100vh 
 /* Floor page header: title on the left, Important details on the right */
 .floor-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
 .floor-head .imp-btn { margin: 0 0 6px; flex-shrink: 0; }
+
+/* Link button to a text page (e.g. Hall – Electrical Work) */
+.doc-link {
+  display: inline-flex; align-items: center; gap: 10px; margin: 14px 0 0 0;
+  padding: 10px 16px 10px 12px; border-radius: 14px; text-decoration: none;
+  background: var(--warm-grad); color: #fff; font: 700 0.9rem var(--sans);
+  box-shadow: 0 6px 18px rgba(150, 105, 50, 0.22); transition: transform 0.2s, box-shadow 0.25s;
+}
+.doc-link svg { width: 18px; height: 18px; fill: currentColor; flex-shrink: 0; }
+.doc-link i { font-style: normal; transition: transform 0.25s; }
+.doc-link:hover { box-shadow: 0 10px 24px rgba(150, 105, 50, 0.3); }
+.doc-link:hover i { transform: translateX(3px); }
+.doc-link:active { transform: scale(0.97); }
+.page-hero .imp-btn + .doc-link { margin-left: 8px; }
+
+/* Wall-by-wall work list */
+.work-plan { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; align-items: start; margin-bottom: 40px; }
+.work-card { background: var(--surface, #fffaf3); border: 1px solid var(--border); border-radius: 18px; padding: 18px 18px 10px; }
+.work-card-head { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; }
+.work-card-head .sub-num { margin-top: 0; width: 32px; height: 32px; font-size: 0.74rem; }
+.work-card-head h2 { margin: 0; font-size: 1.15rem; }
+.work-items { list-style: none; margin: 0; padding: 0; }
+.work-items > li { display: flex; gap: 12px; padding: 11px 0; border-top: 1px solid var(--border); }
+.work-items > li:first-child { border-top: none; }
+.work-no { flex-shrink: 0; min-width: 30px; font: 700 0.78rem var(--sans); color: var(--accent-text); padding-top: 2px; }
+.work-items p { margin: 0; font-weight: 600; color: var(--text); line-height: 1.45; }
+.work-items ul { margin: 6px 0 0; padding-left: 18px; color: var(--muted); font-size: 0.92rem; line-height: 1.6; }
+.work-items ul li::marker { color: var(--accent-text); }
+@media (max-width: 640px) { .work-plan { grid-template-columns: 1fr; } }
