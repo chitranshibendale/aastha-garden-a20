@@ -102,10 +102,10 @@ export const gallery = [
       },
       {
         src: hallEastWallSwitchboard,
-        title: 'East Wall Switchboard',
+        title: 'East Wall Switchboard & Video Door Phone',
         caption: '',
         prompts: [
-          "Hall – East Wall Switchboard Design\n\n• Location: 12-inch wall gap between the window (left) and main entrance door (right).\n• Switchboard height: 4.5 ft (54 inches) from the finished floor.\n• Colour: Cream-beige, matching the wall colour.\n• Design: Modern, minimal, sleek modular switchboard with controls for all hall lights, fans and electrical sockets.\n• Show only the switchboard area with clear dimension labels, not the entire east wall.",
+          "Hall – East Wall Switchboard & Video Door Phone\n\n• Location: East wall, between the main entrance door and window.\n• Available wall width: 12 inches (1 ft).\n• Switchboard height: 4.5 ft (54 inches) from the floor.\n• Video door phone: Wall-mounted directly above the switchboard, centrally aligned.\n• Switchboard colour: Cream beige, matching the wall.\n• Door and window frames: Brown wooden finish.\n• Wiring: Concealed electrical and video door phone wiring.\n• Purpose: Visitor monitoring, two-way communication and remote gate unlocking with a compatible locking system.",
         ],
       },
       {
