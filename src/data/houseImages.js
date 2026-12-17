@@ -23,6 +23,7 @@ import hallEastWall from '../assets/Hall East Wall.webp'
 import hallEastWallSwitchboard from '../assets/Hall East Wall Switchboard.webp'
 import hallNorthWall from '../assets/Hall North Wall.webp'
 import hallCctv from '../assets/Hall CCTV Camera.webp'
+import hallSouthWall from '../assets/Hall South Wall Staircase.webp'
 import hallCompleteInterior from '../assets/Hall Complete Interior.webp'
 import ffBigDressing from '../assets/FF Big Bedroom - Dressing Room.jpg'
 import ffBigDressingLayout from '../assets/FF Big Bedroom - Dressing Room Layout.jpg'
@@ -115,6 +116,12 @@ export const gallery = [
         prompts: [
           "Hall Interior – North Wall, TV Unit & Photo Frame / Artwork\n\n• Hall dimensions: 10 ft × 24 ft, with the camera facing north from the centre of the hall.\n• North wall: 24 ft total, divided into a 16 ft TV unit from the west corner and an 8 ft decorative section towards the east, including 2 ft occupied by the mandir depth.\n• TV unit: Floor-touching cream-beige storage cabinets, dusty caramel fluted panels, illuminated display shelves and concealed warm LED lighting.\n• Decorative wall: European-style rectangular wall moulding with one large photo frame or artwork (to be decided), champagne-gold frame and overhead warm-white picture light.\n• Mandir: Located on the east wall, flush against the northeast corner, measuring 3 ft wide × 2 ft deep × 9 ft high.\n• West wall: Completely plain, without windows or curtains.\n• Finalized colour palette: Cream Beige (70%), Dusty Caramel (20%), Warm White and Champagne Gold (10% combined).\n• No sofa, centre table, mirror or chandelier. Include dimension labels and colour swatches.",
         ],
+      },
+      {
+        src: hallSouthWall,
+        title: 'South Wall – Staircase',
+        caption: '',
+        prompts: ["Hall Interior – Staircase Wall (South View)\n\n• Camera: Centre of the hall facing south, with the east wall on the left and west wall on the right.\n• Staircase: Double-height U-shaped staircase, 3.5 ft wide, with transparent glass railings, champagne-gold fittings and dusty caramel wooden handrails.\n• Staircase lighting: Concealed warm-white LED lighting beneath each step.\n• Photo gallery: Five equally spaced photo frames arranged diagonally along the staircase slope, with individual warm-white champagne-gold picture lights above each frame.\n• East wall: Plain wall without curtains or additional decoration.\n• Southwest corner: Plain walls without vertical LED light strips or decorative panelling.\n• Dining area: Six-seater dining table with cream-beige tabletop, dusty caramel wooden base and matching upholstered chairs.\n• Seating: Connected C-shaped cream-beige sofa with matching cushions and a centre table.\n• False ceiling: Gypsum tray ceiling with warm-white LED cove lighting, recessed downlights and white-and-golden Fandelier fans.\n• Direction labels: South Wall (Staircase), East Wall (Mandir Side) and West Wall (Bedroom/Washroom).\n\nColour Palette (Finalized)\n• Cream Beige – Main walls, sofa and dining chairs.\n• Dusty Caramel – Wooden handrails, doors, furniture and wooden accents.\n• Warm Ivory – False ceiling and lighter interior surfaces.\n• Champagne Gold – Photo frames, picture lights, railing fittings and Fandelier accents.\n• Warm White (3000K) – Cove lighting, staircase lighting and decorative lighting.\n• Soft Taupe – Accent cushions and accessories.\n\nMaintain a minimal, elegant and coordinated interior consistent with the existing hall design."],
       },
       {
         src: hallCctv,
