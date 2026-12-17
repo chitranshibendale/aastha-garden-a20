@@ -22,6 +22,7 @@ import hallFalseCeilingSection from '../assets/Hall False Ceiling Section.webp'
 import hallEastWall from '../assets/Hall East Wall.webp'
 import hallEastWallSwitchboard from '../assets/Hall East Wall Switchboard.webp'
 import hallNorthWall from '../assets/Hall North Wall.webp'
+import hallCctv from '../assets/Hall CCTV Camera.webp'
 import ffBigDressing from '../assets/FF Big Bedroom - Dressing Room.jpg'
 import ffBigDressingLayout from '../assets/FF Big Bedroom - Dressing Room Layout.jpg'
 import gfBathroomLayout from '../assets/GF Attached Bathroom - Layout.jpg'
@@ -113,6 +114,14 @@ export const gallery = [
         caption: '',
         prompts: [
           "Hall Interior – North Wall, TV Unit & Photo Frame / Artwork\n\n• Hall dimensions: 10 ft × 24 ft, with the camera facing north from the centre of the hall.\n• North wall: 24 ft total, divided into a 16 ft TV unit from the west corner and an 8 ft decorative section towards the east, including 2 ft occupied by the mandir depth.\n• TV unit: Floor-touching cream-beige storage cabinets, dusty caramel fluted panels, illuminated display shelves and concealed warm LED lighting.\n• Decorative wall: European-style rectangular wall moulding with one large photo frame or artwork (to be decided), champagne-gold frame and overhead warm-white picture light.\n• Mandir: Located on the east wall, flush against the northeast corner, measuring 3 ft wide × 2 ft deep × 9 ft high.\n• West wall: Completely plain, without windows or curtains.\n• Finalized colour palette: Cream Beige (70%), Dusty Caramel (20%), Warm White and Champagne Gold (10% combined).\n• No sofa, centre table, mirror or chandelier. Include dimension labels and colour swatches.",
+        ],
+      },
+      {
+        src: hallCctv,
+        title: 'CCTV Camera – Northwest Corner',
+        caption: '',
+        prompts: [
+          "Hall – Northwest Corner CCTV Camera Installation\n\n• Location: Uppermost northwest corner of the hall.\n• Mounting: Ceiling-mounted white dome CCTV camera.\n• Direction: Facing southeast to monitor the hall and main entrance.\n• Wiring: Concealed power and network wiring.\n• Interior: Cream-beige walls and warm-white false ceiling.\n• Lighting: Avoid direct downlight glare on the camera lens.",
         ],
       },
     ],
