@@ -409,7 +409,8 @@ export const hallElectrical = {
   floor: 'ground-floor',
   parent: 'hall',
   section: 'Hall – Electrical Work',
-  note: 'Ground Floor · Amazon Alexa based home automation',
+  titleSub: 'Amazon Alexa based home automation',
+  note: 'Ground Floor',
   plan: [
     {
       title: 'Smart Home – Amazon Alexa',

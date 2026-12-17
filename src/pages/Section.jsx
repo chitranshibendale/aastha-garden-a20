@@ -89,7 +89,10 @@ export default function Section() {
         ) : (
           pos >= 0 && <p className="eyebrow reveal">Space {pad(pos + 1)} of {pad(homeButtons.length)}</p>
         )}
-        <h1 className="page-title reveal" style={{ '--d': 1 }}>{space.section}</h1>
+        <h1 className="page-title reveal" style={{ '--d': 1 }}>
+          {space.section}
+          {space.titleSub && <strong className="title-sub">{space.titleSub}</strong>}
+        </h1>
         {space.note && <p className="page-note reveal" style={{ '--d': 2 }}>{space.note}</p>}
         {impBtn}
         {space.links?.map((l) => (
