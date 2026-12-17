@@ -91,10 +91,10 @@ export const gallery = [
       },
       {
         src: hallEastWall,
-        title: 'East Wall – 10 ft',
+        title: 'East Wall & Northeast Mandir',
         caption: '',
         prompts: [
-          "Generate a realistic interior view from the centre of the hall facing east, with the north wall on the left and south wall on the right.\nEast wall width: 10 ft; ceiling height: 24 ft.\nFrom left to right: 10″ wall + 42″ window + 12″ wall gap + 2.5″ chokhat + 42″ double door + 2.5″ chokhat + 5″ wall.\nWindow dimensions: 3.5 ft wide × 5.5 ft high, without curtains.\nUse minimal cream-beige interiors, warm cove lighting, and clearly labelled dimensions.",
+          "Hall Interior – East Wall & Northeast Mandir Design\n\n• Camera: Centre of the hall facing east, north wall on left and south wall on right.\n• East wall (10 ft), left to right: 10″ wall + 42″ window + 12″ wall gap + 2.5″ chokhat + 42″ double door + 2.5″ chokhat + 5″ wall.\n• White mandir: 3 ft wide × 2 ft deep × 9 ft high, flush against both northeast walls; 3 ft lower storage and 6 ft upper mandir with outward-opening double doors.\n• Window: 42″ wide × 5.5 ft high, 3.5 ft above floor; mandir covers 26″, leaving 16″ visible.\n• Entrance: 7 ft double door + 2 ft undivided transparent ventilation. Align mandir, window and ventilation tops at 9 ft. Maintain cream-beige interiors and warm lighting.",
         ],
       },
     ],
