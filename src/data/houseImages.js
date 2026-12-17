@@ -424,7 +424,7 @@ export const hallElectrical = {
         {
           title: 'Alexa controls EVERYTHING in the hall (voice + app)',
           points: [
-            'All lights – downlights, cove, porch / gate, cabinet LEDs, picture light, mandir',
+            'All lights – downlights, cove, porch / gate, cabinet LEDs, picture light, mandir, staircase step lights, staircase picture lights',
             'All 3 fans – on / off and speed',
             'All switches and sockets',
             'TV and set-top box',
@@ -490,7 +490,23 @@ export const hallElectrical = {
     {
       title: 'South Wall (Staircase)',
       items: [
-        { title: 'Staircase light – two-way switch', points: ['One switch at the bottom of the stairs', 'One switch at the top of the stairs'] },
+        {
+          title: 'Staircase step lights – two-way switch',
+          points: [
+            'Concealed warm-white LED under every step',
+            'LED driver where it can be reached for service',
+            'One switch at the bottom of the stairs',
+            'One switch at the top of the stairs',
+          ],
+        },
+        {
+          title: '5 picture lights above the photo frames',
+          points: [
+            '5 wire points on the staircase wall, following the slope',
+            'One point above each frame',
+            '1 switch for all 5 – at the bottom of the stairs',
+          ],
+        },
       ],
     },
     {
