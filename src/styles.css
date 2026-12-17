@@ -590,16 +590,16 @@ main.container { padding-top: 8px; padding-bottom: 56px; min-height: calc(100vh 
 .page-hero .imp-btn + .doc-link { margin-left: 8px; }
 
 /* Wall-by-wall work list */
-.work-plan { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; align-items: start; margin-bottom: 40px; }
-.work-card { background: var(--surface, #fffaf3); border: 1px solid var(--border); border-radius: 18px; padding: 18px 18px 10px; }
+.work-plan { columns: 3 320px; column-gap: 14px; margin-bottom: 40px; }
+.work-card { break-inside: avoid; display: inline-block; width: 100%; margin-bottom: 14px; background: var(--surface, #fffaf3); border: 1px solid var(--border); border-radius: 18px; padding: 16px 18px 8px; }
 .work-card-head { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; }
 .work-card-head .sub-num { margin-top: 0; width: 32px; height: 32px; font-size: 0.74rem; }
 .work-card-head h2 { margin: 0; font-size: 1.15rem; }
 .work-items { list-style: none; margin: 0; padding: 0; }
-.work-items > li { display: flex; gap: 12px; padding: 11px 0; border-top: 1px solid var(--border); }
+.work-items > li { display: flex; gap: 12px; padding: 9px 0; border-top: 1px solid var(--border); }
 .work-items > li:first-child { border-top: none; }
 .work-no { flex-shrink: 0; min-width: 30px; font: 700 0.78rem var(--sans); color: var(--accent-text); padding-top: 2px; }
 .work-items p { margin: 0; font-weight: 600; color: var(--text); line-height: 1.45; }
-.work-items ul { margin: 6px 0 0; padding-left: 18px; color: var(--muted); font-size: 0.92rem; line-height: 1.6; }
+.work-items ul { margin: 4px 0 0; padding-left: 18px; color: var(--muted); font-size: 0.92rem; line-height: 1.5; }
 .work-items ul li::marker { color: var(--accent-text); }
-@media (max-width: 640px) { .work-plan { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .work-plan { columns: 1; } }
