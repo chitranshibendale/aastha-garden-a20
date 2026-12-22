@@ -23,6 +23,7 @@ import hallEastWall from '../assets/Hall East Wall.webp'
 import hallEastWallSwitchboard from '../assets/Hall East Wall Switchboard.webp'
 import hallNorthWall from '../assets/Hall North Wall.webp'
 import hallCctv from '../assets/Hall CCTV Camera.webp'
+import hallWestWall from '../assets/Hall West Wall.webp'
 import hallSouthWall from '../assets/Hall South Wall Staircase.webp'
 import hallCompleteInterior from '../assets/Hall Complete Interior.webp'
 import ffBigDressing from '../assets/FF Big Bedroom - Dressing Room.jpg'
@@ -84,6 +85,12 @@ export const gallery = [
         title: 'Complete Interior – East View',
         caption: '',
         prompts: ["Ground Floor Hall – Sofa, Dining Area & Complete Interior (East View)\n\n• Hall & perspective: East-facing hall, 24 ft east–west × 20 ft north–south, with 14 ft usable width after staircase coverage and an assumed 15 ft ceiling height. Camera positioned on the east side, facing west.\n• North wall (24 ft): 16 ft TV unit with cream beige floating cabinets, dusty caramel fluted panels, illuminated display shelves on both sides and warm-white LED backlighting around the TV; remaining 8 ft dedicated to decorative wall moulding and champagne gold artwork frame.\n• West wall: Plain cream beige wall with two wooden entrance doors — bedroom towards the south and washroom towards the centre, behind the sofa.\n• South wall: Double-height U-shaped staircase, 3 ft 6 in wide; first flight ascends north to south, turns west and then north, with glass railings, dusty caramel wooden handrails and warm-white step lighting.\n• Sofa area: Continuous C-shaped cream beige sofa, 10 ft south section × 8 ft east and west sections, 3 ft depth and 2.8 ft backrest height, open towards the north TV wall. Cream beige, dusty caramel and champagne gold cushions; 4 ft × 2.5 ft rounded rectangular centre table.\n• Dining area: Six-seater dining table, 5 ft × 3 ft × 2.5 ft, centrally positioned between the staircase flights, with cream beige marble tabletop, upholstered chairs and dusty caramel wooden legs. Existing double-height chandelier directly above, without any additional low-hanging chandelier.\n• Ceiling & colour palette: Layered rectangular false ceiling with warm-white LED cove lighting, recessed downlights and golden floral fandelier. Glossy cream beige flooring. Finalized colour palette: dusty caramel, cream beige, warm white and champagne gold. Maintain a minimal, elegant and photorealistic interior."],
+      },
+      {
+        src: hallWestWall,
+        title: 'West Wall – AC & Artwork',
+        caption: '',
+        prompts: ["Hall Space – West Wall\n\n• Camera: Straight front-facing view of the west wall, with southwest (SW) on the left and northwest (NW) on the right.\n• Bedroom entrance: Brown wooden door towards the southwest side.\n• Middle passage: Open entrance without any door, gate or staircase.\n• Passage: One entrance on the north wall, plain south wall and a door at the end, approximately 5–6 walking steps away.\n• AC placement: Wall-mounted split AC in the northwest corner of the west wall.\n• AC socket: Dedicated socket immediately to the right of the AC, connected to the AC power cable. No adjacent switch; the control switch will be installed separately at an accessible location.\n• Wall decoration: Elegant wall moulding with large abstract artwork below the AC.\n• Artwork lighting: Champagne-gold picture light above the artwork.\n• Wiring: Concealed electrical wiring for a clean, aesthetic finish.\n• Colour palette: Cream beige walls, dusty caramel wooden doors, warm white ceiling and champagne-gold decorative accents.\n• Lighting: Warm-white recessed ceiling lights and concealed LED cove lighting.\n• Maintain the existing hall colour theme and elegant, minimal interior design."],
       },
       {
         src: hallNorthWall,
