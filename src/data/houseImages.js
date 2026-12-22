@@ -88,9 +88,9 @@ export const gallery = [
       },
       {
         src: hallWestWall,
-        title: 'West Wall – AC & Artwork',
+        title: 'West Wall – AC Pelmet & Artwork',
         caption: '',
-        prompts: ["Hall Space – West Wall\n\n• Camera: Straight front-facing view of the west wall, with southwest (SW) on the left and northwest (NW) on the right.\n• Bedroom entrance: Brown wooden door towards the southwest side.\n• Middle passage: Open entrance without any door, gate or staircase.\n• Passage: One entrance on the north wall, plain south wall and a door at the end, approximately 5–6 walking steps away.\n• AC placement: Wall-mounted split AC in the northwest corner of the west wall.\n• AC socket: Dedicated socket immediately to the right of the AC, connected to the AC power cable. No adjacent switch; the control switch will be installed separately at an accessible location.\n• Wall decoration: Elegant wall moulding with large abstract artwork below the AC.\n• Artwork lighting: Champagne-gold picture light above the artwork.\n• Wiring: Concealed electrical wiring for a clean, aesthetic finish.\n• Colour palette: Cream beige walls, dusty caramel wooden doors, warm white ceiling and champagne-gold decorative accents.\n• Lighting: Warm-white recessed ceiling lights and concealed LED cove lighting.\n• Maintain the existing hall colour theme and elegant, minimal interior design."],
+        prompts: ["Hall – West Wall AC Pelmet & Electrical Provision\n\n• Pelmet placement: Full-width horizontal pelmet extending across the entire west wall, from the southwest corner to the northwest corner.\n• AC placement: Standard wall-mounted split AC mounted on the front surface of the pelmet towards the northwest corner, with adequate structural support and ventilation clearance.\n• Pelmet colour: Cream beige (#E5D0B5), complementing the existing hall colour palette.\n• Pelmet finish: Smooth matte finish, without fluted panels, visible handles or unnecessary decorative elements.\n• Concealed piping: AC copper pipes, drainage pipe and electrical wiring routed inside the pelmet instead of permanently embedding them within the wall.\n• AC socket: Dedicated, appropriately rated socket concealed inside the pelmet, immediately to the right of the AC, without an adjacent switch.\n• Service access panel: Concealed push-to-open panel on the right side of the AC, with hidden hinges and no visible handle. The panel must align seamlessly with the pelmet surface and have an identical colour and finish.\n• Maintenance accessibility: Provide removable access panels along the concealed pipe route for easy servicing, repairs and replacement without damaging the wall or pelmet.\n• AC control switch: Dedicated double-pole AC isolator switch positioned between the bedroom entrance and the middle passage.\n• Switch height: 4 ft 10 inches (58 inches) above the finished floor.\n• Switch colour and finish: Cream beige, flush-mounted and aligned with the finished wall surface, without a contrasting decorative border.\n• Pelmet lighting: Concealed warm-white LED strip (3000K) underneath the pelmet, providing soft indirect illumination.\n• Electrical safety: Dedicated AC circuit with appropriate circuit breaker, earthing and manufacturer-specified electrical ratings.\n• Existing interior: Retain the wooden bedroom entrance, open middle passage, wall moulding, large abstract artwork and champagne-gold picture light. No curtains on the west wall.\n\nColour palette\n• Cream Beige (#E5D0B5) – Pelmet and service panels.\n• Soft Cream Beige (#F0DFCB) – Main wall.\n• Dusty Caramel (#B17D50) – Wooden finishes and accents.\n• Warm White (#FAF5EB) – Ceiling.\n• Champagne Gold (#D4B478) – Decorative accents and picture light.\n\n• Design objective: Achieve a sleek, seamless and organized appearance while keeping AC piping and electrical connections easily accessible for future maintenance."],
       },
       {
         src: hallNorthWall,
@@ -429,7 +429,7 @@ export const hallElectrical = {
         {
           title: 'Alexa controls EVERYTHING in the hall (voice + app)',
           points: [
-            'All lights – downlights, cove, porch / gate, cabinet LEDs, north and west wall picture lights, mandir, staircase step lights, staircase picture lights',
+            'All lights – downlights, cove, porch / gate, cabinet LEDs, north and west wall picture lights, pelmet LED, mandir, staircase step lights, staircase picture lights',
             'All 3 fans – on / off and speed',
             'All switches and sockets',
             'TV and set-top box',
@@ -488,7 +488,6 @@ export const hallElectrical = {
             '1 switch – cabinet LED lights',
             '1 switch – picture light above the north wall artwork',
             '1 switch – picture light above the west wall artwork',
-            '1 switch – AC (west wall)',
           ],
         },
       ],
@@ -498,9 +497,15 @@ export const hallElectrical = {
       items: [
         { title: 'Socket – vacuum / heater' },
         {
-          title: 'AC – northwest corner',
-          points: ['AC socket at the top of the west wall, right of the AC – no switch next to it', 'AC control switch on the console board (north wall)'],
+          title: 'AC – northwest corner, mounted on the pelmet',
+          points: [
+            'Full-width pelmet across the west wall – AC pipes, drain and wiring run inside it',
+            'AC socket inside the pelmet, right of the AC – no switch next to it',
+            'Removable access panels along the pipe route',
+            'AC isolator switch (double-pole) between the bedroom door and the middle passage, at 4 ft 10 in (58 in), flush',
+          ],
         },
+        { title: 'Pelmet LED strip – warm white 3000K, underneath the pelmet' },
         {
           title: 'Picture light above the artwork',
           points: ['Wire point above the artwork frame, below the AC', 'Switch on the console board (north wall)'],
