@@ -429,7 +429,7 @@ export const hallElectrical = {
         {
           title: 'Alexa controls EVERYTHING in the hall (voice + app)',
           points: [
-            'All lights – downlights, cove, porch / gate, cabinet LEDs, picture light, mandir, staircase step lights, staircase picture lights',
+            'All lights – downlights, cove, porch / gate, cabinet LEDs, north and west wall picture lights, mandir, staircase step lights, staircase picture lights',
             'All 3 fans – on / off and speed',
             'All switches and sockets',
             'TV and set-top box',
@@ -481,7 +481,15 @@ export const hallElectrical = {
         { title: 'Behind the TV (hidden)', points: ['Sockets for TV', '25 mm pipe from here down to the console board (for HDMI)'] },
         {
           title: 'Console board – just above the TV cabinet top',
-          points: ['Socket – set-top box', 'Socket – router', 'Socket – soundbar', '1 switch – cabinet LED lights', '1 switch – picture light above the artwork'],
+          points: [
+            'Socket – set-top box',
+            'Socket – router',
+            'Socket – soundbar',
+            '1 switch – cabinet LED lights',
+            '1 switch – picture light above the north wall artwork',
+            '1 switch – picture light above the west wall artwork',
+            '1 switch – AC (west wall)',
+          ],
         },
       ],
     },
@@ -489,7 +497,14 @@ export const hallElectrical = {
       title: 'West Wall',
       items: [
         { title: 'Socket – vacuum / heater' },
-        { title: 'AC – north side', points: ['AC socket at the top of the west wall'] },
+        {
+          title: 'AC – northwest corner',
+          points: ['AC socket at the top of the west wall, right of the AC – no switch next to it', 'AC control switch on the console board (north wall)'],
+        },
+        {
+          title: 'Picture light above the artwork',
+          points: ['Wire point above the artwork frame, below the AC', 'Switch on the console board (north wall)'],
+        },
       ],
     },
     {
