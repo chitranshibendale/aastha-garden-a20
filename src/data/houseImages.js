@@ -429,8 +429,8 @@ export const hallElectrical = {
         {
           title: 'Alexa controls EVERYTHING in the hall (voice + app)',
           points: [
-            'All lights – downlights, cove, porch / gate, cabinet LEDs, north wall picture light, mandir, staircase step lights',
-            'Both fans – on / off and speed',
+            'All lights – downlights, cove, fan lights, outside lights, nameplate, cabinet LEDs, north wall picture light, mandir, staircase step lights',
+            'All 3 fans – on / off and speed',
             'All switches and sockets',
             'TV and set-top box',
             'AC',
@@ -438,7 +438,7 @@ export const hallElectrical = {
             'Video door phone – see and talk to visitors on Alexa',
           ],
         },
-        { title: 'Every switch must be a smart (Alexa) switch – no normal switches' },
+        { title: 'Every switch must work with Alexa – entrance board uses physical ON/OFF rocker switches with smart relay modules, and must also work without internet' },
         { title: 'Neutral wire at every switchboard (smart switches need it)' },
         { title: 'Deep back boxes behind switchboards (space for smart modules)' },
         { title: 'Fans – Alexa-compatible remote fandeliers' },
@@ -453,14 +453,14 @@ export const hallElectrical = {
         { title: 'Hall sockets', points: ['TV', 'Set-top box', 'Router', 'Mandir', 'CCTV'] },
         { title: 'Power socket', points: ['Heater', 'Vacuum', 'Iron'] },
         { title: 'AC – separate line' },
-        { title: 'Inverter line – separate wires for', points: ['2 fans', '2 downlights', 'Wi-Fi router', 'CCTV', 'Video door phone'] },
+        { title: 'Inverter line – separate wires for', points: ['3 fans', '2 downlights', 'Wi-Fi router', 'CCTV', 'Video door phone'] },
       ],
     },
     {
       title: 'Fans',
       items: [
-        { title: '2 remote-control fandeliers – NO regulators' },
-        { title: '2 fan hooks in the RCC slab – confirm both positions with the owner BEFORE fixing' },
+        { title: '3 remote-control fandeliers – NO regulators' },
+        { title: '3 fan hooks in the RCC slab, 5.9 ft apart' },
         { title: 'In line with the false ceiling centre' },
       ],
     },
@@ -469,7 +469,13 @@ export const hallElectrical = {
       items: [
         {
           title: 'Entrance switchboard – 12-inch gap between window and door',
-          points: ['Downlights – front 3', 'Downlights – back 3', 'Cove light', 'Fan 1', 'Fan 2', 'Porch / gate light', '2 spare'],
+          points: [
+            'SB-01, 18 switches, centre at 4 ft 6 in (54 in) from the finished floor',
+            'Row 1 – Front Lights, Back Lights, Cove Lights, Fan 1 Light, Fan 2 Light, Fan 3 Light',
+            'Row 2 – Fan 1, Fan 2, Fan 3, GF Lamps, FF Lamps, Terrace Lamps',
+            'Row 3 – Tower Lamps, GF Ceiling, FF Ceiling, Nameplate Light, Spare 1, Spare 2',
+            'No socket on this board',
+          ],
         },
         { title: 'Video door phone – above the switchboard', points: ['Power point', 'Cable to the gate'] },
         { title: 'Mandir – northeast corner', points: ['LED light point at the top, inside the mandir', 'Socket inside the mandir'] },
@@ -518,6 +524,15 @@ export const hallElectrical = {
             'One switch at the top of the stairs',
           ],
         },
+      ],
+    },
+    {
+      title: 'Outside Lights (from entrance board)',
+      items: [
+        { title: 'Elevation lamps', points: ['Ground floor – 3', 'First floor – 3', 'Terrace – 3', 'Tower – 4'] },
+        { title: 'Exterior ceiling lights', points: ['Ground floor – 4', 'First floor – 4'] },
+        { title: 'Nameplate light – 1' },
+        { title: '1 separate switch line for each group – 7 in total' },
       ],
     },
     {
