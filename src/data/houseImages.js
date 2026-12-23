@@ -20,6 +20,7 @@ import electricalLegend from '../assets/Electrical Legend.png'
 import hallFalseCeiling from '../assets/Hall False Ceiling.jpg'
 import hallFalseCeilingSection from '../assets/Hall False Ceiling Section.webp'
 import hallEastWall from '../assets/Hall East Wall.webp'
+import hallNorthWallSwitchboard from '../assets/Hall North Wall Switchboard.jpg'
 import hallEastWallSwitchboard from '../assets/Hall East Wall Switchboard.webp'
 import hallNorthWall from '../assets/Hall North Wall.webp'
 import hallCctv from '../assets/Hall CCTV Camera.webp'
@@ -127,6 +128,12 @@ export const gallery = [
         title: 'East Wall Switchboard & Video Door Phone',
         caption: '',
         prompts: ["Hall – East Wall Switchboard & Video Door Phone (SB-01)\n\n1. Location & Dimensions\n• Location: East wall, between the main entrance door and window.\n• Available wall width: 12 inches (1 ft).\n• Switchboard mounting height: 4 ft 6 inches (54 inches) from the finished ground-floor level (FFL) to the centre of the switchboard.\n• Switchboard width: 8 inches (0.67 ft).\n• Switchboard height: 14 inches (1.17 ft).\n• Video door phone height: 4 inches (0.33 ft).\n• Gap between switchboard and video door phone: 2 inches (0.17 ft).\n• Total installation height: 20 inches (1.67 ft), including the switchboard, video door phone and intermediate gap.\n\n2. Switchboard Design & Configuration\n• Preferred brand: Legrand.\n• Switchboard type: Flush-mounted recessed modular switchboard.\n• Switch type: Physical ON/OFF rocker switches, not touch-based or momentary push-button switches.\n• Total switches: 18.\n• Arrangement: Three horizontal rows with six switches in each row.\n• Switchboard colour: Matte warm cream-beige.\n• Border: Elegant, subtle champagne-gold finish with rounded corners. Avoid bright yellow or excessively glossy golden finishes.\n• Switch identification: Clearly visible engraved symbols and corresponding text labels.\n• Installation requirement: The switchboard must be recessed and aligned as closely as possible with the finished wall surface, avoiding unnecessary protrusion.\n\n3. Switchboard Layout\n• Row 1: Front Lights | Back Lights | Cove Lights | Fan 1 Light | Fan 2 Light | Fan 3 Light\n• Row 2: Fan 1 | Fan 2 | Fan 3 | GF Lamps | FF Lamps | Terrace Lamps\n• Row 3: Tower Lamps | GF Ceiling | FF Ceiling | Nameplate Light | Spare 1 | Spare 2\n\n4. Electrical Control Details\n(Electrical item – Quantity – Switches)\n• Front ceiling downlights – 3 – 1\n• Back ceiling downlights – 3 – 1\n• False ceiling cove lighting – 1 set – 1\n• Fandelier lights – 3 – 3\n• Fandelier motors – 3 – 3\n• Ground-floor elevation lamps – 3 – 1\n• First-floor elevation lamps – 3 – 1\n• Terrace elevation lamps – 3 – 1\n• Tower elevation lamps – 4 – 1\n• Ground-floor exterior ceiling lights – 4 – 1\n• First-floor exterior ceiling lights – 4 – 1\n• Nameplate lighting – 1 – 1\n• Spare switches – 2 – 2\n• Total switches – 18\n\n5. Switch Symbols\n• Interior lighting: Identical lightbulb symbols for front lights, back lights, cove lights and all three fandelier lights.\n• Fandelier motors: Identical three-blade fan symbols.\n• Elevation lamps: Identical traditional lantern symbols for ground-floor, first-floor, terrace and tower lamps.\n• Exterior ceiling lights: Identical oval ceiling-light symbols for ground-floor and first-floor exterior ceiling lights.\n• Nameplate lighting: Rectangular symbol.\n• Spare switches: Plus symbol enclosed within a circle.\n• Symbol and text colour: Dark brown or black for clear visibility and easy identification.\n\n6. Video Door Phone\n• Location: Directly above the switchboard, centrally aligned.\n• Brand: To be finalized.\n• Display finish: Black screen with a subtle champagne-gold border.\n• Height from finished floor to device bottom: 5 ft 3 inches.\n• Height from finished floor to device centre: 5 ft 5 inches.\n• Height from finished floor to device top: 5 ft 7 inches.\n• Power supply: Continuous power with inverter backup.\n• Purpose: Visitor monitoring, live video viewing, two-way communication and remote gate unlocking with a compatible locking system.\n• Wiring: Completely concealed power, communication and gate-lock wiring.\n\n7. Smart Home Automation\n• Amazon Alexa-compatible home automation.\n• Physical rocker-switch operation, voice control and mobile app control.\n• Concealed, independently replaceable smart relay modules.\n• Independent lighting and motor control for all three fandeliers using compatible controllers.\n• Manual switch operation without internet connectivity.\n• Two spare switches reserved for future electrical requirements.\n• Neutral wiring and adequate space for smart relay installation, ventilation and maintenance.\n• Accessible relay installation for easy replacement and long-term maintenance.\n\n8. Inverter Backup\n• Fandeliers – 3\n• Video door phone – 1\n• Total – 4\n\n9. Wall Finish & Installation Requirements\n• Wall finish: Plain, smooth cream-beige finish without decorative mouldings or additional panelling.\n• Door and window frames: Brown wooden finish.\n• Wiring: Completely concealed electrical, automation and video door phone wiring.\n• Mounting boxes: Compatible recessed electrical boxes must be planned before plastering and wall finishing.\n• Maintenance: Individual rocker switches and smart relays must be independently replaceable.\n• Design objective: Achieve an elegant, aesthetic and minimalist appearance through warm cream-beige finishes, subtle champagne-gold detailing and clearly labelled physical rocker switches, while ensuring long-term reliability, low maintenance and smart home compatibility.\n\n10. Final Summary\n• Switchboard ID – SB-01\n• Wall – East\n• Available wall width – 1 ft\n• Switchboard width – 0.67 ft\n• Switchboard height – 1.17 ft\n• Mounting centre height – 4 ft 6 inches\n• Physical rocker switches – 18\n• Interior lighting controls – 6\n• Exterior lighting controls – 7\n• Fandelier motor controls – 3\n• Spare switches – 2\n• Exterior lighting quantity – 22\n• Electrical sockets – 0\n• Video door phone – 1\n• Automation – Alexa + App + Manual\n• Colour – Warm cream-beige\n• Border – Subtle champagne gold\n\nExecution note: The finalized reference image establishes the intended appearance and switch arrangement. The proposed panel dimensions, custom engraving, recessed mounting compatibility and smart relay requirements must be verified with the manufacturer before electrical cutouts and installation. The reference image is conceptual and not drawn to scale."],
+      },
+      {
+        src: hallNorthWallSwitchboard,
+        title: 'North Wall Switch Board',
+        caption: '',
+        prompts: ["Hall – North Wall Switch Board\n\nSwitches (12)\n• Row 1: AC | TV Decor Lights | Mandir | Staircase\n• Row 2: Smart TV | Set-top Box | Soundbar | Wi-Fi\n• Row 3: Alexa | CCTV NVR | Spare 1 | Spare 2\n\nSockets (6) – all 6A\n• Smart TV Socket (Power for TV)\n• Set-top Box Socket (Power for STB)\n• Soundbar Socket (Power for Soundbar)\n• Alexa Socket (Power for Alexa)\n• Wi-Fi Socket (Power for Router)\n• CCTV & NVR Socket (Power for Recorder)"],
       },
       {
         src: hallSouthWall,
@@ -486,15 +493,16 @@ export const hallElectrical = {
       items: [
         { title: 'Behind the TV (hidden)', points: ['Sockets for TV', '25 mm pipe from here down to the console board (for HDMI)'] },
         {
-          title: 'Console board – just above the TV cabinet top',
+          title: 'North wall switch board (console board) – just above the TV cabinet top',
           points: [
-            'Socket – set-top box',
-            'Socket – router',
-            'Socket – soundbar',
-            '1 switch – cabinet LED lights',
-            '1 switch – picture light above the north wall artwork',
+            '12 switches + 6 sockets (6A)',
+            'Switch row 1 – AC, TV Decor Lights, Mandir, Staircase',
+            'Switch row 2 – Smart TV, Set-top Box, Soundbar, Wi-Fi',
+            'Switch row 3 – Alexa, CCTV NVR, Spare 1, Spare 2',
+            'Sockets – Smart TV, Set-top box, Soundbar, Alexa, Wi-Fi router, CCTV & NVR',
           ],
         },
+        { title: 'Picture light above the artwork – switch position to be confirmed (not on the switch board)' },
       ],
     },
     {
