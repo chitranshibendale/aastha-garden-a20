@@ -133,7 +133,7 @@ export const gallery = [
         src: hallNorthWallSwitchboard,
         title: 'North Wall Switch Board',
         caption: '',
-        prompts: ["Hall – North Wall Switch Board\n\nSwitches (12)\n• Row 1: AC | TV Decor Lights | Mandir | Staircase\n• Row 2: Smart TV | Set-top Box | Soundbar | Wi-Fi\n• Row 3: Alexa | CCTV NVR | Spare 1 | Spare 2\n\nSockets (6) – all 6A\n• Smart TV Socket (Power for TV)\n• Set-top Box Socket (Power for STB)\n• Soundbar Socket (Power for Soundbar)\n• Alexa Socket (Power for Alexa)\n• Wi-Fi Socket (Power for Router)\n• CCTV & NVR Socket (Power for Recorder)"],
+        prompts: ["Ground Floor Hall – North Wall Switchboard (SB-02)\n\n1. Overall Design\n• Generate a realistic, premium modular electrical switchboard for a residential duplex.\n• Use a horizontal rectangular layout.\n• Total physical rocker switches: 12.\n• Total electrical sockets: 6.\n• All switches must be on the left side.\n• All sockets must be on the right side.\n• Separate both sections using a thin vertical divider.\n• Display the headings SWITCHES (12) and SOCKETS (6) above their respective sections.\n\n2. Colour and Finish\n• Matte warm cream/beige finish.\n• Thin, subtle brushed champagne-gold outer border.\n• Dark brown engraved icons and text.\n• Premium, minimalist and elegant appearance.\n• Slightly rounded switch and socket corners.\n• Subtle warm-white indicator lights on the rocker switches.\n• No bright yellow or excessive golden finish.\n• No company name, logo or branding.\n\n3. Switch Configuration – Left Section\nArrange exactly 12 physical ON/OFF rocker switches in three horizontal rows, with four switches in each row.\n\nRow 1\n1. AC – Air conditioner icon.\n2. TV Decor Lights – Lightbulb icon. Controls TV backlighting, display shelf lighting and artwork lighting together.\n3. Mandir – Temple icon.\n4. Staircase – Staircase icon. Controls staircase lighting.\n\nRow 2\n1. Smart TV – Television icon.\n2. Set-top Box – Set-top box icon.\n3. Soundbar – Speaker icon.\n4. Wi-Fi – Wi-Fi signal icon.\n\nRow 3\n1. Alexa – Alexa circular icon.\n2. CCTV NVR – CCTV camera icon.\n3. Spare 1 – Circled plus icon.\n4. Spare 2 – Circled plus icon.\n\n4. Socket Configuration – Right Section\nArrange exactly six electrical sockets in three horizontal rows, with two sockets in each row.\nAll sockets must be 6A, 250V, shuttered Indian three-pin sockets.\n\nRow 1\n1. Smart TV Socket\n• Subtitle: Power for TV\n• Rating: 6A\n• Television icon.\n2. Set-top Box Socket\n• Subtitle: Power for STB\n• Rating: 6A\n• Set-top box icon.\n\nRow 2\n1. Soundbar Socket\n• Subtitle: Power for Soundbar\n• Rating: 6A\n• Soundbar icon.\n2. Alexa Socket\n• Subtitle: Power for Alexa\n• Rating: 6A\n• Smart speaker icon.\n\nRow 3\n1. Wi-Fi Socket\n• Subtitle: Power for Router\n• Rating: 6A\n• Wi-Fi router icon.\n2. CCTV & NVR Socket\n• Subtitle: Power for Recorder\n• Rating: 6A\n• NVR recorder icon.\n\n5. Strict Design Requirements\n• Exactly 12 rocker switches and 6 electrical sockets.\n• Do not add individual switches beside the sockets, as their corresponding switches are already provided in the left section.\n• Display a small 6A label in the upper-right corner of every socket.\n• Do not include any 16A sockets.\n• Maintain consistent spacing and alignment.\n• Both sections must have three horizontal rows of equal height.\n• Use clearly readable, accurately spelled labels.\n• Do not add any additional switches, sockets or USB ports.\n• Do not add an ampere recommendation row.\n• Do not add specification tables, explanatory text, footnotes or legends outside the switchboard.\n• Do not display any electrical wiring or connected plugs.\n\n6. Image Generation Requirements\n• Generate a high-resolution, photorealistic product render.\n• Use a straight-on front-facing view without perspective distortion.\n• Mount the switchboard on a subtle warm beige background.\n• Use soft, realistic lighting and shadows.\n• Show the complete switchboard without cropping any edges.\n• Maintain a symmetrical, premium and architecturally refined appearance.\n• The final image should contain only the switchboard.\n\n7. Electrical and Installation Context\n• Switchboard ID: SB-02.\n• Location: Ground-floor hall, north wall, left fluted section of the TV panel.\n• Concealed behind a compact push-to-open fluted panel door.\n• Proposed switchboard centre height: 4 ft 6 inches above finished floor level.\n• Compatible with Alexa-based smart home automation where appropriate.\n• Wi-Fi, Alexa and CCTV NVR sockets should have inverter backup.\n• CCTV uses a 16-channel NVR with built-in PoE ports, requiring only one CCTV power socket.\n• AC has a separate dedicated power provision on the west wall.\n• Final module dimensions, load ratings and electrical protection must be verified before installation.\n\nUse this installation context only for understanding the design. Do not display Section 7 information in the generated image."],
       },
       {
         src: hallSouthWall,
@@ -449,7 +449,7 @@ export const hallElectrical = {
         { title: 'Neutral wire at every switchboard (smart switches need it)' },
         { title: 'Deep back boxes behind switchboards (space for smart modules)' },
         { title: 'Fans – Alexa-compatible remote fandeliers' },
-        { title: 'Socket for Alexa (Echo) device – console board' },
+        { title: 'Socket for Alexa (Echo) device – north wall switchboard (SB-02)' },
         { title: 'Strong Wi-Fi in the hall – router in the TV cabinet' },
       ],
     },
@@ -460,7 +460,7 @@ export const hallElectrical = {
         { title: 'Hall sockets', points: ['TV', 'Set-top box', 'Router', 'Mandir', 'CCTV'] },
         { title: 'Power socket', points: ['Heater', 'Vacuum', 'Iron'] },
         { title: 'AC – separate line' },
-        { title: 'Inverter line – separate wires for', points: ['3 fans', '2 downlights', 'Wi-Fi router', 'CCTV', 'Video door phone'] },
+        { title: 'Inverter line – separate wires for', points: ['3 fans', '2 downlights', 'Wi-Fi router', 'Alexa', 'CCTV NVR', 'Video door phone'] },
       ],
     },
     {
@@ -491,18 +491,20 @@ export const hallElectrical = {
     {
       title: 'North Wall',
       items: [
-        { title: 'Behind the TV (hidden)', points: ['Sockets for TV', '25 mm pipe from here down to the console board (for HDMI)'] },
+        { title: 'Behind the TV (hidden)', points: ['Sockets for TV', '25 mm pipe from here to the north wall switchboard SB-02 (for HDMI)'] },
         {
-          title: 'North wall switch board (console board) – just above the TV cabinet top',
+          title: 'North wall switchboard (SB-02) – left fluted section of the TV panel, behind a push-to-open fluted door',
           points: [
-            '12 switches + 6 sockets (6A)',
+            '12 rocker switches + 6 sockets (6A), centre at 4 ft 6 in (54 in) from the finished floor',
             'Switch row 1 – AC, TV Decor Lights, Mandir, Staircase',
             'Switch row 2 – Smart TV, Set-top Box, Soundbar, Wi-Fi',
             'Switch row 3 – Alexa, CCTV NVR, Spare 1, Spare 2',
+            'TV Decor Lights switch controls TV backlighting, display shelf lights and artwork light together',
             'Sockets – Smart TV, Set-top box, Soundbar, Alexa, Wi-Fi router, CCTV & NVR',
+            'Inverter backup for the Wi-Fi, Alexa and CCTV NVR sockets',
           ],
         },
-        { title: 'Picture light above the artwork – switch position to be confirmed (not on the switch board)' },
+        { title: 'Picture light above the artwork – switched with TV Decor Lights' },
       ],
     },
     {
