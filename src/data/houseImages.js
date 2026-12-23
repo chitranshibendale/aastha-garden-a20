@@ -429,8 +429,8 @@ export const hallElectrical = {
         {
           title: 'Alexa controls EVERYTHING in the hall (voice + app)',
           points: [
-            'All lights – downlights, cove, porch / gate, cabinet LEDs, north and west wall picture lights, pelmet LED, mandir, staircase step lights, staircase picture lights',
-            'All 3 fans – on / off and speed',
+            'All lights – downlights, cove, porch / gate, cabinet LEDs, north wall picture light, pelmet LED, mandir, staircase step lights',
+            'Both fans – on / off and speed',
             'All switches and sockets',
             'TV and set-top box',
             'AC',
@@ -453,14 +453,14 @@ export const hallElectrical = {
         { title: 'Hall sockets', points: ['TV', 'Set-top box', 'Router', 'Mandir', 'CCTV'] },
         { title: 'Power socket', points: ['Heater', 'Vacuum', 'Iron'] },
         { title: 'AC – separate line' },
-        { title: 'Inverter line – separate wires for', points: ['3 fans', '2 downlights', 'Wi-Fi router', 'CCTV', 'Video door phone'] },
+        { title: 'Inverter line – separate wires for', points: ['2 fans', '2 downlights', 'Wi-Fi router', 'CCTV', 'Video door phone'] },
       ],
     },
     {
       title: 'Fans',
       items: [
-        { title: '3 remote-control fandeliers – NO regulators' },
-        { title: 'Fan hooks in the RCC slab, 5.9 ft apart' },
+        { title: '2 remote-control fandeliers – NO regulators' },
+        { title: '2 fan hooks in the RCC slab – confirm both positions with the owner BEFORE fixing' },
         { title: 'In line with the false ceiling centre' },
       ],
     },
@@ -469,7 +469,7 @@ export const hallElectrical = {
       items: [
         {
           title: 'Entrance switchboard – 12-inch gap between window and door',
-          points: ['Downlights – front 3', 'Downlights – back 3', 'Cove light', 'Fan 1', 'Fan 2', 'Fan 3', 'Porch / gate light', '1 spare'],
+          points: ['Downlights – front 3', 'Downlights – back 3', 'Cove light', 'Fan 1', 'Fan 2', 'Porch / gate light', '2 spare'],
         },
         { title: 'Video door phone – above the switchboard', points: ['Power point', 'Cable to the gate'] },
         { title: 'Mandir – northeast corner', points: ['LED light point at the top, inside the mandir', 'Socket inside the mandir'] },
@@ -487,7 +487,6 @@ export const hallElectrical = {
             'Socket – soundbar',
             '1 switch – cabinet LED lights',
             '1 switch – picture light above the north wall artwork',
-            '1 switch – picture light above the west wall artwork',
           ],
         },
       ],
@@ -499,17 +498,13 @@ export const hallElectrical = {
         {
           title: 'AC – northwest corner, mounted on the pelmet',
           points: [
-            'Full-width pelmet across the west wall – AC pipes, drain and wiring run inside it',
+            'Pelmet from above the bedroom door (left edge) to the northwest corner – AC pipes, drain and wiring run inside it',
             'AC socket inside the pelmet, right of the AC – no switch next to it',
             'Removable access panels along the pipe route',
             'AC isolator switch (double-pole) between the bedroom door and the middle passage, at 4 ft 10 in (58 in), flush',
           ],
         },
         { title: 'Pelmet LED strip – warm white 3000K, underneath the pelmet' },
-        {
-          title: 'Picture light above the artwork',
-          points: ['Wire point above the artwork frame, below the AC', 'Switch on the console board (north wall)'],
-        },
       ],
     },
     {
@@ -524,21 +519,16 @@ export const hallElectrical = {
             'One switch at the top of the stairs',
           ],
         },
-        {
-          title: '5 picture lights above the photo frames',
-          points: [
-            '5 wire points on the staircase wall, following the slope',
-            'One point above each frame',
-            '1 switch for all 5 – at the bottom of the stairs',
-          ],
-        },
       ],
     },
     {
       title: 'Ceiling (before false ceiling)',
       items: [
         { title: 'Northwest corner – CCTV camera', points: ['Power + network cable to the TV cabinet (recorder will sit in the cabinet)'] },
-        { title: '6 downlight points with extra wire length' },
+        {
+          title: '6 downlight points with extra wire length',
+          points: ['Along the north and south sides only – none on the west side', 'Outside the fan blade sweep'],
+        },
         { title: 'Cove LED driver where a service panel can open' },
         { title: 'All LED drivers FLICKER-FREE (no flicker when fans run)' },
       ],
