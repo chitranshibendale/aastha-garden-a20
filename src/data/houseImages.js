@@ -519,10 +519,10 @@ export const hallElectrical = {
         {
           title: 'West wall switchboard (SB-03) – south side',
           points: [
-            '5 rocker switches, each directly above its own socket',
+            '5 rocker switches, each directly above its own socket, centre at 4 ft 6 in (54 in) from the finished floor',
             '16A sockets (2) – Heavy-Duty Utility (room heater / vacuum / iron), Heavy-Duty Spare',
             '6A sockets (3) – Mobile / Laptop, Mosquito Repellent, General Spare',
-            'Height and exact position to be confirmed with the owner BEFORE cutting the wall',
+            'Exact position on the wall to be confirmed with the owner BEFORE cutting the wall',
           ],
         },
         {
