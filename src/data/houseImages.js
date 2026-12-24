@@ -11,7 +11,7 @@ import doubleDoor from '../assets/Double Door Design.png'
 import entranceDoor from '../assets/Enterance door - colour - brown.png'
 import kitchen from '../assets/Kitchen.png'
 import kitchenSink from '../assets/Kitchen Sink System.png'
-import kitchenCeiling from '../assets/Kitchen false ceiling.png'
+import kitchenCeiling from '../assets/Kitchen False Ceiling.webp'
 import groundFloorPlan from '../assets/Ground Floor Plan.png'
 import firstFloorPlan from '../assets/First Floor Plan.webp'
 import gfElectricalPlan from '../assets/Ground Floor Electrical Plan.png'
@@ -162,11 +162,12 @@ export const gallery = [
     id: 'kitchen',
     floor: 'ground-floor',
     section: 'Kitchen',
+    cover: kitchen,
     note: '10\'0" × 12\'6"',
     images: [
+      { src: kitchenCeiling, title: 'Kitchen False Ceiling', caption: '', prompts: ["Kitchen False Ceiling Design – 10 ft × 12 ft\n\n• Rectangular, three-layer gypsum false ceiling.\n• Innermost tray: Plain warm cream ceiling with one centrally positioned three-blade wooden brown fan with a circular light and champagne-gold rim.\n• Middle tray: Continuous concealed warm-white (3000K) LED cove lighting along all four sides. No downlights.\n• Outermost tray: Exactly four round recessed downlights, one at each corner, symmetrically positioned outside the fan blade sweep.\n• Colour: Matte warm cream and soft beige.\n• Lighting: Warm white (3000K).\n• Design: Minimalist, elegant, symmetrical rectangular layers with sharp edges.\n• Camera angle: Straight upward, perpendicular ceiling-only view.\n• Do not show any walls, cabinets, windows, furniture or kitchen appliances.\n• Generate a high-resolution, photorealistic image without text, labels or dimensions."] },
       { src: kitchen, title: 'Kitchen', caption: '', prompts: [] },
       { src: kitchenSink, title: 'Kitchen Sink System', caption: '', prompts: [] },
-      { src: kitchenCeiling, title: 'Kitchen False Ceiling', caption: '', prompts: [] },
     ],
   },
   {
