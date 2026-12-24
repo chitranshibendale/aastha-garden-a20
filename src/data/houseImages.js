@@ -141,7 +141,9 @@ export const gallery = [
         caption: '',
         prompts: [
           "Hall – Northwest Corner CCTV Camera Installation\n\n• Location: Uppermost northwest corner of the hall.\n• Mounting: Ceiling-mounted white dome CCTV camera.\n• Direction: Facing southeast to monitor the hall and main entrance.\n• Wiring: Concealed power and network wiring.\n• Interior: Cream-beige walls and warm-white false ceiling.\n• Lighting: Avoid direct downlight glare on the camera lens.",
-          {
+        ],
+      },
+      {
         src: hallEastWallSwitchboard,
         title: 'East Wall Switchboard & Video Door Phone',
         caption: '',
@@ -158,8 +160,6 @@ export const gallery = [
         title: 'West Wall Switchboard – South Side',
         caption: '',
         prompts: ["West Wall Switchboard – South Side (SB-03)\n\n• Layout: Horizontal rectangular modular switchboard in a strict 2-row × 5-column grid (10 modules total).\n• Colour & Finish: Matte warm peach-cream/beige surface with a thin, subtle brushed champagne-gold outer border, slightly rounded corners, dark brown engraved icons and text, and warm-white indicator lights at the bottom of each switch.\n• Section Headings: Centered dark brown headings with thin horizontal accent lines on both sides — SWITCHES (5) above Row 1 and SOCKETS (5) between Row 1 and Row 2.\n\nTop Row – Switches (Left to Right): 5 physical ON/OFF rocker switches positioned directly above their matching sockets:\n1. HEAVY-DUTY UTILITY — electrical plug icon.\n2. HEAVY-DUTY SPARE — circled plus icon.\n3. MOBILE / LAPTOP — laptop icon.\n4. MOSQUITO REPELLENT — mosquito icon.\n5. GENERAL SPARE — circled plus icon.\n\nBottom Row – Sockets (Left to Right): 5 Indian 3-pin shuttered sockets with dark brown rounded-rectangle rating badges in the top-right corner, plus matching icon, bold title, and subtitle below the pin holes:\n1. Heavy-Duty Utility | Badge: 16A | Subtitle: (Room Heater / Vacuum / Iron) | plug icon.\n2. Heavy-Duty Spare | Badge: 16A | Subtitle: (Future Heavy-Duty Appliances) | circled plus icon.\n3. Mobile / Laptop | Badge: 6A | Subtitle: (Charging Devices) | laptop icon.\n4. Mosquito Repellent | Badge: 6A | Subtitle: (Mosquito Repellent) | mosquito icon.\n5. General Spare | Badge: 6A | Subtitle: (General-Purpose Appliances) | circled plus icon.\n\n• Rendering & Constraints: Straight-on, front-facing photorealistic product render on a soft cream-beige wall (#F0F4CB / soft cream beige), soft natural lighting and shadows, no cropping, no brand logos, no USB ports, no extra switches beside sockets, no plugs/cables/wiring, and no external tables or text."],
-      },
-    ],
       },
     ],
   },
