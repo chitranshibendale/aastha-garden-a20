@@ -483,7 +483,7 @@ export const floors = [
   {
     id: 'ground-floor',
     section: 'Ground Floor',
-    rooms: ['hall', 'ground-floor-dressing-room', 'kitchen', 'ground-floor-bedroom', 'ground-floor-bathroom', 'common-bathroom', 'ots', 'ground-floor-balcony'],
+    rooms: ['hall', 'ground-floor-dressing-room', 'kitchen', 'ots', 'ground-floor-bedroom', 'ground-floor-bathroom', 'common-bathroom', 'ground-floor-balcony'],
     important: [
       'No Strobe Effect: Lights must not flicker or flash when the ceiling fans are running. Fan blades passing under or near the lights must not create a moving shadow or strobe effect. Use flicker-free LED drivers (high-frequency, low ripple) for all lights, keep enough clearance between fan blades and downlights, and place lights so they are not directly above or close to the fan sweep.',
     ],
