@@ -26,6 +26,7 @@ import kitchenEastWallGas from '../assets/Kitchen East Wall Gas.webp'
 import gfBalconyGasCabinet from '../assets/Ground Floor Balcony Gas Cabinet.webp'
 import gfDressingRoomCeiling from '../assets/Ground Floor Dressing Room Ceiling.webp'
 import gfDressingRoomDr01 from '../assets/Ground Floor Dressing Room DR01 Switchboard.webp'
+import otsSwitchboard from '../assets/OTS Switchboard.webp'
 import kitchenSink from '../assets/Kitchen Sink System.webp'
 import kitchenCeiling from '../assets/Kitchen False Ceiling.webp'
 import groundFloorPlan from '../assets/Ground Floor Plan.png'
@@ -349,6 +350,7 @@ export const gallery = [
           "Sectional View – South Wall (Behind the Tiles)\n\n• Electrical Conduit: Concealed wiring from the distribution board (DB), proposed 2.5 sq. mm wiring and 16A earthed socket.\n• Cold Water Supply Pipe: Concealed ½-inch (15 mm) CPVC/PPR pipe.\n• Shut-off Valve: Accessible through a recessed wall box for controlling the water supply.\n• Wastewater Drain Pipe: Concealed 50 mm (2-inch) PVC pipe with P-trap and vent provision, connected to the main wastewater drainage line.\n• Brick/Block Wall: Approximately 115 mm thick, subject to structural suitability.\n• Plaster Thickness: 12–15 mm.\n• Tile Adhesive Thickness: 4–6 mm.\n• Tile Finish: Warm beige.\n• RCC Platform: 2 ft high, structurally reinforced to withstand washing machine weight and spin-cycle vibrations.",
         ],
       },
+      { src: otsSwitchboard, title: 'OTS Switchboard', caption: '', prompts: ["OTS AREA – SWITCHBOARD\n\n• Subject: Front-facing 2D product render of a custom modular electrical switchboard (\"OTS AREA\")\n• Layout: 1 row × 3 columns (horizontal) — 2 rocker switches on the left/center, 1 universal socket on the right\n• Header: Centered dark brown text \"— OTS AREA —\" at the top\n• Module 1 (Left): Rocker switch with warm glowing recessed ceiling light icon (2 lights); label: \"OTS LIGHTS (2 Lights)\"; small warm white LED bar at bottom\n• Module 2 (Center): Rocker switch with power button and plug icon; label: \"SOCKET (Switch)\"; small warm white LED bar at bottom\n• Module 3 (Right): 6A Indian universal 3-pin socket outlet; label: \"POWER SOCKET (6A Outlet)\"\n• Finish: Matte warm cream-beige plate and switches (#F3E7D7 / #E8DAC5)\n• Border: Thin rounded brushed champagne-gold metallic outer frame (#C4A575)\n• Typography & Icons: Dark brown/espresso engraved line-art icons and sans-serif text (#4A3222)\n• Style: Clean flat architectural/product illustration, front-facing straight-on view, soft studio shadows, no hands, no background clutter"] },
     ],
   },
   {
