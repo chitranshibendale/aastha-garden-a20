@@ -129,7 +129,7 @@ export default function Section() {
       {space.specs && <SpecSheet specs={space.specs} />}
 
       {open !== null && (
-        <Lightbox images={photos} index={open} onIndex={setOpen} onClose={() => setOpen(null)} onPrompts={(img, kind) => setPromptFor({ img, kind })} />
+        <Lightbox room={space.section} images={photos} index={open} onIndex={setOpen} onClose={() => setOpen(null)} onPrompts={(img, kind) => setPromptFor({ img, kind })} />
       )}
 
       {promptFor && <PromptSheet image={promptFor.img} kind={promptFor.kind} onClose={() => setPromptFor(null)} />}

@@ -1,11 +1,13 @@
 import { useEffect, useRef } from 'react'
 import PromptButton from './PromptButton.jsx'
+import { linkedImages } from '../data/houseImages.js'
 
 // Full-screen photo viewer: swipe or use arrows to move between photos.
-export default function Lightbox({ images, index, onIndex, onClose, onPrompts }) {
+export default function Lightbox({ room, images, index, onIndex, onClose, onPrompts }) {
   const touch = useRef(null)
   const scroller = useRef(null)
   const img = images[index]
+  const linked = linkedImages(img)
   const go = (step) => onIndex((index + step + images.length) % images.length)
 
   useEffect(() => {
@@ -46,7 +48,7 @@ export default function Lightbox({ images, index, onIndex, onClose, onPrompts })
       <div className="lb-top">
         <span className="lb-count">{many ? `${index + 1} / ${images.length}` : ''}</span>
         <div className="lb-actions">
-          {onPrompts && (
+          {onPrompts && !linked.length && (
             <>
               <PromptButton className="lb-prompt" count={(img.prompts || []).length} onClick={() => onPrompts(img, 'prompts')} />
             </>
@@ -62,13 +64,32 @@ export default function Lightbox({ images, index, onIndex, onClose, onPrompts })
         onTouchStart={onTouchStart}
         onTouchEnd={onTouchEnd}
       >
-        <img key={img.src} src={img.src} alt={img.title} />
+        {linked.length ? (
+          <div className="lb-pair" key={img.src}>
+            {[{ img, room }, ...linked].map((v) => (
+              <figure key={v.img.src}>
+                <figcaption>
+                  <span>
+                    <small>{v.room}</small>
+                    <strong>{v.img.title}</strong>
+                  </span>
+                  {onPrompts && (
+                    <PromptButton className="lb-prompt" count={(v.img.prompts || []).length} onClick={() => onPrompts(v.img, 'prompts')} />
+                  )}
+                </figcaption>
+                <img src={v.img.src} alt={v.img.title} />
+              </figure>
+            ))}
+          </div>
+        ) : (
+          <img key={img.src} src={img.src} alt={img.title} />
+        )}
       </div>
 
       <div className="lb-bottom">
         {many && <button className="lb-btn" onClick={() => go(-1)} aria-label="Previous photo">←</button>}
         <div className="lb-caption">
-          <strong>{img.title}</strong>
+          {!linked.length && <strong>{img.title}</strong>}
           {img.caption && <span>{img.caption}</span>}
         </div>
         {many && <button className="lb-btn" onClick={() => go(1)} aria-label="Next photo">→</button>}

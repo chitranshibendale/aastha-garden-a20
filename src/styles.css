@@ -337,6 +337,21 @@ main.container { padding-top: 8px; padding-bottom: 56px; min-height: calc(100vh 
 .lb-hint { display: none; margin: 0 0 calc(6px + env(safe-area-inset-bottom)); text-align: center; font-size: 0.72rem; color: rgba(255, 255, 255, 0.45); letter-spacing: 0.08em; }
 @media (hover: none) { .lb-hint { display: block; } .lb-bottom { padding-bottom: 6px; } }
 
+/* Linked pictures from two rooms, shown together */
+.lb-pair { margin: auto 0; width: 100%; display: flex; flex-direction: column; align-items: center; gap: 16px; cursor: default; }
+.lb-pair figure { margin: 0; max-width: 100%; }
+.lb-pair figcaption { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+.lb-pair figcaption > span { display: flex; flex-direction: column; min-width: 0; }
+.lb-pair small { color: var(--gold); font-size: 0.76rem; font-weight: 700; }
+.lb-pair strong { font-family: var(--display); font-size: 1rem; line-height: 1.2; }
+.lb-pair .lb-prompt { flex-shrink: 0; width: 40px; height: 40px; }
+.lb-pair img { display: block; margin: 0 auto; max-width: 100%; max-height: max(170px, calc((100svh - 330px) / 2)); }
+@media (min-width: 900px) {
+  .lb-pair { flex-direction: row; justify-content: center; align-items: flex-start; gap: 24px; }
+  .lb-pair figure { flex: 0 1 620px; min-width: 0; }
+  .lb-pair img { max-height: calc(100svh - 230px); }
+}
+
 /* ── Phones ───────────────────────────────────────────────── */
 @media (max-width: 640px) {
   :root { --nav-h: 58px; }
