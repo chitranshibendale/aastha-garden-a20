@@ -51,6 +51,7 @@ import ffBigDressingLayout from '../assets/FF Big Bedroom - Dressing Room Layout
 import gfBathroomLayout from '../assets/GF Attached Bathroom - Layout.jpg'
 import gfBathroomSouthEast from '../assets/GF Attached Bathroom - South-East Section.webp'
 import gfBathroomWestWall from '../assets/GF Attached Bathroom - West Wall.webp'
+import gfBathroomCeiling from '../assets/GF Attached Bathroom - Ceiling.webp'
 import gfBathroomShower from '../assets/GF Attached Bathroom - Shower Area.webp'
 import otsWashingMachine from '../assets/OTS - Washing Machine Area.webp'
 import otsSouthWallSection from '../assets/OTS - South Wall Sectional View.webp'
@@ -307,7 +308,7 @@ export const gallery = [
           "Ground Floor Attached Washroom – Shower Area (5 ft × 3 ft)\n\n1. Layout & Fixtures\n• North wall: 5 ft wide.\n• East wall: 3 ft wide, with rain shower, handheld shower, tap and mixer controls.\n• Glass partition: 3 ft wide, towards the west side.\n• Entrance: 2 ft wide, towards the east side, with a frameless top-hung sliding glass door and no bottom track on the floor.\n\n2. Built-in Niche Storage (Seamless)\n• Single rectangular recessed shelf seamlessly built into the north wall, towards the west side (no border or outer frame).\n• No built-in LED lighting.\n• Positioned at a comfortable accessible height, away from the ceiling.\n• Storage for shampoo, shower gel, conditioner and other shower essentials.\n\n3. Drainage\n• Drain location: North-east corner of the shower floor, as per Vastu preference.\n• Floor slope: 1–2% towards the north-east drainage outlet.\n\n4. Colour Specifications\n• Wall tiles – Warm Beige – #D5C2AB\n• Anti-slip floor tiles – Light Beige – #E2D3BF\n• Niche interior – Warm Ivory Cream – #F3E7D7\n• Shower fittings – Brushed Champagne Gold – #C4A575\n• Glass partition frame – None (frameless)\n• Drain cover – Champagne Gold – #C4A575\n• Glass partition – Transparent – Clear toughened glass",
         ],
       },
-      { src: null, title: 'Ceiling', caption: '', prompts: [] },
+      { src: gfBathroomCeiling, title: 'Ceiling', caption: '', prompts: ["Ground Floor Attached Washroom – Ceiling\n\n• Subject: Flat 2D top-down/bottom-up view of a plain ceiling surface\n• Text Overlay: Centered dark brown uppercase sans-serif text reading \"PLANE CEILING\"\n• Color: Solid warm beige (#D5C2AB)\n• Texture & Finish: Smooth, even matte painted plaster finish with subtle natural wall texture\n• Design: Completely plain flat surface — no false ceiling, no recessed cuts, no lights, no fan, no borders, no decorative mouldings\n• Lighting: Soft, uniform ambient lighting with minimal subtle shading across the edges\n• Framing: Full-bleed edge-to-edge solid ceiling surface, clean minimalist architectural presentation"] },
     ],
   },
   {
