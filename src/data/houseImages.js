@@ -23,6 +23,7 @@ import kitchenKb04Closeup from '../assets/Kitchen KB04 Close-up.webp'
 import kitchenKb05Closeup from '../assets/Kitchen KB05 Close-up.webp'
 import kitchenKb06Switchboard from '../assets/Kitchen KB06 Switchboard.webp'
 import kitchenEastWallGas from '../assets/Kitchen East Wall Gas.webp'
+import gfBalconyGasCabinet from '../assets/Ground Floor Balcony Gas Cabinet.webp'
 import kitchenSink from '../assets/Kitchen Sink System.webp'
 import kitchenCeiling from '../assets/Kitchen False Ceiling.webp'
 import groundFloorPlan from '../assets/Ground Floor Plan.png'
@@ -346,6 +347,15 @@ export const gallery = [
       },
     ],
   },
+  {
+    id: 'ground-floor-balcony',
+    floor: 'ground-floor',
+    section: 'Balcony',
+    note: '10\'0" × 4\'0"',
+    images: [
+      { src: gfBalconyGasCabinet, title: 'Dual Gas Cabinet', caption: '', prompts: ["BALCONY – DUAL GAS CABINET\n\n• SCENE & CAMERA\n   – Straight-on, eye-level 16:9 architectural view inside the 10 ft × 4 ft ground-floor balcony facing the South wall.\n   – Orientation: Plain South wall straight ahead; West kitchen wall on the right; East 3 ft boundary wall on the left.\n   – Lighting: Soft dusk daylight with warm white (3000K) recessed lights and a glowing black wall lantern.\n\n• WALLS & EXTERIOR\n   – South Wall: Plain, smooth warm cream-beige (#F0DFCB), no moulding.\n   – West Wall (Right): Plain cream-beige wall with a dark wooden-brown sliding kitchen window at 3.5 ft height (no door) and a black lantern sconce beside it.\n   – East Side (Left): 3 ft cream-beige boundary wall with black wrought-iron railing opening to a tree-lined road and a plain cream-beige society boundary wall opposite (no houses).\n\n• FLOORING & CABINET (SOUTH-WEST CORNER)\n   – Flooring: Natural green grass with small square stepping stones; compact raised cream-beige tiled pad (~3 ft × 1.6 ft) strictly under the cabinet. Remaining ~1 ft on the South-East corner is grass with one small potted flowering plant.\n   – Cabinet: Aesthetic, waterproof, matte cream-beige ventilated storage cabinet (~3 ft wide) flush in the South-West corner, topped with one potted flowering plant.\n   – Doors & Piping: Both louvered doors fully open, revealing an Indian LPG cylinder on the left and dual copper gas pipelines on the right with isolation valves—one connected to the cylinder regulator and a second coming from the South wall for future PNG—exiting neatly through the West wall sleeve into the kitchen.\n\n• STYLE\n   – Photorealistic, high-resolution architectural photograph. No text, labels, arrows, or watermarks."] },
+    ],
+  },
 
   // ── First floor rooms ──
   {
@@ -465,7 +475,7 @@ export const floors = [
   {
     id: 'ground-floor',
     section: 'Ground Floor',
-    rooms: ['hall', 'kitchen', 'ground-floor-bedroom', 'ground-floor-dressing-room', 'ground-floor-bathroom', 'common-bathroom', 'ots'],
+    rooms: ['hall', 'kitchen', 'ground-floor-bedroom', 'ground-floor-dressing-room', 'ground-floor-bathroom', 'common-bathroom', 'ots', 'ground-floor-balcony'],
     important: [
       'No Strobe Effect: Lights must not flicker or flash when the ceiling fans are running. Fan blades passing under or near the lights must not create a moving shadow or strobe effect. Use flicker-free LED drivers (high-frequency, low ripple) for all lights, keep enough clearance between fan blades and downlights, and place lights so they are not directly above or close to the fan sweep.',
     ],

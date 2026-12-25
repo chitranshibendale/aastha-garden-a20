@@ -378,6 +378,7 @@ main.container { padding-top: 8px; padding-bottom: 56px; min-height: calc(100vh 
 .room-tiles.rooms-1 .tile-label { font-size: 2rem; }
 @media (min-width: 900px) {
   .room-tiles { grid-template-columns: repeat(3, 1fr); }
+  .room-tiles.rooms-8 { grid-template-columns: repeat(4, 1fr); }
   .room-tiles .tile-label { font-size: 1.6rem; }
 }
 @media (max-height: 700px) {
