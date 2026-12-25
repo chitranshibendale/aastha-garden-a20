@@ -49,7 +49,7 @@ import hallCompleteInterior from '../assets/Hall Complete Interior.webp'
 import ffBigDressing from '../assets/FF Big Bedroom - Dressing Room.jpg'
 import ffBigDressingLayout from '../assets/FF Big Bedroom - Dressing Room Layout.jpg'
 import gfBathroomLayout from '../assets/GF Attached Bathroom - Layout.jpg'
-import gfBathroomSouthEast from '../assets/GF Attached Bathroom - South-East Section.jpg'
+import gfBathroomSouthEast from '../assets/GF Attached Bathroom - South-East Section.webp'
 import gfBathroomWestWall from '../assets/GF Attached Bathroom - West Wall.webp'
 import gfBathroomShower from '../assets/GF Attached Bathroom - Shower Area.webp'
 import otsWashingMachine from '../assets/OTS - Washing Machine Area.webp'
@@ -288,7 +288,7 @@ export const gallery = [
         title: 'South-East Section',
         caption: '',
         prompts: [
-          "Ground Floor Attached Washroom – South-East Section\n\n1. East Wall – 2 ft\nWall colour: Warm Beige (#D5C2AB), marble-effect tiles.\nJet spray: Brushed Champagne Gold (#C4A575), mounted 2.2 ft above the floor.\nFlush button: Brushed Champagne Gold (#C4A575), mounted 2.7 ft above the floor.\nToilet paper holder: Brushed Champagne Gold (#C4A575), mounted 2.2 ft above the floor, directly below the flush button.\nMaintain a maximum 1–2 inch gap between the flush plate and toilet paper holder.\nPosition the jet spray close to the flush button, ensuring comfortable access to all three accessories while seated.\n\n2. South Wall – 5 ft\nWall colour: Warm Beige (#D5C2AB), marble-effect tiles.\nWall-mounted toilet: Ceramic White (#FAF8F3), positioned towards the southeast corner, facing north.\nVentilation window: Located at the top of the south wall, towards the southwest corner.\nWindow frame: Soft Sand Beige (#C5B39E).\nNo recessed storage, decorative niches or toilet brush holders on the wall.\n\n3. Floor\nColour: Light Beige (#E2D3BF).\nFinish: Matte anti-slip tiles.",
+          "Ground Floor Attached Washroom – South-East Section\n\n1. East Wall – 2 ft\nWall colour: Warm Beige (#D5C2AB), marble-effect tiles.\nJet spray: Brushed Champagne Gold (#C4A575), mounted 2.2 ft above the floor.\nFlush button: Brushed Champagne Gold (#C4A575), mounted 2.7 ft above the floor.\nToilet paper holder: Brushed Champagne Gold (#C4A575), mounted 2.2 ft above the floor, directly below the flush button.\nMaintain a maximum 1–2 inch gap between the flush plate and toilet paper holder.\nPosition the jet spray close to the flush button, ensuring comfortable access to all three accessories while seated.\n\n2. South Wall – 5 ft\nWall colour: Warm Beige (#D5C2AB), marble-effect tiles.\nWall-mounted toilet: Ceramic White (#FAF8F3), positioned towards the southeast corner, facing north.\nVentilation window: Located at the top of the south wall, towards the southwest corner.\nWindow frame: Soft Sand Beige (#C5B39E).\nNo recessed storage, decorative niches or toilet brush holders on the wall.\n\n3. Floor\nColour: Light Beige (#E2D3BF).\nFinish: Matte anti-slip tiles.\n\n4. Drain\nSouth-East corner.",
         ],
       },
       {
