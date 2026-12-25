@@ -57,7 +57,7 @@ export default function Section() {
               key={room.id}
               space={room}
               index={i + 3}
-              sub={room.groups ? `${plural(room.groups.length, 'room')} · ${plural(sectionImages(room).filter((x) => x.src).length, 'photo')}` : undefined}
+              sub={room.groups && !room.parts ? `${plural(room.groups.length, 'room')} · ${plural(sectionImages(room).filter((x) => x.src).length, 'photo')}` : undefined}
             />
           ))}
         </div>
@@ -115,7 +115,7 @@ export default function Section() {
       {space.groups?.map((sub, i) => (
         <section key={sub.title} className="sub-section">
           <div className="sub-head">
-            <span className="sub-num">{pad(i + 1)}</span>
+            {!space.parts && <span className="sub-num">{pad(i + 1)}</span>}
             <div>
               <h2>{sub.title}</h2>
               {sub.note && <p className="sub-note">{sub.note}</p>}
