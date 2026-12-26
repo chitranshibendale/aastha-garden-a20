@@ -46,6 +46,7 @@ import hallCctv from '../assets/Hall CCTV Camera.webp'
 import hallWestWall from '../assets/Hall West Wall.gif'
 import hallSouthWall from '../assets/Hall South Wall Staircase.webp'
 import hallCompleteInterior from '../assets/Hall Complete Interior.webp'
+import ffBedroom2SouthWall from '../assets/FF Bedroom 2 - South Wall.webp'
 import ffBigDressing from '../assets/FF Big Bedroom - Dressing Room.jpg'
 import ffBigDressingLayout from '../assets/FF Big Bedroom - Dressing Room Layout.jpg'
 import gfBathroomSouthEast from '../assets/GF Attached Bathroom - South-East Section.webp'
@@ -230,7 +231,7 @@ export const gallery = [
   {
     id: 'ground-floor-bedroom',
     floor: 'ground-floor',
-    section: 'Bedroom',
+    section: 'Bedroom - 1',
     note: '12\'0" × 14\'8"',
     parts: true,
     groups: [
@@ -391,31 +392,27 @@ export const gallery = [
 
   // ── First floor rooms ──
   {
+    id: 'first-floor-bedroom-2',
+    floor: 'first-floor',
+    section: 'Bedroom - 2',
+    note: '12\'0" × 14\'8" · Dressing 8\'0" × 8\'4" · Washroom 8\'0" × 5\'0"',
+    images: [
+      { src: ffBedroom2SouthWall, title: 'South Wall View', caption: '', prompts: ["Aastha Garden A20 – First Floor Bedroom (South Wall)\n\n• View: Straight-on, symmetrical south wall view from the north side.\n• Theme: Royal ivory-white, minimal and elegant.\n• Wall design: Two smooth, flowing waves rising diagonally from left to right, dividing the wall into three colour sections.\n• Paint colours:\n  – Upper section: Ivory White (#F8F4EB).\n  – Middle section: Warm Ivory (#F0E7D8).\n  – Lower section: Creamy White (#E8DCC8).\n• Wall finish: Flat, smooth matte finish with waves created using paint colours only.\n• Bed: Centrally positioned ivory-white upholstered bed with a rounded, vertically channelled headboard.\n• Cushions: Two large white pillows, two ivory quilted cushions and one white six-petal flower-shaped cushion at the centre.\n• Bedding: Ivory-white bedsheet, quilt and textured knitted throw.\n• Side tables: Two identical ivory-white two-drawer units with champagne-gold handles.\n• Switchboards: One ivory-white switchboard above each bedside table, easily accessible from the bed.\n• Table lamps: Two small cylindrical champagne-gold decorative lamps.\n• Ceiling: Ivory-white rectangular false ceiling with concealed cove lighting and two visible round recessed downlights.\n• Lighting: Warm white (3000K).\n• Flooring: Glossy ivory-white tiles.\n• Restrictions: No plants, hanging lights, photo frames, mouldings, wall panels, metallic wall strips or semicircular designs.\n• Rendering: Photorealistic, high-resolution architectural interior with soft, warm ambient lighting.\n• Image label: “South Wall – Bedroom (First Floor)”."] },
+      { src: null, title: 'Attached Dressing Room', caption: '', prompts: [] },
+      { src: null, title: 'Attached Washroom', caption: '', prompts: [] },
+    ],
+  },
+  {
     id: 'first-floor-bedrooms',
     floor: 'first-floor',
-    section: 'Bedrooms',
-    note: 'Two bedrooms, each with attached dressing room and washroom',
-    groups: [
-      {
-        title: 'Bedroom',
-        note: '12\'0" × 14\'8" back bedroom · Dressing 8\'0" × 8\'4" · Washroom 8\'0" × 5\'0"',
-        images: [
-          { src: null, title: 'Bedroom', caption: '', prompts: [] },
-          { src: null, title: 'Attached Dressing Room', caption: '', prompts: [] },
-          { src: null, title: 'Attached Washroom', caption: '', prompts: [] },
-        ],
-      },
-      {
-        title: 'Big Bedroom (with Balcony)',
-        note: '21\'0" × 12\'2" front bedroom · Dressing 8\'0" × 11\'0" · Washroom 8\'0" × 7\'4"',
-        images: [
-          { src: null, title: 'Bedroom', caption: '', prompts: [] },
-          { src: null, title: 'Attached Balcony', caption: '', prompts: [] },
-          { src: ffBigDressing, title: 'Attached Dressing Room', caption: '', prompts: [] },
-          { src: ffBigDressingLayout, title: 'Dressing Room Layout', caption: '', prompts: ['Wardrobe 3 ft deep · 3 ft walking space · Basin 4 ft · Dressing table 7 ft · Washroom door 3 ft'] },
-          { src: null, title: 'Attached Washroom', caption: '', prompts: [] },
-        ],
-      },
+    section: 'Big Bedroom (with Balcony)',
+    note: '21\'0" × 12\'2" · Dressing 8\'0" × 11\'0" · Washroom 8\'0" × 7\'4"',
+    images: [
+      { src: null, title: 'Bedroom', caption: '', prompts: [] },
+      { src: null, title: 'Attached Balcony', caption: '', prompts: [] },
+      { src: ffBigDressing, title: 'Attached Dressing Room', caption: '', prompts: [] },
+      { src: ffBigDressingLayout, title: 'Dressing Room Layout', caption: '', prompts: ['Wardrobe 3 ft deep · 3 ft walking space · Basin 4 ft · Dressing table 7 ft · Washroom door 3 ft'] },
+      { src: null, title: 'Attached Washroom', caption: '', prompts: [] },
     ],
   },
 
@@ -515,7 +512,7 @@ export const floors = [
   {
     id: 'first-floor',
     section: 'First Floor',
-    rooms: ['first-floor-bedrooms'],
+    rooms: ['first-floor-bedroom-2', 'first-floor-bedrooms'],
   },
 ]
 
@@ -573,7 +570,7 @@ export const switchboardPages = [
     id: 'ground-floor-bedroom-switchboards',
     floor: 'ground-floor',
     parent: 'ground-floor-bedroom',
-    section: 'Bedroom – Switchboards',
+    section: 'Bedroom - 1 – Switchboards',
     note: 'Ground Floor',
     images: [
       { src: gfBedroomMainBoard, title: 'East Wall Main Switchboard', caption: '', prompts: ["Bedroom – East Wall Main Switchboard\n\n• Location: Inside the bedroom, on the east wall.\n• Design: Flush-mounted modular smart switchboard, aligned with the finished wall surface.\n• Colour & finish: Matte cream-beige with champagne-gold border, dark brown labels and functional icons.\n• Switches (7):\n   – False ceiling downlights\n   – False ceiling cove lighting\n   – Fan ON/OFF\n   – South wall decorative backlighting\n   – CCTV camera\n   – Family photo frame lights (all three)\n   – Spare switch\n• Sockets (3):\n   – Mosquito repellent – 6A\n   – General-purpose spare – 6A\n   – Utility (room heater, vacuum cleaner or steam iron) – 16A\n• Family photo lighting: One common switch for all three family photo frame lights on the east wall, connected in parallel for simultaneous operation.\n• Fan regulator: Excluded; rotary speed regulator will be provided on the right bedside switchboard.\n• Automation: Alexa-compatible smart switches with manual operation.\n• Wiring: Concealed wiring, neutral provision, proper earthing and deep modular back box.\n• Visual layout: Seven switches in the upper row and three sockets in the lower row, with individual icons, labels and switch indicator lights.\n• Total: 7 switches + 3 sockets."] },
