@@ -257,7 +257,7 @@ export const gallery = [
   {
     id: 'ground-floor-dressing-room',
     floor: 'ground-floor',
-    section: 'Dressing Room',
+    section: 'Attached Dressing Room',
     note: 'Attached to the bedroom · 8\'0" × 4\'0"',
     more: {
       to: 'ground-floor-dressing-room-switchboards',
@@ -516,7 +516,7 @@ export const floors = [
   {
     id: 'ground-floor',
     section: 'Ground Floor',
-    rooms: ['hall', 'ground-floor-dressing-room', 'kitchen', 'ots', 'ground-floor-bathroom', 'common-bathroom', 'ground-floor-balcony', 'ground-floor-bedroom'],
+    rooms: ['hall', 'common-bathroom', 'kitchen', 'ground-floor-bedroom', 'ground-floor-bathroom', 'ground-floor-dressing-room', 'ots', 'ground-floor-balcony'],
     important: [
       'No Strobe Effect: Lights must not flicker or flash when the ceiling fans are running. Fan blades passing under or near the lights must not create a moving shadow or strobe effect. Use flicker-free LED drivers (high-frequency, low ripple) for all lights, keep enough clearance between fan blades and downlights, and place lights so they are not directly above or close to the fan sweep.',
     ],
