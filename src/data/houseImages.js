@@ -290,10 +290,11 @@ export const gallery = [
     ],
     specs: {
       title: 'Colour & Interior Specifications',
-      theme: 'Warm Beige + Ivory Cream + Champagne Gold',
+      theme: 'Dusty Lavender + Warm Beige + Champagne Gold',
       colours: [
-        { name: 'Warm Beige', hex: '#D5C2AB', use: 'Main wall tiles, shower walls and ceiling' },
-        { name: 'Warm Ivory Cream', hex: '#F3E7D7', use: 'Vanity countertop' },
+        { name: 'Dusty Lavender', hex: '#B995B1', use: 'North and west wall tiles' },
+        { name: 'Warm Beige', hex: '#D5C2AB', use: 'East wall inside the shower, arch on the west wall and ceiling' },
+        { name: 'Warm Ivory Cream', hex: '#F3E7D7', use: 'South wall, east wall near the toilet, shower niche and vanity countertop' },
         { name: 'Soft Sand Beige', hex: '#C5B39E', use: 'Vanity cabinets and fluted wall panels' },
         { name: 'Brushed Champagne Gold', hex: '#C4A575', use: 'Taps, shower fittings, jet spray, mirror frame, flush plate and handles' },
         { name: 'Light Beige', hex: '#E2D3BF', use: 'Matte anti-slip floor tiles' },
