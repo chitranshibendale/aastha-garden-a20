@@ -6,6 +6,7 @@ import PromptSheet from '../components/PromptSheet.jsx'
 import SpecSheet from '../components/SpecSheet.jsx'
 import Measurements from '../components/Measurements.jsx'
 import SpaceTile from '../components/SpaceTile.jsx'
+import LinkCard from '../components/LinkCard.jsx'
 import WorkPlan from '../components/WorkPlan.jsx'
 import { getSpace, homeButtons, sectionImages } from '../data/houseImages.js'
 
@@ -67,7 +68,7 @@ export default function Section() {
   }
 
   let n = 0
-  const renderGrid = (images) => (
+  const renderGrid = (images, more) => (
     <div className="gallery-grid">
       {images.map((img, idx) => (
         <ImageCard
@@ -78,6 +79,7 @@ export default function Section() {
           onPrompts={(kind) => setPromptFor({ img, kind })}
         />
       ))}
+      {more && <LinkCard {...more} index={n++} />}
     </div>
   )
 
@@ -129,7 +131,7 @@ export default function Section() {
               {sub.note && <p className="sub-note">{sub.note}</p>}
             </div>
           </div>
-          {renderGrid(sub.images)}
+          {renderGrid(sub.images, sub.more)}
         </section>
       ))}
 
