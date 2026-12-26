@@ -52,6 +52,7 @@ import gfBathroomLayout from '../assets/GF Attached Bathroom - Layout.jpg'
 import gfBathroomSouthEast from '../assets/GF Attached Bathroom - South-East Section.webp'
 import gfBathroomWestWall from '../assets/GF Attached Bathroom - West Wall.webp'
 import gfBedroomWestView from '../assets/GF Bedroom - West View.webp'
+import hallDiningArea from '../assets/Hall - Dining Area View.webp'
 import gfBedroomAcPelmet from '../assets/GF Bedroom - West Wall AC Pelmet.gif'
 import gfBedroomEastWall from '../assets/GF Bedroom - East Wall Photo Collage.webp'
 import gfBedroomNorthWall from '../assets/GF Bedroom - North Wall.webp'
@@ -114,7 +115,7 @@ export const gallery = [
       title: 'Colour & Interior Specifications',
       theme: 'Burnt Orange + Warm Cream',
       colours: [
-        { name: 'Burnt Orange', hex: '#BF5B2C', use: 'Accent colour: single-seater sofa, cushions and artwork' },
+        { name: 'Burnt Orange', hex: '#BF5B2C', use: 'Accent colour: single-seater sofa, cushions, artwork and dining wall curve' },
         { name: 'Warm Cream', hex: '#F0DFCB', use: 'Main walls, main sofa and cushions' },
         { name: 'Light Warm Beige', hex: '#E5D0B5', use: 'False ceiling and AC pelmet' },
         { name: 'Dusty Caramel', hex: '#B17D50', use: 'Wooden doors and finishes' },
@@ -175,6 +176,7 @@ export const gallery = [
             caption: '',
             prompts: ["Hall Interior – Staircase Wall (South View)\n\n• Camera: Centre of the hall facing south, with the east wall on the left and west wall on the right.\n• Staircase: Double-height U-shaped staircase, 3.5 ft wide, with transparent glass railings, champagne-gold fittings and dusty caramel wooden handrails.\n• Staircase lighting: Concealed warm-white LED lighting beneath each step.\n• Photo gallery: Five equally spaced photo frames arranged diagonally along the staircase slope, with individual warm-white champagne-gold picture lights above each frame.\n• East wall: Plain wall without curtains or additional decoration.\n• Southwest corner: Plain walls without vertical LED light strips or decorative panelling.\n• Dining area: Six-seater dining table with cream-beige tabletop, dusty caramel wooden base and matching upholstered chairs.\n• Seating: Connected C-shaped cream-beige sofa with matching cushions and a centre table.\n• False ceiling: Gypsum tray ceiling with warm-white LED cove lighting, recessed downlights and white-and-golden Fandelier fans.\n• Direction labels: South Wall (Staircase), East Wall (Mandir Side) and West Wall (Bedroom/Washroom).\n\nColour Palette (Finalized)\n• Cream Beige – Main walls, sofa and dining chairs.\n• Dusty Caramel – Wooden handrails, doors, furniture and wooden accents.\n• Warm Ivory – False ceiling and lighter interior surfaces.\n• Champagne Gold – Photo frames, picture lights, railing fittings and Fandelier accents.\n• Warm White (3000K) – Cove lighting, staircase lighting and decorative lighting.\n• Soft Taupe – Accent cushions and accessories.\n\nMaintain a minimal, elegant and coordinated interior consistent with the existing hall design."],
           },
+          { src: hallDiningArea, title: 'Dining Area View', caption: '', prompts: ["Dining Area View\n\n• Location: South wall of the ground-floor hall, underneath the staircase.\n• Colour combination: Warm beige and burnt orange.\n• Wall design: Seamless, flowing burnt-orange curve following the staircase slope against a warm beige background.\n• Colour balance: Warm beige as the dominant colour, with burnt orange as an accent.\n• Wall finish: Smooth matte paint only, without moulding, stucco, MDF panels or decorative cladding.\n• Lighting: No LED strips, backlighting or additional decorative lighting on the painted wall.\n• Dining table: Warm beige tabletop with rounded edges and wooden legs.\n• Dining chairs: Six cream-beige upholstered chairs with curved backrests.\n• Décor: Keep the dining tabletop completely clear, without flowerpots or plants.\n• Staircase: Wooden-finish steps, transparent glass railing and champagne-gold fittings.\n• Overall appearance: Minimal, seamless, elegant and budget-friendly, complementing the hall’s burnt-orange and warm beige theme.\n• Image perspective: Frontal view of the south wall underneath the staircase, including the dining area."] },
           {
             src: hallCctv,
             title: 'CCTV Camera – Northwest Corner',
