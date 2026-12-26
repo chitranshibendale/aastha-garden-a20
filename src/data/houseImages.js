@@ -51,6 +51,7 @@ import ffBedroom2NorthWall from '../assets/FF Bedroom 2 - North Wall.webp'
 import ffBedroom2WestWall from '../assets/FF Bedroom 2 - West Wall.webp'
 import ffBedroom2AcPelmet from '../assets/FF Bedroom 2 - West Wall AC Pelmet.gif'
 import ffBedroom2Ceiling from '../assets/FF Bedroom 2 - False Ceiling.webp'
+import ffBedroom2LeftBoard from '../assets/FF Bedroom 2 - South Wall Left Bedside Switchboard.jpg'
 import ffBedroom2MainBoard from '../assets/FF Bedroom 2 - East Wall Main Switchboard.webp'
 import ffBedroom2SouthWall from '../assets/FF Bedroom 2 - South Wall.webp'
 import ffBigDressing from '../assets/FF Big Bedroom - Dressing Room.jpg'
@@ -418,7 +419,7 @@ export const gallery = [
       to: 'first-floor-bedroom-2-switchboards',
       title: 'Switchboards',
       hint: 'Click to see all the switchboards',
-      covers: [ffBedroom2MainBoard, gfBedroomAcBoard],
+      covers: [ffBedroom2MainBoard, gfBedroomAcBoard, ffBedroom2LeftBoard],
     },
     images: [
       { src: null, title: 'Complete Interior – West View', caption: '', prompts: [] },
@@ -636,6 +637,7 @@ export const switchboardPages = [
     images: [
       { src: ffBedroom2MainBoard, title: 'East Wall Main Switchboard', caption: '', prompts: ["Aastha Garden A20 – First Floor Bedroom (East Wall Switchboard)\n\n• Location: East wall, immediately beside the bedroom entrance door.\n• Switchboard colour: Ivory white with a champagne-gold border.\n• Total switches: 6.\n• Total sockets: 3.\n\nSwitches (6)\n\n1. Ceiling downlights – All 8 downlights.\n2. Cove lighting – False ceiling concealed LED lighting.\n3. Fan – ON/OFF.\n4. Photo frame light – East wall.\n5. CCTV camera.\n6. Spare switch.\n\nSockets (3)\n\n1. Mosquito repellent – 6A.\n2. General-purpose spare – 6A.\n3. Utility socket – 16A (Room heater / Vacuum cleaner / Steam iron).\n\nDesign & Arrangement\n\n• Upper row: All six switches.\n• Lower row: All three sockets.\n• Maintain a clean, symmetrical and minimal appearance.\n• Match the royal ivory-white bedroom theme.\n• No south wall backlight switch.\n• No additional switches or sockets."] },
       { src: gfBedroomAcBoard, title: 'West Wall AC Switchboard', caption: '', prompts: ["Bedroom – West Wall AC Switchboard\n\n• Location: Concealed inside the west wall AC pelmet, immediately to the right of the AC.\n• Colour & finish: Matte cream-beige with champagne-gold border, dark brown labels and AC icon.\n• Sockets (1): Dedicated 16A AC socket, subject to the selected AC manufacturer's specifications.\n• Switches (0): No adjacent switch inside the pelmet. AC control is provided on the bedside switchboard.\n• Service access: Concealed push-to-open panel with hidden hinges and no visible handle.\n• Concealment: Socket, plug and wiring remain completely invisible when the service panel is closed.\n• Wiring: Dedicated AC power circuit with proper earthing, circuit protection and accessible safety isolator.\n• Visual layout: Single centrally positioned socket with AC icon, label and amperage rating.\n• Total: 0 switches + 1 socket."] },
+      { src: ffBedroom2LeftBoard, title: 'South Wall Left Bedside Switchboard', caption: '', prompts: ["Bedroom - 2 – South Wall Left Bedside Switchboard\n\n• Location: South wall, on the left side of the bed, above the bedside table.\n• Colour & finish: Ivory white with a champagne-gold border, dark brown labels and icons.\n• Switches (1): Charging ON/OFF, with indicator light.\n• Sockets (1): Mobile charging – 6A, controlled by the charging switch.\n• Not included: No pendant light switch, Alexa switch or Alexa Echo socket.\n• Visual layout: One switch on the left and one socket on the right, separated by a thin vertical divider.\n• Total: 1 switch + 1 socket."] },
     ],
   },
 ]
