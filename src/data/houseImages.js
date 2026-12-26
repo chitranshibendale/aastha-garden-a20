@@ -53,6 +53,7 @@ import gfBathroomSouthEast from '../assets/GF Attached Bathroom - South-East Sec
 import gfBathroomWestWall from '../assets/GF Attached Bathroom - West Wall.webp'
 import gfBedroomWestView from '../assets/GF Bedroom - West View.webp'
 import hallDiningArea from '../assets/Hall - Dining Area View.webp'
+import gfCommonWashroom from '../assets/GF Common Washroom - North View.webp'
 import gfBedroomAcPelmet from '../assets/GF Bedroom - West Wall AC Pelmet.gif'
 import gfBedroomEastWall from '../assets/GF Bedroom - East Wall Photo Collage.webp'
 import gfBedroomNorthWall from '../assets/GF Bedroom - North Wall.webp'
@@ -340,7 +341,7 @@ export const gallery = [
     section: 'Common Bathroom',
     note: 'Toilet + bath 8\'0" × 4\'8" · Basin area 5\'0" × 3\'0"',
     images: [
-      { src: null, title: 'Common Toilet / Bathroom', caption: '', prompts: [] },
+      { src: gfCommonWashroom, title: 'Complete Interior – North View', caption: '', prompts: ["Aastha Garden A20 – Common Washroom Interior\n\n• Dimensions: 8 ft × 4.8 ft.\n• View: Facing north from the south side.\n• North wall: 4.8 ft wide, warm-beige and burnt-orange tiles separated by a large circular curve.\n• West wall: Entirely warm-beige tiles.\n• East wall: Entirely burnt-orange tiles.\n• Toilet: White wall-mounted Western toilet at the northwest corner, mounted on the north wall, facing south.\n• Flush: Concealed system with rectangular dual-flush button.\n• Jet spray: West wall near the toilet.\n• Basin: Compact white wall-mounted basin on the north wall, right of the toilet, without a cabinet underneath.\n• Mirror: Vertical capsule-shaped mirror with champagne-gold frame and warm backlighting.\n• Window: Brown-framed frosted ventilation window on the west wall near the northwest corner, opening towards OTS.\n• Shower: East wall with overhead shower, handheld shower and mixer.\n• Storage: Rectangular recessed three-level niche on the east wall with warm lighting for toiletries.\n• Drain: Northeast floor corner.\n• Entrance: Brown wooden door at the southeast corner of the east wall.\n• Flooring: Large anti-skid warm-beige tiles.\n• Ceiling: Plain warm cream with one recessed round light.\n• Fittings: Champagne-gold brushed-metal finish.\n• Restrictions: No external cabinets, plants, glass partitions or protruding cistern box.\n• Rendering: Photorealistic, warm, minimal and elegant, with cardinal direction labels and no visible dimensions."] },
       { src: null, title: 'Basin Area', caption: '', prompts: [] },
     ],
   },
