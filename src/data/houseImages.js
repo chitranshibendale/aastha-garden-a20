@@ -54,6 +54,7 @@ import gfBathroomSouthEast from '../assets/GF Attached Bathroom - South-East Sec
 import gfBathroomWestWall from '../assets/GF Attached Bathroom - West Wall.webp'
 import gfBedroomWestView from '../assets/GF Bedroom - West View.webp'
 import hallDiningArea from '../assets/Hall - Dining Area View.webp'
+import gfCommonBasin from '../assets/GF Common Basin - North View.webp'
 import gfCommonWashroomSouth from '../assets/GF Common Washroom - South Wall.webp'
 import gfCommonWashroomCeiling from '../assets/GF Common Washroom - Ceiling.webp'
 import gfCommonWashroom from '../assets/GF Common Washroom - North View.webp'
@@ -347,7 +348,7 @@ export const gallery = [
     section: 'Common Basin',
     note: 'Basin area 5\'0" × 3\'0"',
     images: [
-      { src: null, title: 'Common Basin', caption: '', prompts: [] },
+      { src: gfCommonBasin, title: 'Complete Interior – North View', caption: '', prompts: ["Aastha Garden A20 – Ground Floor Hall Basin Area\n\n• Dimensions: 5 ft (North–South) × 3 ft (East–West).\n• View: Standing on the south side, facing north, with both west and east walls visible.\n• Theme: Burnt orange and warm ivory, complementing the ground-floor hall interiors.\n• North wall (3 ft): Large burnt-orange arch-shaped accent design against a warm ivory background, with concealed warm-white lighting along the arch.\n• West wall (5 ft): Plain warm ivory wall with two champagne-gold framed botanical artworks in burnt-orange and cream shades.\n• East wall (5 ft): Plain warm ivory wall with a champagne-gold towel ring and burnt-orange hand towel.\n• Basin: White rectangular under-mount basin centrally positioned on the north wall.\n• Countertop: Warm ivory stone with a smooth, seamless finish.\n• Cabinet: Full-width ivory storage cabinet with two handleless shutters, extending from the countertop to the floor.\n• Cabinet base: Completely floor-touching, with no open gap underneath, eliminating the need for cleaning below the cabinet.\n• Mirror: Large circular mirror with a slim champagne-gold frame.\n• Mirror reflection: Plain warm ivory wall, without any visible room interiors.\n• Tap: Champagne-gold single-lever basin mixer.\n• Accessories: Ivory flower vase, decorative golden lamp, soap dispenser and reed diffuser.\n• Ceiling: Plain warm ivory ceiling with one centrally positioned round recessed downlight.\n• Lighting temperature: Warm white (3000K).\n• Flooring: Glossy warm-beige tiles matching the hall flooring.\n\nSuggested Colour Specifications\n\n• Burnt Orange: #B85C24\n• Warm Ivory Walls: #F3E7D7\n• Cabinet: #F3E7D7\n• Countertop: #F5EDE1\n• Champagne-Gold Fittings: #C4A575\n• Warm-Beige Flooring: #E2D3BF\n\nRestrictions\n\n• No countertop-mounted basin.\n• No floating cabinet or open space underneath.\n• No unnecessary mouldings or decorative wall panels.\n• No room interiors visible in the mirror reflection.\n\nRendering\n\n• Photorealistic, elegant and minimal architectural interior.\n• Direction labels: North (N), West (W) and East (E).\n• Image heading: “Basin Area – Ground Floor”."] },
     ],
   },
 
