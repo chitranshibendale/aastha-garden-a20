@@ -277,7 +277,7 @@ export const gallery = [
   {
     id: 'ground-floor-bathroom',
     floor: 'ground-floor',
-    cover: gfBathroomLayout,
+    cover: gfBathroomSouthEast,
     section: 'Attached Bathroom',
     note: 'Attached to the bedroom · 8\'0" × 5\'0" · Shower 3\'0" × 5\'0"',
     important: [
