@@ -51,6 +51,7 @@ import ffBigDressingLayout from '../assets/FF Big Bedroom - Dressing Room Layout
 import gfBathroomLayout from '../assets/GF Attached Bathroom - Layout.jpg'
 import gfBathroomSouthEast from '../assets/GF Attached Bathroom - South-East Section.webp'
 import gfBathroomWestWall from '../assets/GF Attached Bathroom - West Wall.webp'
+import gfBedroomWestView from '../assets/GF Bedroom - West View.webp'
 import gfBathroomCeiling from '../assets/GF Attached Bathroom - Ceiling.webp'
 import gfBathroomShower from '../assets/GF Attached Bathroom - Shower Area.webp'
 import otsWashingMachine from '../assets/OTS - Washing Machine Area.webp'
@@ -231,7 +232,7 @@ export const gallery = [
     section: 'Bedroom',
     note: '12\'0" × 14\'8"',
     images: [
-      { src: null, title: 'Bedroom', caption: '', prompts: [] },
+      { src: gfBedroomWestView, title: 'Complete Interior – West View', caption: '', prompts: ["Ground Floor – Bedroom\n\n• Dimensions: 12 ft × 14 ft 8 in.\n• Camera: East side facing west; south wall on the left and north wall on the right.\n• Colour palette: Soft lavender, warm ivory and deep plum, with champagne-gold accents.\n• South wall: Lavender vertical fluted panelling with a rounded, backlit accent panel and three gold-framed lavender botanical artworks.\n• Bed: Lavender upholstered bed with vertically tufted headboard facing south, ivory bedding, lavender quilt and deep plum runner and cushions.\n• Bedside lighting: Two ceiling-hung pendant lights with ribbed glass shades and gold fittings.\n• Southwest corner: Lavender double-door wardrobe with two solid ivory semicircular handles forming one complete circle.\n• West wall: Double-sliding window and transparent OTS entrance door towards the northwest, separated by a 1 ft wall. Both have brown wooden frames.\n• Curtains: Lavender curtains with warm ivory sheers.\n• AC pelmet: Continuous rectangular warm ivory pelmet across the west wall, matching the false ceiling, with a white split AC and concealed, accessible socket and wiring.\n• North wall: Warm ivory decorative rectangular mouldings and an open passage to the attached dressing room with brown wooden chaukhat.\n• False ceiling: Warm ivory recessed tray ceiling with concealed 3000K cove lighting and downlights exclusively on the outermost border.\n• Fan: Centrally mounted three-blade deep plum fan with champagne-gold fittings.\n• CCTV: Ceiling-mounted dome camera at the extreme northwest corner.\n• Flooring: Glossy cream-beige tiles with a soft lavender rug.\n• Restrictions: No TV, plants or additional seating. Maintain a bright, spacious and elegant appearance.\n• Labels: Mark South (S), West (W) and North (N). Do not display dimensions in the image."] },
     ],
   },
   {
