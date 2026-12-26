@@ -66,7 +66,7 @@ import gfBedroomLeftBoard from '../assets/GF Bedroom - South Wall Left Bedside S
 import gfBedroomRightBoard from '../assets/GF Bedroom - South Wall Right Bedside Switchboard.webp'
 import gfBathroomCeiling from '../assets/GF Attached Bathroom - Ceiling.jpg'
 import gfBathroomShower from '../assets/GF Attached Bathroom - Shower Area.jpg'
-import otsWashingMachine from '../assets/OTS - Washing Machine Area.webp'
+import otsWashingMachine from '../assets/OTS - Washing Machine Area.jpg'
 import otsSouthWallSection from '../assets/OTS - South Wall Sectional View.webp'
 import gfDressingRoom from '../assets/GF Dressing Room.webp'
 
@@ -365,7 +365,7 @@ export const gallery = [
         title: 'Washing Machine Area',
         caption: '',
         prompts: [
-          "OTS – Washing Machine Area\n\n• OTS Dimensions: 7 ft 8 in × 3 ft.\n• Washing Machine Placement: South wall, towards the west wall, facing north.\n• Machine Width: Approximately 2 ft.\n• Gap Between Machine and East Wall: Approximately 1 ft.\n• Platform Height: 2 ft above floor level.\n• Platform Material: Structurally reinforced RCC.\n• Socket Point: South wall, towards the east side, with earthing and weatherproof protection.\n• Water Inlet: Concealed connection with an accessible shut-off valve on the south wall, towards the east side.\n• Drain Outlet: South wall, towards the east side, with concealed wastewater plumbing.\n• Entrance Door: East wall, towards the northeast corner.\n• Colour Theme: Warm beige.\n• Interior: Plain walls, no overhead storage, ceiling, rods or decorative mountings.",
+          "OTS – Washing Machine Area\n\n• OTS Dimensions: 7 ft 8 in × 3 ft.\n• Washing Machine Placement: South wall, towards the west wall, facing north.\n• Machine Width: Approximately 2 ft.\n• Gap Between Machine and East Wall: Approximately 1 ft.\n• Platform Height: 2 ft above floor level.\n• Platform Material: Structurally reinforced RCC.\n• Socket Point: South wall, towards the east side, with earthing and weatherproof protection.\n• Water Inlet: Concealed connection with an accessible shut-off valve on the south wall, towards the east side.\n• Drain Outlet: South wall, towards the east side, with concealed wastewater plumbing.\n• Entrance Door: East wall, towards the northeast corner.\n• Colour Theme: Warm beige.\n• Interior: Plain walls, no overhead storage, ceiling, rods or decorative mountings.\n\nWall Colours\n\n* South wall (behind the machine): Dusty Lavender – #B995B1.\n* West wall: Cream-white, as before.",
         ],
       },
       {
