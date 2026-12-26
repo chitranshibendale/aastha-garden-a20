@@ -663,3 +663,6 @@ main.container { padding-top: 8px; padding-bottom: 56px; min-height: calc(100vh 
   .room-tiles.rooms-9 .tile-top { position: absolute; top: 8px; right: 10px; }
   .room-tiles.rooms-9 .tile-bottom { margin-top: auto; }
 }
+
+/* Floors with only a few rooms: keep tiles the same size as a full 3-row page */
+.room-tiles.rooms-2 { grid-template-rows: repeat(3, minmax(0, 1fr)); }
