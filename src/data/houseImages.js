@@ -54,6 +54,10 @@ import ffBedroom2Ceiling from '../assets/FF Bedroom 2 - False Ceiling.webp'
 import ffBedroom2RightBoard from '../assets/FF Bedroom 2 - South Wall Right Bedside Switchboard.jpg'
 import ffBedroom2LeftBoard from '../assets/FF Bedroom 2 - South Wall Left Bedside Switchboard.jpg'
 import ffBedroom2WestView from '../assets/FF Bedroom 2 - West View.jpg'
+import ffBathroom2SouthEast from '../assets/FF Attached Bathroom - South-East Section.jpg'
+import ffBathroom2WestWall from '../assets/FF Attached Bathroom - West Wall.jpg'
+import ffBathroom2Shower from '../assets/FF Attached Bathroom - Shower Area.jpg'
+import ffBathroom2Ceiling from '../assets/FF Attached Bathroom - Ceiling.jpg'
 import ffBedroom2MainBoard from '../assets/FF Bedroom 2 - East Wall Main Switchboard.webp'
 import ffBedroom2SouthWall from '../assets/FF Bedroom 2 - South Wall.webp'
 import ffBigDressing from '../assets/FF Big Bedroom - Dressing Room.jpg'
@@ -434,6 +438,36 @@ export const gallery = [
     ],
   },
   {
+    id: 'first-floor-bathroom-2',
+    floor: 'first-floor',
+    cover: ffBathroom2WestWall,
+    section: 'Attached Bathroom',
+    note: 'Attached to Bedroom - 2 · 8\'0" × 5\'0" · Shower 3\'0" × 5\'0"',
+    important: [
+      "Wall-Mounted Tap: The tap must be attached directly to the west wall, below the mirror and above the under-mount washbasin, not on the countertop.",
+      "Shower Glass Protection:\n• Apply a transparent, nano-level hydrophobic coating to the shower glass partition, which helps water droplets roll off the glass.\n• Apply Marbion Shield SPF to the shower glass partition. It provides an ultra-clear protective layer designed to help reduce water spots, soap residue and everyday buildup, making cleaning easier while preserving the original clarity and transparency of the glass.",
+      "Shower Glass Partition: The glass partition must be frameless. Top-hung sliding glass partition with no continuous bottom track on the floor.",
+      "Lighting: All lighting must be flicker-free with CRI 90+.",
+    ],
+    specs: {
+      title: 'Colour & Interior Specifications',
+      theme: 'Ivory White + Creamy White + Champagne Gold',
+      colours: [
+        { name: 'Ivory White', hex: '#F8F4EB', use: 'Wall tiles, storage cabinet (matte), vanity countertop and ceiling' },
+        { name: 'Creamy White', hex: '#E8DCC8', use: 'Arch on the west wall, east wall inside the shower and matte anti-slip floor tiles' },
+        { name: 'Warm Ivory', hex: '#F0E7D8', use: 'Shower niche' },
+        { name: 'Brushed Champagne Gold', hex: '#C4A575', use: 'Taps, shower fittings, jet spray, mirror frame, flush plate and handles' },
+        { name: 'Ceramic White', hex: '#FAF8F3', use: 'Toilet and washbasin' },
+      ],
+    },
+    images: [
+      { src: ffBathroom2SouthEast, title: 'South-East Section', caption: '', prompts: ["Aastha Garden A20 – First Floor Attached Washroom, Bedroom - 2 (Southeast Section)\n\n• View: Facing south, with the east wall on the left.\n• South wall: 5 ft wide.\n• East wall: 2 ft visible section beside the entrance door.\n• Wall colour: Both walls entirely ivory white (#F8F4EB).\n• Wall finish: Large-format smooth tiles with subtle marble texture and minimal grout lines.\n• Toilet: White wall-mounted Western toilet at the southeast corner, mounted on the south wall, facing north.\n• Concealed cistern: Completely flat wall behind the toilet, without any protruding box.\n• Flush button: Champagne-gold rectangular dual-flush button on the east wall, easily accessible while seated.\n• Jet spray: Champagne-gold finish, mounted on the east wall beside the toilet.\n• Toilet paper holder: Champagne-gold finish, directly below the flush button.\n• Ventilation: Rectangular frosted louvered window at the southwest corner of the south wall.\n• Entrance door: Dark wooden-brown finish with champagne-gold handle and lock.\n• Flooring: Creamy-white (#E8DCC8) matte anti-skid tiles.\n• Floor drain: Square champagne-gold drain at the southeast corner.\n• Floor slope: 1–2% towards the southeast drain to prevent water accumulation.\n• Drainage representation: Multiple white directional arrows converging towards the drain, labelled “Floor Slope / Flow Drop 1–2% (Towards Drain)”.\n• Fittings: Uniform champagne-gold finish (#C4A575).\n• Lighting: Functional warm-white ceiling lights (3000K).\n• Restrictions: No tube light, plants, decorative lighting or additional wall designs.\n• Rendering: Photorealistic, minimal and elegant, with wall dimensions, colour codes and drainage annotations."] },
+      { src: ffBathroom2WestWall, title: 'West Wall – 8 ft', caption: '', prompts: ["Aastha Garden A20 – First Floor Attached Washroom, Bedroom - 2 (West Wall)\n\n• West wall: 8 ft overall width.\n• Layout (left to right): 2 ft storage cabinet + 3 ft vanity section + 3 ft shower section.\n• Colour theme: Ivory white (#F8F4EB), creamy white (#E8DCC8) and champagne gold (#C4A575).\n• Wall design: Large creamy-white arched tile pattern behind the mirror and basin, surrounded by ivory-white tiles.\n• Wall finish: Smooth, large-format tiles only; no moulding, fluting or decorative cladding.\n• Storage cabinet: 2 ft wide × 1 ft deep, extending from floor to false ceiling.\n• Cabinet finish: Matte ivory white with champagne-gold handles and two hinged doors.\n• Cabinet interior: Two rows and one column, divided by a single horizontal shelf.\n• Upper compartment: Harpic, bathroom cleaners, detergents, sponges and cleaning essentials.\n• Lower compartment: Long-handled cleaning brushes, toilet brush, mop and bucket.\n• Cabinet lighting: None.\n• Vanity section: 3 ft wide × 2 ft deep.\n• Basin: Floating ivory-white countertop with rectangular undermount basin and completely open space underneath.\n• Mirror: Large rounded rectangular mirror with a thin champagne-gold frame, without backlighting.\n• Tap: Champagne-gold wall-mounted faucet and mixer.\n• Shower section: 3 ft wide, with clear toughened-glass partition and champagne-gold frame.\n• Flooring: Creamy-white (#E8DCC8) matte anti-skid tiles.\n• Ceiling: Plain ivory white with round recessed warm-white (3000K) lights.\n• Restrictions: No under-basin cabinet, plants, decorative lighting or unnecessary accessories.\n• Rendering: Photorealistic front-facing west wall view, with cabinet doors open and dimension arrows clearly showing the 2 ft + 3 ft + 3 ft layout, cabinet depth and overall 8 ft wall width."] },
+      { src: ffBathroom2Shower, title: 'Shower Area – 5 ft × 3 ft', caption: '', prompts: ["First Floor Attached Washroom, Bedroom - 2 – Shower Area (5 ft × 3 ft)\n\n1. Layout & Fixtures\n• North wall: 5 ft wide.\n• East wall: 3 ft wide, with rain shower, handheld shower, tap and mixer controls.\n• Glass partition: 3 ft wide, towards the west side.\n• Entrance: 2 ft wide, towards the east side, with a frameless top-hung sliding glass door and no bottom track on the floor.\n\n2. Built-in Niche Storage (Seamless)\n• Single rectangular recessed shelf seamlessly built into the north wall, towards the west side (no border or outer frame).\n• No built-in LED lighting.\n• Positioned at a comfortable accessible height, away from the ceiling.\n• Storage for shampoo, shower gel, conditioner and other shower essentials.\n\n3. Drainage\n• Drain location: North-east corner of the shower floor, as per Vastu preference.\n• Floor slope: 1–2% towards the north-east drainage outlet.\n\n4. Colour Specifications\n• North and west wall tiles – Ivory White – #F8F4EB\n• Grout on north and west walls – Thin joints, close to the tile colour\n• East wall tiles – Creamy White – #E8DCC8\n• Anti-slip floor tiles – Creamy White – #E8DCC8\n• Niche interior – Warm Ivory – #F0E7D8\n• Shower fittings – Brushed Champagne Gold – #C4A575\n• Glass partition frame – None (frameless)\n• Drain cover – Champagne Gold – #C4A575\n• Glass partition – Transparent – Clear toughened glass\n\n5. Fitting Heights (from the finished floor)\n• Rain shower head: About 7 ft.\n• Pipe point for the shower arm: About 7 to 7.5 ft, depending on the arm selected.\n• Tap and mixer controls: About 3.5 to 4 ft.\n• Hand shower holder: About 5 to 5.5 ft.\n• Confirm these heights with the plumber before the wall pipes are fixed."] },
+      { src: ffBathroom2Ceiling, title: 'Ceiling', caption: '', prompts: ["Aastha Garden A20 – First Floor Attached Washroom, Bedroom - 2 Ceiling\n\n• Ceiling size: 8 ft (length, north–south) × 4 ft (width, east–west).\n• Design: Plain, flat ceiling with a smooth gypsum / POP finish. No layers, cove lighting or moulding.\n• Colour: Ivory white (#F8F4EB), smooth matte, moisture-resistant paint.\n• Total lights: 2 round recessed LED downlights with thin champagne-gold rims.\n• Alignment: Both lights on the centre line, 2 ft from the east and west walls.\n• Light 1 (shower side): 2 ft from the north wall.\n• Light 2 (toilet and basin side): 2 ft from the south wall.\n• Distance between light centres: 4 ft.\n• Colour temperature: 3000K warm white.\n• Wattage: 9–12W per light.\n• Light quality: Flicker-free, CRI 90+.\n• Waterproof rating: IP65 for both lights, as one is above the shower.\n\nWall colours around the ceiling\n• West wall: Ivory white tiles (#F8F4EB).\n• North wall: Ivory white tiles (#F8F4EB).\n• East wall: Ivory white tiles (#F8F4EB).\n• South wall: Ivory white tiles (#F8F4EB).\n\n• Restrictions: No tube light, fan, LED strips or decorative lighting."] },
+    ],
+  },
+  {
     id: 'first-floor-bedrooms',
     floor: 'first-floor',
     section: 'Big Bedroom (with Balcony)',
@@ -543,7 +577,7 @@ export const floors = [
   {
     id: 'first-floor',
     section: 'First Floor',
-    rooms: ['first-floor-bedroom-2', 'first-floor-bedrooms'],
+    rooms: ['first-floor-bedroom-2', 'first-floor-bathroom-2', 'first-floor-bedrooms'],
   },
 ]
 
