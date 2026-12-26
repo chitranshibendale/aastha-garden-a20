@@ -655,3 +655,9 @@ main.container { padding-top: 8px; padding-bottom: 56px; min-height: calc(100vh 
 .link-card-foot strong { font-family: var(--display); font-size: 1.12rem; font-weight: 700; letter-spacing: -0.015em; line-height: 1.2; }
 .link-hint { padding: 7px 13px; border-radius: 999px; background: var(--warm-grad); color: #fff; font-size: 0.86rem; font-weight: 700; line-height: 1.25; }
 .link-hint i { font-style: normal; }
+
+/* Nine rooms on one phone screen: shorter tiles, so smaller names */
+@media (max-width: 899px) {
+  .room-tiles.rooms-9 .tile { padding: 8px 12px; }
+  .room-tiles.rooms-9 .tile-label { font-size: 1rem; line-height: 1.1; }
+}
