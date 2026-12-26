@@ -277,6 +277,7 @@ export const gallery = [
   {
     id: 'ground-floor-bathroom',
     floor: 'ground-floor',
+    cover: gfBathroomLayout,
     section: 'Attached Bathroom',
     note: 'Attached to the bedroom · 8\'0" × 5\'0" · Shower 3\'0" × 5\'0"',
     important: [
@@ -298,14 +299,6 @@ export const gallery = [
       ],
     },
     images: [
-      {
-        src: gfBathroomLayout,
-        title: 'Bathroom Layout',
-        caption: '',
-        prompts: [
-          "Ground Floor Attached Washroom Layout – 8 ft × 5 ft\nOrientation:\n\n* Horizontal rectangular layout: 8 ft × 5 ft.\n* Top: West (8 ft).\n* Bottom: East (8 ft).\n* Left: South (5 ft).\n* Right: North (5 ft).\n\nFixture placement:\n\n* Entrance: East wall, within the dry area; 2.5 ft wide.\n* Toilet: Against the south wall, towards the east, facing north. Allocate 3 ft seating space along the south wall.\n* Jet spray: East wall, on the right when seated.\n* L-shaped vanity: Entirely along the west wall, total length 5 ft.\n   * First 2 ft from the south wall: 1 ft depth.\n   * Remaining 3 ft towards the shower: 2 ft depth, including washbasin.\n* Shower area: Rightmost section, 3 ft horizontally × 5 ft vertically.\n* Shower fittings: East wall.\n* Glass partition: 3 ft fixed glass + 2 ft shower entrance with a sliding glass door.\n* Shower entrance: From the south side of the shower area, towards the east wall.\n\nUpon entering, the toilet is on the left, vanity straight ahead and shower on the right.\nDrawing requirements: Show all dimensions using double-headed arrows. Maintain accurate proportions and directions. Do not rotate, mirror or relocate fixtures. No additional information panels or legends.\nInterior theme: Warm beige, ivory cream and brushed champagne gold.",
-        ],
-      },
       {
         src: gfBathroomSouthEast,
         title: 'South-East Section',
@@ -331,6 +324,14 @@ export const gallery = [
         ],
       },
       { src: gfBathroomCeiling, title: 'Ceiling', caption: '', prompts: ["Ground Floor Attached Washroom – Ceiling\n\n• Subject: Flat 2D top-down/bottom-up view of a plain ceiling surface\n• Text Overlay: Centered dark brown sans-serif text reading \"Plain Ceiling\" with the colour code #D5C2AB below it\n• Color: Solid warm beige (#D5C2AB)\n• Texture & Finish: Smooth, even matte painted plaster finish with subtle natural wall texture\n• Design: Completely plain flat surface — no false ceiling, no recessed cuts, no lights, no fan, no borders, no decorative mouldings\n• Lighting: Soft, uniform ambient lighting with minimal subtle shading across the edges\n• Framing: Full-bleed edge-to-edge solid ceiling surface, clean minimalist architectural presentation"] },
+      {
+        src: gfBathroomLayout,
+        title: 'Bathroom Layout',
+        caption: '',
+        prompts: [
+          "Ground Floor Attached Washroom Layout – 8 ft × 5 ft\nOrientation:\n\n* Horizontal rectangular layout: 8 ft × 5 ft.\n* Top: West (8 ft).\n* Bottom: East (8 ft).\n* Left: South (5 ft).\n* Right: North (5 ft).\n\nFixture placement:\n\n* Entrance: East wall, within the dry area; 2.5 ft wide.\n* Toilet: Against the south wall, towards the east, facing north. Allocate 3 ft seating space along the south wall.\n* Jet spray: East wall, on the right when seated.\n* L-shaped vanity: Entirely along the west wall, total length 5 ft.\n   * First 2 ft from the south wall: 1 ft depth.\n   * Remaining 3 ft towards the shower: 2 ft depth, including washbasin.\n* Shower area: Rightmost section, 3 ft horizontally × 5 ft vertically.\n* Shower fittings: East wall.\n* Glass partition: 3 ft fixed glass + 2 ft shower entrance with a sliding glass door.\n* Shower entrance: From the south side of the shower area, towards the east wall.\n\nUpon entering, the toilet is on the left, vanity straight ahead and shower on the right.\nDrawing requirements: Show all dimensions using double-headed arrows. Maintain accurate proportions and directions. Do not rotate, mirror or relocate fixtures. No additional information panels or legends.\nInterior theme: Warm beige, ivory cream and brushed champagne gold.",
+        ],
+      },
     ],
   },
   {
