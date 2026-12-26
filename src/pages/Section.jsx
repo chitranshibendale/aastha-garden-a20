@@ -103,6 +103,14 @@ export default function Section() {
           ))}
         </div>
         {space.note && <p className="page-note reveal" style={{ '--d': 2 }}>{space.note}</p>}
+        {space.headTheme && (
+          <p className="head-theme reveal" style={{ '--d': 2 }}>
+            <span>Theme</span>
+            {space.headTheme.map((c) => (
+              <strong key={c.hex}><i style={{ background: c.hex }} aria-hidden="true" />{c.name}</strong>
+            ))}
+          </p>
+        )}
         {impBtn}
       </header>
 

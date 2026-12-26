@@ -633,3 +633,9 @@ main.container { padding-top: 8px; padding-bottom: 56px; min-height: calc(100vh 
 .title-row .page-title { margin-bottom: 0; }
 .title-row .doc-link { margin: 0; flex-shrink: 0; }
 @media (max-width: 480px) { .title-row .doc-link { padding: 8px 12px 8px 10px; font-size: 0.82rem; gap: 7px; } }
+
+/* Colour theme shown in a room's heading */
+.head-theme { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 12px 0 0; font-size: 17px; }
+.head-theme span { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.65; }
+.head-theme strong { display: inline-flex; align-items: center; gap: 8px; }
+.head-theme i { width: 22px; height: 22px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 1px 5px rgba(60, 35, 15, 0.35); }

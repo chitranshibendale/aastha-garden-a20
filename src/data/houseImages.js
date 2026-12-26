@@ -110,6 +110,7 @@ export const gallery = [
     floor: 'ground-floor',
     section: 'Hall',
     note: 'Drawing room · 10\'0" × 24\'0"',
+    headTheme: [{ name: 'Burnt Orange', hex: '#BF5B2C' }, { name: 'Warm Cream', hex: '#F0DFCB' }],
     links: [{ to: 'hall-electrical', label: 'Hall – Electrical Work' }],
     specs: {
       title: 'Colour & Interior Specifications',
