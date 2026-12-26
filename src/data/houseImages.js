@@ -397,9 +397,15 @@ export const gallery = [
     section: 'Bedroom - 2',
     note: '12\'0" × 14\'8" · Dressing 8\'0" × 8\'4" · Washroom 8\'0" × 5\'0"',
     images: [
+      { src: null, title: 'Complete Interior – West View', caption: '', prompts: [] },
       { src: ffBedroom2SouthWall, title: 'South Wall View', caption: '', prompts: ["Aastha Garden A20 – First Floor Bedroom (South Wall)\n\n• View: Straight-on, symmetrical south wall view from the north side.\n• Theme: Royal ivory-white, minimal and elegant.\n• Wall design: Two smooth, flowing waves rising diagonally from left to right, dividing the wall into three colour sections.\n• Paint colours:\n  – Upper section: Ivory White (#F8F4EB).\n  – Middle section: Warm Ivory (#F0E7D8).\n  – Lower section: Creamy White (#E8DCC8).\n• Wall finish: Flat, smooth matte finish with waves created using paint colours only.\n• Bed: Centrally positioned ivory-white upholstered bed with a rounded, vertically channelled headboard.\n• Cushions: Two large white pillows, two ivory quilted cushions and one white six-petal flower-shaped cushion at the centre.\n• Bedding: Ivory-white bedsheet, quilt and textured knitted throw.\n• Side tables: Two identical ivory-white two-drawer units with champagne-gold handles.\n• Switchboards: One ivory-white switchboard above each bedside table, easily accessible from the bed.\n• Table lamps: Two small cylindrical champagne-gold decorative lamps.\n• Ceiling: Ivory-white rectangular false ceiling with concealed cove lighting and two visible round recessed downlights.\n• Lighting: Warm white (3000K).\n• Flooring: Glossy ivory-white tiles.\n• Restrictions: No plants, hanging lights, photo frames, mouldings, wall panels, metallic wall strips or semicircular designs.\n• Rendering: Photorealistic, high-resolution architectural interior with soft, warm ambient lighting.\n• Image label: “South Wall – Bedroom (First Floor)”."] },
+      { src: null, title: 'East Wall View', caption: '', prompts: [] },
+      { src: null, title: 'North Wall View', caption: '', prompts: [] },
+      { src: null, title: 'West Wall View', caption: '', prompts: [] },
+      { src: null, title: 'AC Pelmet & CCTV', caption: '', prompts: [] },
       { src: null, title: 'Attached Dressing Room', caption: '', prompts: [] },
       { src: null, title: 'Attached Washroom', caption: '', prompts: [] },
+      { src: null, title: 'Switchboards', caption: '', prompts: [] },
     ],
   },
   {
