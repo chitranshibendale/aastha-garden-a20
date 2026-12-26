@@ -660,4 +660,6 @@ main.container { padding-top: 8px; padding-bottom: 56px; min-height: calc(100vh 
 @media (max-width: 899px) {
   .room-tiles.rooms-9 .tile { padding: 8px 12px; }
   .room-tiles.rooms-9 .tile-label { font-size: 1rem; line-height: 1.1; }
+  .room-tiles.rooms-9 .tile-top { position: absolute; top: 8px; right: 10px; }
+  .room-tiles.rooms-9 .tile-bottom { margin-top: auto; }
 }
