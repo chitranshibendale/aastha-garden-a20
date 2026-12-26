@@ -120,7 +120,7 @@ export default function Section() {
 
       {space.floors && <Measurements data={space} />}
 
-      {space.images && renderGrid(space.images)}
+      {space.images && renderGrid(space.images, space.more)}
 
       {space.groups?.map((sub, i) => (
         <section key={sub.title} className="sub-section">

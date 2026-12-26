@@ -5,7 +5,7 @@ export default function LinkCard({ to, title, hint, covers = [], index = 0 }) {
   return (
     <Link to={`/${to}`} className="image-card link-card reveal" style={{ '--d': index }}>
       <div className="image-frame">
-        <div className="link-covers">
+        <div className={`link-covers covers-${covers.length}`}>
           {covers.map((src) => <img key={src} src={src} alt="" loading="lazy" />)}
         </div>
       </div>
