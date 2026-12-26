@@ -334,11 +334,20 @@ export const gallery = [
     id: 'common-bathroom',
     floor: 'ground-floor',
     section: 'Common Washroom',
-    note: 'Toilet + bath 8\'0" × 4\'8" · Basin area 5\'0" × 3\'0"',
+    note: 'Toilet + bath 8\'0" × 4\'8"',
     images: [
       { src: gfCommonWashroom, title: 'Complete Interior – North View', caption: '', prompts: ["Aastha Garden A20 – Common Washroom Interior\n\n• Dimensions: 8 ft × 4.8 ft, with 11 ft floor-to-ceiling height.\n• View: Facing north from the south side.\n• North wall: Warm-beige and burnt-orange tiles separated by a large circular curve.\n• West wall: Entirely warm-beige tiles.\n• East wall: Entirely burnt-orange tiles.\n• Toilet: White wall-mounted Western toilet at the northwest corner, mounted on the north wall, facing south.\n• Flush button: Rectangular dual-flush button on the west wall, at an easily accessible height for a seated person.\n• Jet spray: West wall beside the toilet, within comfortable seated reach.\n• Basin: Compact white wall-mounted basin on the north wall, right of the toilet, without a cabinet underneath.\n• Mirror: Vertical capsule-shaped mirror with champagne-gold frame, without backlighting.\n• Window: Brown-framed frosted ventilation window on the west wall near the northwest corner, opening towards OTS.\n• Shower: East wall with overhead shower, handheld shower and mixer.\n• Storage: Rectangular recessed three-level niche on the east wall for toiletries, without internal lighting.\n• Drain: Northeast floor corner.\n• Floor slope: 1–2% downward slope towards the northeast drain.\n• Slope annotation: White directional arrows pointing towards the drain, labelled \"Floor Slope Towards Drain (1 to 2%)\".\n• Entrance: Dark brown wooden door at the extreme southeast corner of the east wall.\n• Flooring: Large warm-beige anti-skid tiles.\n• Ceiling: Plain warm cream (#D5C2AB).\n• Ceiling lights: Two round recessed LED downlights, 3000K warm white, spaced 4 ft apart.\n• Fittings: Brushed champagne-gold metallic finish.\n• Restrictions: No mirror backlighting, niche lighting, decorative LEDs, external cabinets, plants, glass partitions or protruding cistern box.\n• Rendering: Photorealistic, warm, minimal and elegant, with cardinal direction labels and floor slope annotations."] },
       { src: gfCommonWashroomSouth, title: 'South Wall – Storage Cabinet', caption: '', prompts: ["Aastha Garden A20 – Common Washroom South Wall Design\n\n• Camera: Standing in the middle of the washroom, facing south.\n• Orientation: South wall ahead, east wall on the left and west wall on the right.\n• South wall dimensions: 4.8 ft wide × 11 ft high (floor to ceiling).\n• South and west walls: Large warm-beige tiles.\n• East wall: Burnt-orange tiles.\n• Entrance: Dark brown wooden door at the extreme southeast corner of the east wall.\n• Cabinet location: Extreme southwest corner of the south wall.\n• Cabinet dimensions: 3 ft wide × 5 ft high.\n• Cabinet clearance: 1 ft above floor level.\n• Cabinet type: Fully recessed inside the wall, without outward projection.\n• Cabinet finish: Matte warm beige with two handleless doors shown open.\n• Left compartment: Tall vertical space for a 3-ft toilet brush and floor wiper, with an upper shelf for Harpic and cleaning products.\n• Right compartment: Five storage sections for towels, toiletries, toilet paper and baskets.\n• Flooring: Large warm-beige anti-skid tiles.\n• Ceiling: Plain warm cream with two round recessed lights. See Ceiling for their positions.\n• Lighting: No cabinet lighting or decorative LED strips.\n• Rendering: Photorealistic, minimal and elegant, with cardinal direction labels and accurate dimensional proportions.\n• Dimension labels: Wall width 4.8 ft, wall height 11 ft, cabinet width 3 ft, cabinet height 5 ft and ground clearance 1 ft."] },
       { src: gfCommonWashroomCeiling, title: 'Ceiling', caption: '', prompts: ["Aastha Garden A20 – Common Washroom Ceiling\n\n• Ceiling dimensions: 8 ft (length) × 4.8 ft (width).\n• Ceiling height: 11 ft from floor level.\n• Design: Plain, flat, rectangular ceiling.\n• Colour: Warm cream (#D5C2AB).\n• Total lights: 2 round recessed LED downlights.\n• Alignment: Along the central north–south axis.\n• Light spacing: 4 ft centre-to-centre.\n• Light 1: 2 ft from the north wall.\n• Light 2: 2 ft from the south wall.\n• Both lights: 2.4 ft from the east and west walls.\n• Wattage: 9–12W per light.\n• Colour temperature: 3000K warm white.\n• Waterproof rating: IP65.\n• Restrictions: No decorative lighting, LED strips, moulding or ceiling layers.\n• Camera: Direct ceiling-only view, looking vertically upwards.\n• Rendering: Photorealistic with dimension arrows, light spacing, colour code and lighting specifications."] },
+    ],
+  },
+  {
+    id: 'common-basin',
+    floor: 'ground-floor',
+    section: 'Common Basin',
+    note: 'Basin area 5\'0" × 3\'0"',
+    images: [
+      { src: null, title: 'Common Basin', caption: '', prompts: [] },
     ],
   },
 
@@ -511,7 +520,7 @@ export const floors = [
   {
     id: 'ground-floor',
     section: 'Ground Floor',
-    rooms: ['hall', 'common-bathroom', 'kitchen', 'ground-floor-bedroom', 'ground-floor-bathroom', 'ground-floor-dressing-room', 'ots', 'ground-floor-balcony'],
+    rooms: ['hall', 'common-bathroom', 'common-basin', 'kitchen', 'ground-floor-bedroom', 'ground-floor-bathroom', 'ground-floor-dressing-room', 'ots', 'ground-floor-balcony'],
     important: [
       'No Strobe Effect: Lights must not flicker or flash when the ceiling fans are running. Fan blades passing under or near the lights must not create a moving shadow or strobe effect. Use flicker-free LED drivers (high-frequency, low ripple) for all lights, keep enough clearance between fan blades and downlights, and place lights so they are not directly above or close to the fan sweep.',
     ],
