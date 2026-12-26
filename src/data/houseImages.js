@@ -110,6 +110,18 @@ export const gallery = [
     section: 'Hall',
     note: 'Drawing room · 10\'0" × 24\'0"',
     links: [{ to: 'hall-electrical', label: 'Hall – Electrical Work' }],
+    specs: {
+      title: 'Colour & Interior Specifications',
+      theme: 'Burnt Orange + Warm Cream',
+      colours: [
+        { name: 'Burnt Orange', hex: '#BF5B2C', use: 'Accent colour: single-seater sofa, cushions and artwork' },
+        { name: 'Warm Cream', hex: '#F0DFCB', use: 'Main walls, main sofa and cushions' },
+        { name: 'Light Warm Beige', hex: '#E5D0B5', use: 'False ceiling and AC pelmet' },
+        { name: 'Dusty Caramel', hex: '#B17D50', use: 'Wooden doors and finishes' },
+        { name: 'Champagne Gold', hex: '#D4B478', use: 'Metallic accents, artwork frame and lights' },
+        { name: 'Warm White', hex: '#FAF5EB', use: 'AC and CCTV' },
+      ],
+    },
     parts: true,
     groups: [
       {
