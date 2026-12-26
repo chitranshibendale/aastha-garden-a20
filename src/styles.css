@@ -666,4 +666,7 @@ main.container { padding-top: 8px; padding-bottom: 56px; min-height: calc(100vh 
 }
 
 /* Floors with only a few rooms: keep tiles the same size as a full 3-row page */
-.room-tiles.rooms-2, .room-tiles.rooms-3 { grid-template-rows: repeat(3, minmax(0, 1fr)); }
+.room-tiles.rooms-2, .room-tiles.rooms-3, .room-tiles.rooms-4 { grid-template-rows: repeat(3, minmax(0, 1fr)); }
+
+/* Keep the letters of a long heading clear of the size line below it */
+p.page-note { margin-top: 12px; }

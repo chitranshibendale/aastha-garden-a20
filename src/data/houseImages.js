@@ -84,6 +84,8 @@ import gfBathroomCeiling from '../assets/GF Attached Bathroom - Ceiling.jpg'
 import gfBathroomShower from '../assets/GF Attached Bathroom - Shower Area.jpg'
 import otsWashingMachine from '../assets/OTS - Washing Machine Area.jpg'
 import otsSouthWallSection from '../assets/OTS - South Wall Sectional View.jpg'
+import ffDressingRoom2 from '../assets/FF Attached Dressing Room.jpg'
+import ffDressingRoom2Ceiling from '../assets/FF Attached Dressing Room - Ceiling.jpg'
 import gfDressingRoom from '../assets/GF Dressing Room.webp'
 
 export const heroImage = {
@@ -469,6 +471,29 @@ export const gallery = [
     ],
   },
   {
+    id: 'first-floor-dressing-room-2',
+    floor: 'first-floor',
+    section: 'Attached Dressing Room',
+    note: 'Attached to Bedroom - 2 · 8\'0" × 4\'0"',
+    more: {
+      to: 'first-floor-dressing-room-2-switchboards',
+      title: 'Switchboard',
+      hint: 'Click to see the switchboard',
+      covers: [gfDressingRoomDr01],
+    },
+    images: [
+      {
+        src: ffDressingRoom2,
+        title: 'Dressing Room',
+        caption: '',
+        prompts: [
+          "Aastha Garden A20 – First Floor Attached Dressing Room, Bedroom - 2\n\n• Dimensions: 8 ft × 4 ft.\n• Colour theme: Soft cream (#E7CFB1), warm cream (#F5E5CE) and champagne gold (#C4A575).\n• East wall: 8 ft wide, with soft-cream and warm-cream paint separated by a large circular curve.\n• Wall finish: Plain, smooth painted surface without moulding, panelling or cladding.\n• North wall: Full-length, full-height sliding wardrobe with 3 ft depth.\n• Wardrobe: Clear glass sliding doors with matte soft-cream (#E7CFB1) frames, matching soft-cream lower drawers, small pale-champagne handles and a warm-cream interior.\n• Wardrobe and makeup cabinet lighting: Soft 3500K LED strips, not golden.\n• Wall spacing: 1 ft between wardrobe and mirror.\n• Mirror: 2 ft wide, rounded rectangular mirror with champagne-gold frame and warm backlighting.\n• Makeup cabinet: 2 ft wide, immediately right of the mirror, with four illuminated storage sections.\n• Dressing table: Floating warm-cream countertop with three handleless drawers and concealed warm lighting underneath.\n• Seating: Round cream upholstered ottoman with champagne-gold base.\n• Flooring: Glossy warm-cream tiles with a rectangular soft-cream rug.\n• Passage: Open entrance on the right connecting the bedroom to the dressing room.\n• Passage representation: Thin, evenly spaced diagonal parallel hatch lines, labelled \"Passage (from Bedroom to Dressing Room)\" with a double-headed arrow.\n• Passage restriction: Hatching is a graphical annotation only, not a physical wall, partition or door. Do not show the bedroom interior.\n• Ceiling: Plain warm ivory (#F7EEDF).\n• Room, mirror and under-counter lighting: 3000K warm white.\n• Restrictions: No plants, wall lamps, moulding, fluted panels or unnecessary decorative elements.\n• Rendering: Photorealistic, elegant, minimal and budget-friendly, with dimension labels and passage annotations.",
+        ],
+      },
+      { src: ffDressingRoom2Ceiling, title: 'Dressing Room Ceiling', caption: '', prompts: ["Aastha Garden A20 – First Floor Attached Dressing Room, Bedroom - 2 (Ceiling)\n\n• Total dressing room: 8 ft × 4 ft.\n• Wardrobe depth: 3 ft.\n• Usable ceiling: 5 ft (depth) × 4 ft (width).\n• Ceiling design: Plain, flat POP finish without a false ceiling.\n• Ceiling colour: Warm ivory (#F7EEDF).\n• Fan: Compact three-blade fan with white blades, champagne-gold finish and integrated light.\n• Fan diameter: 2 ft (24-inch blade sweep).\n• Fan position: Exactly at the centre.\n• Ceiling lights: Two round LED lights, one on either side of the fan.\n• Left wall to Light 1 centre: 6 inches.\n• Light 1 centre to fan sweep boundary: 1 ft.\n• Fan blade sweep diameter: 2 ft.\n• Fan sweep boundary to Light 2 centre: 1 ft.\n• Light 2 centre to right wall: 6 inches.\n• Distance between light centres: 4 ft.\n• Light wattage: 7–9W each.\n• Colour temperature: 3000K warm white.\n• Anti-strobing arrangement: Both lights positioned outside the fan blade sweep to minimise rotating blade shadows.\n• LED specification: Flicker-free LEDs with controlled beam angles.\n• Restrictions: No false ceiling, cove lighting or decorative ceiling layers.\n• Rendering: Horizontal ceiling-only view with dimension arrows and no additional information panels."] },
+    ],
+  },
+  {
     id: 'first-floor-bedrooms',
     floor: 'first-floor',
     section: 'Big Bedroom (with Balcony)',
@@ -578,7 +603,7 @@ export const floors = [
   {
     id: 'first-floor',
     section: 'First Floor',
-    rooms: ['first-floor-bedroom-2', 'first-floor-bathroom-2', 'first-floor-bedrooms'],
+    rooms: ['first-floor-bedroom-2', 'first-floor-bathroom-2', 'first-floor-dressing-room-2', 'first-floor-bedrooms'],
   },
 ]
 
@@ -676,6 +701,16 @@ export const switchboardPages = [
       { src: gfBedroomAcBoard, title: 'West Wall AC Switchboard', caption: '', prompts: ["Bedroom – West Wall AC Switchboard\n\n• Location: Concealed inside the west wall AC pelmet, immediately to the right of the AC.\n• Colour & finish: Matte cream-beige with champagne-gold border, dark brown labels and AC icon.\n• Sockets (1): Dedicated 16A AC socket, subject to the selected AC manufacturer's specifications.\n• Switches (0): No adjacent switch inside the pelmet. AC control is provided on the bedside switchboard.\n• Service access: Concealed push-to-open panel with hidden hinges and no visible handle.\n• Concealment: Socket, plug and wiring remain completely invisible when the service panel is closed.\n• Wiring: Dedicated AC power circuit with proper earthing, circuit protection and accessible safety isolator.\n• Visual layout: Single centrally positioned socket with AC icon, label and amperage rating.\n• Total: 0 switches + 1 socket."] },
       { src: ffBedroom2LeftBoard, title: 'South Wall Left Bedside Switchboard', caption: '', prompts: ["Bedroom - 2 – South Wall Left Bedside Switchboard\n\n• Location: South wall, on the left side of the bed, above the bedside table.\n• Colour & finish: Ivory white with a champagne-gold border, dark brown labels and icons.\n• Switches (1): Charging ON/OFF, with indicator light.\n• Sockets (1): Mobile charging – 6A, controlled by the charging switch.\n• Not included: No pendant light switch, Alexa switch or Alexa Echo socket.\n• Visual layout: One switch on the left and one socket on the right, separated by a thin vertical divider.\n• Total: 1 switch + 1 socket."] },
       { src: ffBedroom2RightBoard, title: 'South Wall Right Bedside Switchboard', caption: '', prompts: ["Bedroom - 2 – South Wall Right Bedside Switchboard\n\n• Location: South wall, on the right side of the bed, above the bedside table.\n• Colour & finish: Ivory white with a champagne-gold border, dark brown labels and icons.\n• Switches (3):\n   – AC control\n   – Charging ON/OFF\n   – Fan ON/OFF\n• Regulator (1): Rotary fan speed regulator.\n• Sockets (1): Mobile charging – 6A, controlled by the charging switch.\n• Fan control: Two-way ON/OFF with the East Wall main switchboard, so either switch can turn the fan on or off.\n• AC control: Switch rated for the selected AC, on the AC's own circuit.\n• Not included: No pendant light switch.\n• Visual layout: Three switches, then the fan speed regulator and the socket, in a single horizontal row.\n• Total: 3 switches + 1 regulator + 1 socket."] },
+    ],
+  },
+  {
+    id: 'first-floor-dressing-room-2-switchboards',
+    floor: 'first-floor',
+    parent: 'first-floor-dressing-room-2',
+    section: 'Attached Dressing Room – Switchboard',
+    note: 'First Floor',
+    images: [
+      { src: gfDressingRoomDr01, title: 'West wall switchboard – Dressing & Washroom (DR01)', caption: '', prompts: ["WEST WALL SWITCHBOARD\n\nCAMERA & VIEW\n• Flat, front-facing orthographic graphic design of a modern modular electrical switchboard filling the frame cleanly.\n• No perspective tilt, no room props, no walls, no shadows beyond subtle switch depth.\n\nBOARD HEADER & LAYOUT\n• Top Center Header: \"DR01 – DRESSING & WASHROOM\" positioned between two thin horizontal dark-brown lines.\n• Grid Structure: Neat 2-row × 3-column grid of 6 large square rounded rocker switches.\n• Placement Context: First floor dressing room (Bedroom - 2) West wall (4 ft 6 in / 54 in center height from finished floor level), controlling both the dressing room and attached washroom.\n\nFINISH & COLOUR PALETTE\n• Plate Surface: Warm cream-beige matte finish same as the ground-floor modular series.\n• Outer Border Frame: Thin brushed champagne-gold (#C4A575) rounded metallic frame.\n• Icons & Typography: Thin dark-brown minimalist line icons, clean sans-serif dark-brown text, and small glowing white LED indicator bars at the bottom of each switch.\n\nTOP ROW SWITCHES (LEFT TO RIGHT)\n1. CEILING LIGHTS\n   – Icon: Minimalist lightbulb with rays\n   – Label: \"CEILING LIGHTS\" with subtext \"(2 Lights)\"\n2. CEILING FAN\n   – Icon: Minimalist 3-blade ceiling fan\n   – Label: \"CEILING FAN\"\n3. VANITY LIGHTS\n   – Icon: Minimalist mirror with vanity lighting and bottle\n   – Label: \"VANITY LIGHTS\" with subtext \"(Mirror + Makeup)\"\n\nBOTTOM ROW SWITCHES (LEFT TO RIGHT)\n1. WARDROBE LIGHTS\n   – Icon: Minimalist double-door wardrobe with internal lights\n   – Label: \"WARDROBE LIGHTS\" with subtext \"(Inside Cabinet)\"\n2. WASHROOM LIGHT\n   – Icon: Minimalist overhead bathroom lamp and showerhead\n   – Label: \"WASHROOM LIGHT\"\n3. GEYSER\n   – Icon: Minimalist vertical water heater/geyser with droplet and heat waves\n   – Label: \"GEYSER\" with subtext \"(Washroom)\"\n\nOUTPUT RULES\n• Render only the text and icons listed above.\n• Do not add any extra switches, sockets, labels, dimensions, or placeholder fields."] },
     ],
   },
 ]
