@@ -48,7 +48,6 @@ import hallSouthWall from '../assets/Hall South Wall Staircase.webp'
 import hallCompleteInterior from '../assets/Hall Complete Interior.webp'
 import ffBigDressing from '../assets/FF Big Bedroom - Dressing Room.jpg'
 import ffBigDressingLayout from '../assets/FF Big Bedroom - Dressing Room Layout.jpg'
-import gfBathroomLayout from '../assets/GF Attached Bathroom - Layout.jpg'
 import gfBathroomSouthEast from '../assets/GF Attached Bathroom - South-East Section.webp'
 import gfBathroomWestWall from '../assets/GF Attached Bathroom - West Wall.webp'
 import gfBedroomWestView from '../assets/GF Bedroom - West View.webp'
@@ -327,14 +326,6 @@ export const gallery = [
         ],
       },
       { src: gfBathroomCeiling, title: 'Ceiling', caption: '', prompts: ["Aastha Garden A20 – Attached Washroom Ceiling\n\n• Ceiling size: 8 ft (length, north–south) × 4 ft (width, east–west).\n• Design: Plain, flat ceiling with a smooth gypsum / POP finish. No layers, cove lighting or moulding.\n• Colour: Warm beige (#D5C2AB), smooth matte, moisture-resistant paint.\n• Total lights: 2 round recessed LED downlights with thin champagne-gold rims.\n• Alignment: Both lights on the centre line, 2 ft from the east and west walls.\n• Light 1 (shower side): 2 ft from the north wall.\n• Light 2 (toilet and basin side): 2 ft from the south wall.\n• Distance between light centres: 4 ft.\n• Colour temperature: 3000K warm white.\n• Wattage: 9–12W per light.\n• Light quality: Flicker-free, CRI 90+.\n• Waterproof rating: IP65 for both lights, as one is above the shower.\n\nWall colours around the ceiling\n• West wall: Dusty lavender tiles (#B995B1).\n• North wall: Dusty lavender tiles (#B995B1).\n• East wall: Warm ivory / cream-beige tiles (#F3E7D7).\n• South wall: Warm ivory / cream-beige tiles (#F3E7D7).\n\n• Restrictions: No tube light, fan, LED strips or decorative lighting."] },
-      {
-        src: gfBathroomLayout,
-        title: 'Bathroom Layout',
-        caption: '',
-        prompts: [
-          "Ground Floor Attached Washroom Layout – 8 ft × 5 ft\nOrientation:\n\n* Horizontal rectangular layout: 8 ft × 5 ft.\n* Top: West (8 ft).\n* Bottom: East (8 ft).\n* Left: South (5 ft).\n* Right: North (5 ft).\n\nFixture placement:\n\n* Entrance: East wall, within the dry area; 2.5 ft wide.\n* Toilet: Against the south wall, towards the east, facing north. Allocate 3 ft seating space along the south wall.\n* Jet spray: East wall, on the right when seated.\n* L-shaped vanity: Entirely along the west wall, total length 5 ft.\n   * First 2 ft from the south wall: 1 ft depth.\n   * Remaining 3 ft towards the shower: 2 ft depth, including washbasin.\n* Shower area: Rightmost section, 3 ft horizontally × 5 ft vertically.\n* Shower fittings: East wall.\n* Glass partition: 3 ft fixed glass + 2 ft shower entrance with a sliding glass door.\n* Shower entrance: From the south side of the shower area, towards the east wall.\n\nUpon entering, the toilet is on the left, vanity straight ahead and shower on the right.\nDrawing requirements: Show all dimensions using double-headed arrows. Maintain accurate proportions and directions. Do not rotate, mirror or relocate fixtures. No additional information panels or legends.\nInterior theme: Warm beige, ivory cream and brushed champagne gold.",
-        ],
-      },
     ],
   },
   {
