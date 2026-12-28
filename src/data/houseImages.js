@@ -450,8 +450,8 @@ export const gallery = [
     id: 'first-floor-bathroom-2',
     floor: 'first-floor',
     cover: ffBathroom2WestWall,
-    section: 'Attached Bathroom',
-    note: 'Attached to Bedroom - 2 · 8\'0" × 5\'0" · Shower 3\'0" × 5\'0"',
+    section: 'Bathroom – Bedroom 2',
+    note: '8\'0" × 5\'0" · Shower 3\'0" × 5\'0"',
     important: [
       "Wall-Mounted Tap: The tap must be attached directly to the west wall, below the mirror and above the under-mount washbasin, not on the countertop.",
       "Shower Glass Protection:\n• Apply a transparent, nano-level hydrophobic coating to the shower glass partition, which helps water droplets roll off the glass.\n• Apply Marbion Shield SPF to the shower glass partition. It provides an ultra-clear protective layer designed to help reduce water spots, soap residue and everyday buildup, making cleaning easier while preserving the original clarity and transparency of the glass.",
@@ -480,8 +480,8 @@ export const gallery = [
   {
     id: 'first-floor-dressing-room-2',
     floor: 'first-floor',
-    section: 'Attached Dressing Room',
-    note: 'Attached to Bedroom - 2 · 8\'0" × 8\'4"',
+    section: 'Dressing – Bedroom 2',
+    note: '8\'0" × 8\'4"',
     more: {
       to: 'first-floor-dressing-room-2-switchboards',
       title: 'Switchboard',
@@ -504,7 +504,7 @@ export const gallery = [
     id: 'first-floor-bedrooms',
     floor: 'first-floor',
     section: 'Bedroom - 3 (with Balcony)',
-    note: '21\'0" × 12\'2" · Dressing 8\'0" × 11\'0" · Washroom 8\'0" × 7\'4"',
+    note: '21\'0" × 12\'2" · Balcony 21\'0" × 4\'0"',
     images: [
       { src: ffBigView, title: 'Complete Interior – South View', caption: '', prompts: ["Aastha Garden A20 – First Floor Master Bedroom (Complete Interior – South View)\n\n• View: Standing in the middle of the bedroom, facing south. East wall on the left, south wall ahead and west wall on the right.\n• Room size: 20 ft 4 in × 12 ft 2 in (inside).\n• Theme: Sage green and warm ivory.\n\nEast wall (left)\n• Glass balcony door and window with layered curtains: warm white with a gold diamond design inside, plain sage green in front.\n• Curtain tracks hidden in the false ceiling.\n\nSouth wall (ahead)\n• Smooth paint fade from warm ivory at the top to sage green at the bottom.\n• Ivory bed with a rounded headboard, round sage green side tables and ivory table lamps.\n\nWest wall (right)\n• Geometric paint design in ivory and sage green with thin gold lines.\n• Plain dark brown main door and frame, with the switchboard beside it.\n\nPlease note\n• This picture shows the overall look. For exact work, follow the separate South Wall, East Wall and West Wall cards.\n• Start and end the colour fade at the same height on the south and west walls, so it matches at the corner.\n• The room is 12 ft 2 in wide. Check the bed and side table sizes on site before ordering.\n• The second window and the dressing room door are behind the camera."] },
       { src: ffBigSouth, title: 'South Wall', caption: '', prompts: ["Aastha Garden A20 – First Floor Master Bedroom (South Wall)\n\n• View: Straight-on south wall view, with east on the left and west on the right.\n• Wall width: 12 ft 2 in.\n• Theme: Sage green and warm ivory.\n• Wall design: Ombré paint fade, from sage green at the floor to warm ivory at the ceiling. Paint only, with no panels, mouldings or lines.\n\nPaint shades (top to bottom, approximate codes)\n• Top, near the ceiling: Warm ivory (#F1EBDD).\n• Upper part: Ivory with a hint of green (#E0DFC6).\n• Middle: Pale sage (#D2D4B2).\n• Lower part, behind the bed: Light sage (#B2B78A).\n• Bottom, near the floor: Sage green (#A4AA7B).\n\nFor the painter\n• The wall must be smooth, with putty and primer finished first.\n• Paint the whole wall ivory, then apply the shades in wide bands and blend each joint while the paint is wet.\n• Two people should work together: one paints and the other blends.\n• Make a 3 ft × 3 ft sample of the fade first, and check it in daylight and with the lights on.\n\nFurniture\n• Bed: King size, about 6 ft wide, in warm ivory textured fabric with a low, rounded headboard.\n• Bedding: Ivory, with sage green cushions and a sage green throw.\n• Side tables: Two round, floor-standing sage green tables with ivory tops and slim champagne-gold bases.\n• Lamps: Two ivory table lamps with dome shades and warm white light.\n• Rug: Plain ivory.\n\nFor the electrician\n• Each side of the bed: One socket for the lamp and one for phone charging.\n• Finish the boxes and wiring before the wall is painted, as an ombré wall is hard to patch neatly.\n\n• Restrictions: No plants, hanging lamps, wall lamps, photo frames or wall panels."] },
@@ -513,9 +513,25 @@ export const gallery = [
       { src: ffBigNorth, title: 'North Wall', caption: '', prompts: ["Aastha Garden A20 – First Floor Bedroom - 3 (North Wall – Study and Trading Desk)\n\n• View: Standing inside the bedroom, facing north, with the west wall on the left and the east wall on the right.\n• North wall: 12 ft 2 in wide (inside), one plain light sage green paint (#D2D4B3), the same light sage as in the South Wall fade, with no fading into white. Only the screens are on this wall. No shelf, no upper cabinet and no TV.\n\nStudy Table\n• One continuous table across the full wall, 12 ft 2 in long and 2.5 ft high.\n• Depth at the left (west) end: 2 ft, ending exactly where the dressing room passage starts.\n• Depth in the middle: 3 ft, for about 5 ft of the length.\n• Depth at the right (east) end: 7 inches, stopping where the window starts.\n• Front edge: One smooth curve, with no sharp corners.\n• Colour and finish: Warm cream white, matte scratch-resistant laminate. Not glossy.\n• Strong steel support under the middle, so the 3 ft deep part does not bend.\n• 1 small covered cable hole behind the laptop.\n\nLower Cabinet\n• Only under the table at the left end: 2 ft wide × 2 ft deep. 2 ft is the maximum, including the drawer fronts.\n• The passage starts exactly where the drawers end, with no wall visible in between. Keep exactly 2 ft of wall from the north corner to the passage, measured after plaster.\n• 3 closed drawers in sage green.\n• The rest of the space under the table stays open for the legs.\n\nDesk Setup\n• 3 monitors (27 inch) in a row and 1 wide screen above, all fixed to the wall. No stands on the table.\n• Pull-out wall brackets for the 3 lower screens.\n• Laptop on a stand, connected to the screens, with a wireless keyboard and mouse.\n• No computer (CPU) space needed.\n\nElectrical\n• No visible wires or switchboard. See the next card, North Wall – Hidden Wiring.\n• Separate circuit for the study table.\n• UPS or inverter backup for the screens, laptop and internet router.\n• 2 internet cable points.\n• Final load and wiring to be decided by the electrician.\n\nWest Side (Left)\n• Entrance to the dressing room: Open passage, no gate or door.\n\nEast Side (Right)\n• Window: Normal height, dark brown frame, with plain wall above and below.\n• Curtains on both sides of the window, including the north-east corner: Sage green in front and warm white inside, on a hidden ceiling track.\n• Leave a small gap between the table's right end and the corner curtain.\n\n• Measure on site before cutting the table. The architect must confirm the window and balcony door positions on the east wall first."] },
       { src: ffBigWiring, title: 'North Wall – Hidden Wiring', caption: '', prompts: ["Aastha Garden A20 – First Floor Bedroom - 3 (North Wall – Hidden Wiring)\n\n• The animation shows the hidden box opening, a screen pulling out, the wires inside the wall and the screens turning on.\n• Aim: No visible wires and no visible switchboard.\n\nHidden Switchboard Box\n• Closed box under the study table, fixed to the wall at the back, painted the same light sage green as the wall.\n• 4 switches: Screens, Laptop, Lamp and Spare.\n• 3 sockets and the laptop docking station inside.\n• The lid must open fully, with small air holes, because chargers get warm. Never seal it shut.\n• Alexa-compatible switches, which also work by hand.\n\nBehind the Screens\n• One power socket and one cable point hidden behind each of the 4 screens.\n• The 3 lower screens are on pull-out brackets, so the plugs can be reached.\n\nInside the Wall (before plaster and paint)\n• Power wires in their own pipe.\n• Screen and internet cables in a separate pipe, 2 inches wide, with a pull-wire left inside for future changes.\n• Keep the two pipes apart. Where they must cross, cross them straight, like a plus sign.\n• One empty spare pipe for the future.\n\nLaptop\n• Only one cable, coming up through a small covered hole behind the laptop.\n\nAlways On\n• The internet router must not be connected to Alexa or any switch.\n\n• Choose the screens first, because the sockets and brackets must sit exactly behind them.\n• Pipe positions in the animation are only a guide. The electrician decides the exact positions, load and wiring."] },
       { src: ffBigBalcony, title: 'Balcony', caption: '', prompts: ["Aastha Garden A20 – First Floor Bedroom - 3 (Balcony)\n\n• View: Standing at the south end, facing north. Bedroom wall on the left (west) and the road side on the right (east).\n• Size: 21 ft long × 4 ft wide.\n• Theme: Warm white and ivory with dark brown and a little sage green. Nothing in black.\n\nWalls and Ceiling\n• North wall: Plain warm white paint. No design, no gold lines.\n• Bedroom wall and ceiling: Plain warm ivory.\n• Exterior weatherproof paint.\n\nRailing and Pillars\n• Railing: Dark brown iron with the scroll design, matte finish, matching the window frames. Rust-proof primer first.\n• Railing height: At least 3.5 ft, with small gaps that a child cannot fit through or climb.\n• Pillars: Cream, matching the front elevation.\n• No lamps on the inner side of the pillars. The lantern lights are only on the outer side, facing the road.\n\nFloor\n• Plain warm white tiles across the whole floor, matte and anti-slip. No green border.\n• Light beige grout.\n• Slim drain with a dark brown cover beside the railing. Floor slopes gently towards the drain.\n• Floor slightly lower than the bedroom floor, so rainwater stays out.\n\nWindows and Door\n• Two windows and one glass door between them, with plain dark brown frames.\n• Sage green and warm white curtains inside the bedroom.\n\nLights\n• 3 recessed ceiling lights in one line, warm white (3000K), rated for outdoor use.\n\nFurniture\n• 2 slim chairs, each not wider than 2 ft, with sage green frames and ivory cushions, and 1 small table at the north end.\n• Keep a clear walking path along the bedroom wall.\n• No plants and no swing.\n\n• Before building: The architect must confirm the glass door position. The floor plan shows it at the north end. If it is built there, place the chairs at the south end."] },
-      { src: ffBigDressing, title: 'Attached Dressing Room', caption: '', prompts: [] },
+    ],
+  },
+  {
+    id: 'first-floor-bathroom-3',
+    floor: 'first-floor',
+    section: 'Bathroom – Bedroom 3',
+    note: '8\'0" × 7\'4"',
+    images: [
+      { src: null, title: 'Bathroom', caption: '', prompts: [] },
+    ],
+  },
+  {
+    id: 'first-floor-dressing-room-3',
+    floor: 'first-floor',
+    section: 'Dressing – Bedroom 3',
+    note: '8\'0" × 11\'0"',
+    images: [
+      { src: ffBigDressing, title: 'Dressing Room', caption: '', prompts: [] },
       { src: ffBigDressingLayout, title: 'Dressing Room Layout', caption: '', prompts: ['Wardrobe 3 ft deep · 3 ft walking space · Basin 4 ft · Dressing table 7 ft · Washroom door 3 ft'] },
-      { src: null, title: 'Attached Washroom', caption: '', prompts: [] },
     ],
   },
 
@@ -615,7 +631,7 @@ export const floors = [
   {
     id: 'first-floor',
     section: 'First Floor',
-    rooms: ['first-floor-bedroom-2', 'first-floor-bathroom-2', 'first-floor-dressing-room-2', 'first-floor-bedrooms'],
+    rooms: ['first-floor-bedroom-2', 'first-floor-bathroom-2', 'first-floor-dressing-room-2', 'first-floor-bedrooms', 'first-floor-bathroom-3', 'first-floor-dressing-room-3'],
   },
 ]
 
@@ -719,7 +735,7 @@ export const switchboardPages = [
     id: 'first-floor-dressing-room-2-switchboards',
     floor: 'first-floor',
     parent: 'first-floor-dressing-room-2',
-    section: 'Attached Dressing Room – Switchboard',
+    section: 'Dressing – Bedroom 2 – Switchboard',
     note: 'First Floor',
     images: [
       { src: gfDressingRoomDr01, title: 'West wall switchboard – Dressing & Washroom (DR01)', caption: '', prompts: ["WEST WALL SWITCHBOARD\n\nCAMERA & VIEW\n• Flat, front-facing orthographic graphic design of a modern modular electrical switchboard filling the frame cleanly.\n• No perspective tilt, no room props, no walls, no shadows beyond subtle switch depth.\n\nBOARD HEADER & LAYOUT\n• Top Center Header: \"DR01 – DRESSING & WASHROOM\" positioned between two thin horizontal dark-brown lines.\n• Grid Structure: Neat 2-row × 3-column grid of 6 large square rounded rocker switches.\n• Placement Context: First floor dressing room (Bedroom - 2) West wall (4 ft 6 in / 54 in center height from finished floor level), controlling both the dressing room and attached washroom.\n\nFINISH & COLOUR PALETTE\n• Plate Surface: Warm cream-beige matte finish same as the ground-floor modular series.\n• Outer Border Frame: Thin brushed champagne-gold (#C4A575) rounded metallic frame.\n• Icons & Typography: Thin dark-brown minimalist line icons, clean sans-serif dark-brown text, and small glowing white LED indicator bars at the bottom of each switch.\n\nTOP ROW SWITCHES (LEFT TO RIGHT)\n1. CEILING LIGHTS\n   – Icon: Minimalist lightbulb with rays\n   – Label: \"CEILING LIGHTS\" with subtext \"(2 Lights)\"\n2. CEILING FAN\n   – Icon: Minimalist 3-blade ceiling fan\n   – Label: \"CEILING FAN\"\n3. VANITY LIGHTS\n   – Icon: Minimalist mirror with vanity lighting and bottle\n   – Label: \"VANITY LIGHTS\" with subtext \"(Mirror + Makeup)\"\n\nBOTTOM ROW SWITCHES (LEFT TO RIGHT)\n1. WARDROBE LIGHTS\n   – Icon: Minimalist double-door wardrobe with internal lights\n   – Label: \"WARDROBE LIGHTS\" with subtext \"(Inside Cabinet)\"\n2. WASHROOM LIGHT\n   – Icon: Minimalist overhead bathroom lamp and showerhead\n   – Label: \"WASHROOM LIGHT\"\n3. GEYSER\n   – Icon: Minimalist vertical water heater/geyser with droplet and heat waves\n   – Label: \"GEYSER\" with subtext \"(Washroom)\"\n\nOUTPUT RULES\n• Render only the text and icons listed above.\n• Do not add any extra switches, sockets, labels, dimensions, or placeholder fields."] },
