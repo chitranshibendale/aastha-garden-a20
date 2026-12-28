@@ -428,7 +428,7 @@ export const gallery = [
   {
     id: 'first-floor-bedroom-2',
     floor: 'first-floor',
-    section: 'Bedroom - 2',
+    section: 'Bedroom - 2 (B2)',
     note: '12\'0" × 14\'8" · Dressing 8\'0" × 8\'4" · Washroom 8\'0" × 5\'0"',
     more: {
       to: 'first-floor-bedroom-2-switchboards',
@@ -450,7 +450,7 @@ export const gallery = [
     id: 'first-floor-bathroom-2',
     floor: 'first-floor',
     cover: ffBathroom2WestWall,
-    section: 'Bathroom – Bedroom 2',
+    section: 'Washroom (B2)',
     note: '8\'0" × 5\'0" · Shower 3\'0" × 5\'0"',
     important: [
       "Wall-Mounted Tap: The tap must be attached directly to the west wall, below the mirror and above the under-mount washbasin, not on the countertop.",
@@ -480,7 +480,7 @@ export const gallery = [
   {
     id: 'first-floor-dressing-room-2',
     floor: 'first-floor',
-    section: 'Dressing – Bedroom 2',
+    section: 'Dressing Room (B2)',
     note: '8\'0" × 8\'4"',
     more: {
       to: 'first-floor-dressing-room-2-switchboards',
@@ -503,7 +503,7 @@ export const gallery = [
   {
     id: 'first-floor-bedrooms',
     floor: 'first-floor',
-    section: 'Bedroom - 3 (with Balcony)',
+    section: 'Bedroom - 3 (B3) with Balcony',
     note: '21\'0" × 12\'2" · Balcony 21\'0" × 4\'0"',
     images: [
       { src: ffBigView, title: 'Complete Interior – South View', caption: '', prompts: ["Aastha Garden A20 – First Floor Master Bedroom (Complete Interior – South View)\n\n• View: Standing in the middle of the bedroom, facing south. East wall on the left, south wall ahead and west wall on the right.\n• Room size: 20 ft 4 in × 12 ft 2 in (inside).\n• Theme: Sage green and warm ivory.\n\nEast wall (left)\n• Glass balcony door and window with layered curtains: warm white with a gold diamond design inside, plain sage green in front.\n• Curtain tracks hidden in the false ceiling.\n\nSouth wall (ahead)\n• Smooth paint fade from warm ivory at the top to sage green at the bottom.\n• Ivory bed with a rounded headboard, round sage green side tables and ivory table lamps.\n\nWest wall (right)\n• Geometric paint design in ivory and sage green with thin gold lines.\n• Plain dark brown main door and frame, with the switchboard beside it.\n\nPlease note\n• This picture shows the overall look. For exact work, follow the separate South Wall, East Wall and West Wall cards.\n• Start and end the colour fade at the same height on the south and west walls, so it matches at the corner.\n• The room is 12 ft 2 in wide. Check the bed and side table sizes on site before ordering.\n• The second window and the dressing room door are behind the camera."] },
@@ -518,16 +518,16 @@ export const gallery = [
   {
     id: 'first-floor-bathroom-3',
     floor: 'first-floor',
-    section: 'Bathroom – Bedroom 3',
+    section: 'Washroom (B3)',
     note: '8\'0" × 7\'4"',
     images: [
-      { src: null, title: 'Bathroom', caption: '', prompts: [] },
+      { src: null, title: 'Washroom', caption: '', prompts: [] },
     ],
   },
   {
     id: 'first-floor-dressing-room-3',
     floor: 'first-floor',
-    section: 'Dressing – Bedroom 3',
+    section: 'Dressing Room (B3)',
     note: '8\'0" × 11\'0"',
     images: [
       { src: ffBigDressing, title: 'Dressing Room', caption: '', prompts: [] },
@@ -722,7 +722,7 @@ export const switchboardPages = [
     id: 'first-floor-bedroom-2-switchboards',
     floor: 'first-floor',
     parent: 'first-floor-bedroom-2',
-    section: 'Bedroom - 2 – Switchboards',
+    section: 'Bedroom - 2 (B2) – Switchboards',
     note: 'First Floor',
     images: [
       { src: ffBedroom2MainBoard, title: 'East Wall Main Switchboard', caption: '', prompts: ["Aastha Garden A20 – First Floor Bedroom (East Wall Switchboard)\n\n• Location: East wall, immediately beside the bedroom entrance door.\n• Switchboard colour: Ivory white with a champagne-gold border.\n• Total switches: 6.\n• Total sockets: 3.\n\nSwitches (6)\n\n1. Ceiling downlights – All 8 downlights.\n2. Cove lighting – False ceiling concealed LED lighting.\n3. Fan – ON/OFF.\n4. Photo frame light – East wall.\n5. CCTV camera.\n6. Spare switch.\n\nSockets (3)\n\n1. Mosquito repellent – 6A.\n2. General-purpose spare – 6A.\n3. Utility socket – 16A (Room heater / Vacuum cleaner / Steam iron).\n\nDesign & Arrangement\n\n• Upper row: All six switches.\n• Lower row: All three sockets.\n• Maintain a clean, symmetrical and minimal appearance.\n• Match the royal ivory-white bedroom theme.\n• No south wall backlight switch.\n• No additional switches or sockets."] },
@@ -735,7 +735,7 @@ export const switchboardPages = [
     id: 'first-floor-dressing-room-2-switchboards',
     floor: 'first-floor',
     parent: 'first-floor-dressing-room-2',
-    section: 'Dressing – Bedroom 2 – Switchboard',
+    section: 'Dressing Room (B2) – Switchboard',
     note: 'First Floor',
     images: [
       { src: gfDressingRoomDr01, title: 'West wall switchboard – Dressing & Washroom (DR01)', caption: '', prompts: ["WEST WALL SWITCHBOARD\n\nCAMERA & VIEW\n• Flat, front-facing orthographic graphic design of a modern modular electrical switchboard filling the frame cleanly.\n• No perspective tilt, no room props, no walls, no shadows beyond subtle switch depth.\n\nBOARD HEADER & LAYOUT\n• Top Center Header: \"DR01 – DRESSING & WASHROOM\" positioned between two thin horizontal dark-brown lines.\n• Grid Structure: Neat 2-row × 3-column grid of 6 large square rounded rocker switches.\n• Placement Context: First floor dressing room (Bedroom - 2) West wall (4 ft 6 in / 54 in center height from finished floor level), controlling both the dressing room and attached washroom.\n\nFINISH & COLOUR PALETTE\n• Plate Surface: Warm cream-beige matte finish same as the ground-floor modular series.\n• Outer Border Frame: Thin brushed champagne-gold (#C4A575) rounded metallic frame.\n• Icons & Typography: Thin dark-brown minimalist line icons, clean sans-serif dark-brown text, and small glowing white LED indicator bars at the bottom of each switch.\n\nTOP ROW SWITCHES (LEFT TO RIGHT)\n1. CEILING LIGHTS\n   – Icon: Minimalist lightbulb with rays\n   – Label: \"CEILING LIGHTS\" with subtext \"(2 Lights)\"\n2. CEILING FAN\n   – Icon: Minimalist 3-blade ceiling fan\n   – Label: \"CEILING FAN\"\n3. VANITY LIGHTS\n   – Icon: Minimalist mirror with vanity lighting and bottle\n   – Label: \"VANITY LIGHTS\" with subtext \"(Mirror + Makeup)\"\n\nBOTTOM ROW SWITCHES (LEFT TO RIGHT)\n1. WARDROBE LIGHTS\n   – Icon: Minimalist double-door wardrobe with internal lights\n   – Label: \"WARDROBE LIGHTS\" with subtext \"(Inside Cabinet)\"\n2. WASHROOM LIGHT\n   – Icon: Minimalist overhead bathroom lamp and showerhead\n   – Label: \"WASHROOM LIGHT\"\n3. GEYSER\n   – Icon: Minimalist vertical water heater/geyser with droplet and heat waves\n   – Label: \"GEYSER\" with subtext \"(Washroom)\"\n\nOUTPUT RULES\n• Render only the text and icons listed above.\n• Do not add any extra switches, sockets, labels, dimensions, or placeholder fields."] },
