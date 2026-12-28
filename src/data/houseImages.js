@@ -67,6 +67,7 @@ import ffBigWest from '../assets/FF Big Bedroom - West Wall.jpg'
 import ffBigNorth from '../assets/FF Big Bedroom - North Wall.jpg'
 import ffBigWiring from '../assets/FF Big Bedroom - Hidden Wiring.gif'
 import ffBigBalcony from '../assets/FF Big Bedroom - Balcony.jpg'
+import ffWashroom3East from '../assets/FF Washroom B3 - East View.jpg'
 import ffBigDressing from '../assets/FF Big Bedroom - Dressing Room.jpg'
 import ffBigDressingLayout from '../assets/FF Big Bedroom - Dressing Room Layout.jpg'
 import gfBathroomSouthEast from '../assets/GF Attached Bathroom - South-East Section.webp'
@@ -521,7 +522,7 @@ export const gallery = [
     section: 'Washroom (B3)',
     note: '8\'0" × 7\'4"',
     images: [
-      { src: null, title: 'Washroom', caption: '', prompts: [] },
+      { src: ffWashroom3East, title: 'East View', caption: '', prompts: ["Aastha Garden A20 – First Floor Washroom (B3) – East View\n\n• View: Standing inside the washroom, facing east. North wall on the left and south wall on the right.\n• Size: 8 ft (north–south) × 7.4 ft (east–west).\n• Theme: Light sage green, cream white and champagne gold.\n\nWalls\n• East and north walls: Plain cream white tiles.\n• South and west walls: Plain sage green tiles, the same tile on both walls, bought from the same batch.\n• No design or pattern on any wall.\n\nEntrance Door\n• On the east wall, plain dark brown with a matching frame. No lines or designs.\n• Opens into the dressing room.\n\nShower Area – 3 ft × 7.4 ft\n• Along the south side, separated from the entrance door by glass.\n• All shower fittings are on the east wall: overhead shower, hand shower and tap control, in champagne gold.\n• Nothing is fitted on the south wall.\n• Shower pipes must be fitted inside the east wall before tiling.\n\nGlass Partition\n• Clear toughened glass, frameless and seamless.\n• Sliding door hangs from a slim rail at the top only. No rail or track on the floor.\n• Handle on the east side. The glass opens near the entrance door and slides towards the west.\n• Small clear floor guide and a thin clear seal at the bottom edge.\n\nBasin\n• On the north wall, set into a cream white counter, with an arched mirror and champagne gold tap.\n• One sage green cabinet that touches the floor, with one slim gold handle.\n• Use waterproof board (WPC or PVC) and seal the bottom edge with silicone.\n• The cabinet must stop before the north-east corner, so the drain stays open.\n\nFloor and Drains\n• Matte anti-slip cream tiles.\n• Two floor drains: one in the north-east corner for the washroom and one in the south-east corner for the shower.\n• Floor slope: 1–2% towards each drain. The highest line should be under the glass, so shower water stays inside.\n• Pour water and check both slopes before tiling.\n\n• Before building: Measure the east wall again. The door sizes on the floor plan and the site measurement are different, and the 3 ft shower must not cover the door opening."] },
     ],
   },
   {
