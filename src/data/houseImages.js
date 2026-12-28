@@ -500,7 +500,7 @@ export const gallery = [
   {
     id: 'first-floor-bedrooms',
     floor: 'first-floor',
-    section: 'Big Bedroom (with Balcony)',
+    section: 'Bedroom - 3 (with Balcony)',
     note: '21\'0" × 12\'2" · Dressing 8\'0" × 11\'0" · Washroom 8\'0" × 7\'4"',
     images: [
       { src: ffBigView, title: 'Complete Interior – South View', caption: '', prompts: ["Aastha Garden A20 – First Floor Master Bedroom (Complete Interior – South View)\n\n• View: Standing in the middle of the bedroom, facing south. East wall on the left, south wall ahead and west wall on the right.\n• Room size: 20 ft 4 in × 12 ft 2 in (inside).\n• Theme: Sage green and warm ivory.\n\nEast wall (left)\n• Glass balcony door and window with layered curtains: warm white with a gold diamond design inside, plain sage green in front.\n• Curtain tracks hidden in the false ceiling.\n\nSouth wall (ahead)\n• Smooth paint fade from warm ivory at the top to sage green at the bottom.\n• Ivory bed with a rounded headboard, round sage green side tables and ivory table lamps.\n\nWest wall (right)\n• Geometric paint design in ivory and sage green with thin gold lines.\n• Plain dark brown main door and frame, with the switchboard beside it.\n\nPlease note\n• This picture shows the overall look. For exact work, follow the separate South Wall, East Wall and West Wall cards.\n• Start and end the colour fade at the same height on the south and west walls, so it matches at the corner.\n• The room is 12 ft 2 in wide. Check the bed and side table sizes on site before ordering.\n• The second window and the dressing room door are behind the camera."] },
