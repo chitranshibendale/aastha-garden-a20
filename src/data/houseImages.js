@@ -60,6 +60,7 @@ import ffBathroom2Shower from '../assets/FF Attached Bathroom - Shower Area.jpg'
 import ffBathroom2Ceiling from '../assets/FF Attached Bathroom - Ceiling.jpg'
 import ffBedroom2MainBoard from '../assets/FF Bedroom 2 - East Wall Main Switchboard.webp'
 import ffBedroom2SouthWall from '../assets/FF Bedroom 2 - South Wall.webp'
+import ffBigSouth from '../assets/FF Big Bedroom - South Wall.jpg'
 import ffBigDressing from '../assets/FF Big Bedroom - Dressing Room.jpg'
 import ffBigDressingLayout from '../assets/FF Big Bedroom - Dressing Room Layout.jpg'
 import gfBathroomSouthEast from '../assets/GF Attached Bathroom - South-East Section.webp'
@@ -499,7 +500,7 @@ export const gallery = [
     section: 'Big Bedroom (with Balcony)',
     note: '21\'0" × 12\'2" · Dressing 8\'0" × 11\'0" · Washroom 8\'0" × 7\'4"',
     images: [
-      { src: null, title: 'Bedroom', caption: '', prompts: [] },
+      { src: ffBigSouth, title: 'South Wall', caption: '', prompts: ["Aastha Garden A20 – First Floor Master Bedroom (South Wall)\n\n• View: Straight-on south wall view, with east on the left and west on the right.\n• Wall width: 12 ft 2 in.\n• Theme: Sage green and warm ivory.\n• Wall design: Ombré paint fade, from sage green at the floor to warm ivory at the ceiling. Paint only, with no panels, mouldings or lines.\n\nPaint shades (top to bottom, approximate codes)\n• Top, near the ceiling: Warm ivory (#F1EBDD).\n• Upper part: Ivory with a hint of green (#E0DFC6).\n• Middle: Pale sage (#D2D4B2).\n• Lower part, behind the bed: Light sage (#B2B78A).\n• Bottom, near the floor: Sage green (#A4AA7B).\n\nFor the painter\n• The wall must be smooth, with putty and primer finished first.\n• Paint the whole wall ivory, then apply the shades in wide bands and blend each joint while the paint is wet.\n• Two people should work together: one paints and the other blends.\n• Make a 3 ft × 3 ft sample of the fade first, and check it in daylight and with the lights on.\n\nFurniture\n• Bed: King size, about 6 ft wide, in warm ivory textured fabric with a low, rounded headboard.\n• Bedding: Ivory, with sage green cushions and a sage green throw.\n• Side tables: Two round, floor-standing sage green tables with ivory tops and slim champagne-gold bases.\n• Lamps: Two ivory table lamps with dome shades and warm white light.\n• Rug: Plain ivory.\n\nFor the electrician\n• Each side of the bed: One socket for the lamp and one for phone charging.\n• Finish the boxes and wiring before the wall is painted, as an ombré wall is hard to patch neatly.\n\n• Restrictions: No plants, hanging lamps, wall lamps, photo frames or wall panels."] },
       { src: null, title: 'Attached Balcony', caption: '', prompts: [] },
       { src: ffBigDressing, title: 'Attached Dressing Room', caption: '', prompts: [] },
       { src: ffBigDressingLayout, title: 'Dressing Room Layout', caption: '', prompts: ['Wardrobe 3 ft deep · 3 ft walking space · Basin 4 ft · Dressing table 7 ft · Washroom door 3 ft'] },
